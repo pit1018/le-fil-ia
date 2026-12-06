@@ -20,9 +20,6 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -49,11 +46,20 @@ jobs:
 
       - uses: actions/configure-pages@v6
 
-      # Pas la v5 : elle passe à upload-artifact v7, dont deploy-pages ne retrouve pas l'archive
-      # (« No artifacts named github-pages », 06/12/2026).
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
 
+  # Mise en ligne dans une tâche à part, comme dans les modèles officiels de GitHub : lancée dans la même
+  # tâche, juste après l'envoi de l'archive, deploy-pages ne la trouvait pas toujours
+  # (« No artifacts named github-pages », 2 passages sur 3 le 06/12/2026, alors que l'archive existait).
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v5
