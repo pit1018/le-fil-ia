@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+# Généré à chaque passage et publié par GitHub Pages : inutile de le versionner.
+site/
+# Rapport local de compare.py.
+data/comparaison.html
+.env

@@ -1,0 +1,18 @@
+[
+  {"name": "OpenAI", "url": "https://openai.com/news/rss.xml", "type": "Labo"},
+  {"name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "type": "Labo"},
+  {"name": "Google AI", "url": "https://blog.google/technology/ai/rss/", "type": "Labo"},
+  {"name": "Google Research", "url": "https://research.google/blog/rss/", "type": "Labo"},
+  {"name": "Mistral AI", "url": "https://mistral.ai/rss.xml", "type": "Labo"},
+  {"name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "type": "Labo"},
+  {"name": "NVIDIA", "url": "https://blogs.nvidia.com/feed/", "type": "Labo", "filter": true},
+  {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "type": "Presse"},
+  {"name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "type": "Presse"},
+  {"name": "Ars Technica", "url": "https://arstechnica.com/ai/feed/", "type": "Presse"},
+  {"name": "MIT Technology Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "type": "Presse"},
+  {"name": "ActuIA", "url": "https://www.actuia.com/feed/", "type": "Presse FR"},
+  {"name": "Le Monde Informatique", "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/intelligence-artificielle/rss.xml", "type": "Presse FR"},
+  {"name": "01net", "url": "https://www.01net.com/actualites/technos/intelligence-artificielle/feed/", "type": "Presse FR"},
+  {"name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "type": "Communauté", "filter": true},
+  {"name": "Hacker News", "url": "https://hnrss.org/newest?q=AI&points=200", "type": "Communauté"}
+]

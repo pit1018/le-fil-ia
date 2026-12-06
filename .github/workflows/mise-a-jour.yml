@@ -1,0 +1,57 @@
+name: Mise à jour du site
+
+on:
+  schedule:
+    - cron: "7 * * * *" # toutes les heures, à HH:07 (UTC)
+  push:
+    branches: [main] # chaque changement de code est mis en ligne (les commits du robot ne relancent rien)
+  workflow_dispatch: # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write # enregistrer les nouveaux résumés dans le dépôt
+  pages: write
+  id-token: write
+
+concurrency:
+  group: mise-a-jour
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - run: pip install -r requirements.txt
+
+      - name: Collecter, résumer, générer le site
+        run: python update.py
+        env:
+          FIL_IA_API_KEY: ${{ secrets.FIL_IA_API_KEY }}
+
+      # Sans ce commit, chaque passage referait (et repaierait) tous les résumés.
+      - name: Enregistrer les articles et les résumés
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/items.json data/summaries.json
+          git diff --cached --quiet || git commit -m "Mise à jour $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v5

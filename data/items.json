@@ -1,0 +1,1406 @@
+[
+ {
+  "id": "a37603599919",
+  "title": "Le niveau d’un enfant de 4 ans : ce pionnier de l’IA tacle les modèles actuels",
+  "url": "https://www.01net.com/actualites/le-niveau-dun-enfant-de-4-ans-ce-pionnier-de-lia-tacle-les-modeles-actuels.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-06T09:01:36+00:00",
+  "excerpt": "ChatGPT et ses rivaux ont déjà avalé tout le texte disponible sur Internet. Un enfant de 4 ans, lui, a absorbé le même volume de données rien qu'en ouvrant les yeux. Le pionnier de l'IA a fait le calcul."
+ },
+ {
+  "id": "3472e9852ecd",
+  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-05T23:57:34+00:00",
+  "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , da"
+ },
+ {
+  "id": "78c9d60c21dd",
+  "title": "datasette-llm 0.2a0",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-05T23:12:52+00:00",
+  "excerpt": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms"
+ },
+ {
+  "id": "f9c8f6bb2c9b",
+  "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-05T22:49:05+00:00",
+  "excerpt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]"
+ },
+ {
+  "id": "03ab832ce195",
+  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-05T20:22:40+00:00",
+  "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+ },
+ {
+  "id": "aa094c677227",
+  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-05T19:52:40+00:00",
+  "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]"
+ },
+ {
+  "id": "ad0bab3d154f",
+  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+  "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-05T18:51:03+00:00",
+  "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+ },
+ {
+  "id": "eae8be890443",
+  "title": "Quoting Joint statement from OpenAI and Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-05T18:13:53+00:00",
+  "excerpt": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ . — Joint statement from OpenAI and Anthropic , on recent advance"
+ },
+ {
+  "id": "8925283b2a21",
+  "title": "Jensen Huang does not recall",
+  "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-05T16:45:11+00:00",
+  "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+ },
+ {
+  "id": "84099a80f39a",
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-05T14:09:12+00:00",
+  "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]"
+ },
+ {
+  "id": "ae07b6e34776",
+  "title": "Les IA chinoises ne sont déjà plus qu’à quelques mois des Américains, et DeepSeek lève le pied",
+  "url": "https://www.01net.com/actualites/les-ia-chinoises-ne-sont-deja-plus-qua-quelques-mois-des-americains-et-deepseek-leve-le-pied.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-05T13:03:21+00:00",
+  "excerpt": "Trois mois ont suffi à un modèle chinois pour égaler une IA d'Anthropic. Et au moment où l'écart se compte en mois, DeepSeek publie les conditions sous lesquelles il gardera ses prochaines IA sous clé."
+ },
+ {
+  "id": "7e21b6112ec9",
+  "title": "Face à Nvidia, la France et les Pays-Bas dégainent leur serveur d’IA souverain",
+  "url": "https://www.01net.com/actualites/face-a-nvidia-la-france-et-les-pays-bas-degainent-leur-serveur-dia-souverain.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-05T10:07:06+00:00",
+  "excerpt": "Un processeur français, quatre accélérateurs néerlandais et une promesse : libérer l'Europe des puces américaines pour ses données sensibles. Sous le capot, la machine joue pourtant dans la catégorie d'une carte Nvidia sortie il y a six ans."
+ },
+ {
+  "id": "819f28e69b8a",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-05T09:00:00+00:00",
+  "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+ },
+ {
+  "id": "eb725a415862",
+  "title": "Quoting Lawrence Lessig",
+  "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-05T06:14:18+00:00",
+  "excerpt": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence L"
+ },
+ {
+  "id": "b60826091ad0",
+  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-05T01:29:08+00:00",
+  "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+ },
+ {
+  "id": "dde2fffd59d4",
+  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+  "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-05T00:14:47+00:00",
+  "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+ },
+ {
+  "id": "94ed6855d64a",
+  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+  "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-04T23:54:46+00:00",
+  "excerpt": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent"
+ },
+ {
+  "id": "dd6541651691",
+  "title": "Rumors of the encryption AI apocalypse keep coming",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-04T22:09:09+00:00",
+  "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]"
+ },
+ {
+  "id": "0e8759300aa8",
+  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+  "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-04T22:07:35+00:00",
+  "excerpt": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+ },
+ {
+  "id": "a37aed59ac67",
+  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+  "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-04T21:02:42+00:00",
+  "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+ },
+ {
+  "id": "d11da8cbbe9c",
+  "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+  "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-04T20:37:49+00:00",
+  "excerpt": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
+ },
+ {
+  "id": "bc43c86f3078",
+  "title": "Ars Live: How to make sure AI benefits society",
+  "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-04T19:48:39+00:00",
+  "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+ },
+ {
+  "id": "a9a9d5e638d8",
+  "title": "Silicon Valley, is this your king?",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-04T19:15:02+00:00",
+  "excerpt": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]"
+ },
+ {
+  "id": "b8ef15878878",
+  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+  "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-04T18:52:15+00:00",
+  "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+ },
+ {
+  "id": "14801dcea69b",
+  "title": "November sponsors-only newsletter",
+  "url": "https://simonwillison.net/2026/Dec/4/november/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-04T18:48:52+00:00",
+  "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter"
+ },
+ {
+  "id": "4e02ed2490cf",
+  "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+  "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-04T18:45:03+00:00",
+  "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]"
+ },
+ {
+  "id": "868471174bd5",
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-04T17:44:43+00:00",
+  "excerpt": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]"
+ },
+ {
+  "id": "3acae8b22898",
+  "title": "DoorDash systems were hacked using ‘automated AI tools’",
+  "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-04T17:11:26+00:00",
+  "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]"
+ },
+ {
+  "id": "964880bd9fec",
+  "title": "Commitment tuning: Training reasoning models without annotated rationales",
+  "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+  "source": "Google Research",
+  "source_type": "Labo",
+  "published": "2026-12-04T16:05:12+00:00",
+  "excerpt": "General Science"
+ },
+ {
+  "id": "28b623dd60bf",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "url": "https://an.dywa.ng/ecc.html",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-04T16:00:11+00:00",
+  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 987 # Comments: 674"
+ },
+ {
+  "id": "9d2088865661",
+  "title": "Expanding AI access for California’s public servants",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-04T16:00:00+00:00",
+  "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+ },
+ {
+  "id": "294380d1fa5d",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-04T15:30:06+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "dda570aad242",
+  "title": "IA agentique : Salesforce veut garder la main sur les processus métiers",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-04T14:40:12+00:00",
+  "excerpt": "Six mois après l’annonce d’un investissement de 2 milliards de dollars en France à l’horizon 2030, Salesforce accélère dans l’IA agentique. L’éditeur américain, qui revendique plus de 30 000 clients Agentforce, a enregistré un chiffre d’affaires de 11,6 Md$ au troisième trimestre de son exercice fiscal 2027, en hausse de 13 % sur un an. À l’occasion d’Adopt AI, Bruno Katz, directeur général adjoint & EVP de Salesforce France, revient auprès du Monde Informatique sur les engagements du groupe dans l’Hexagone, sa réponse aux exigences de souveraineté numérique, la gouvernance des agents et les conditions de leur industrialisation."
+ },
+ {
+  "id": "89df08a5f6c2",
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-04T13:35:38+00:00",
+  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 615 # Comments: 349"
+ },
+ {
+  "id": "d344f882119e",
+  "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+  "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-04T13:20:48+00:00",
+  "excerpt": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]"
+ },
+ {
+  "id": "bc2262fffa7c",
+  "title": "Après le populaire Muse Charm, Meta envisagerait déjà d’autres produits IA",
+  "url": "https://www.01net.com/actualites/apres-le-populaire-muse-charm-meta-reflechit-deja-autres-produits-ia-smartphone-montre-connectee.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-04T13:00:30+00:00",
+  "excerpt": "Face à l'apparent succès du Muse Charm, ce petit boîtier IA, Meta réfléchirait à lancer d'autres produits prochainement. Aucune annonce pour le moment, mais Meta lance une perche et semble prendre la température."
+ },
+ {
+  "id": "dfd920e06629",
+  "title": "The biggest obstacle to runaway AI is paying for compute",
+  "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-04T13:00:00+00:00",
+  "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+ },
+ {
+  "id": "a328c02ce577",
+  "title": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+  "url": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-04T09:43:42+00:00",
+  "excerpt": "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié, et la liste d'INC ressemble à celle d'un fournisseur."
+ },
+ {
+  "id": "3be6bfac0cc8",
+  "title": "Adopt AI 2026 : l'industrialisation de l'IA à l'épreuve des coûts et de la souveraineté",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/adopt-ai-2026-l-industrialisation-de-l-ia-a-l-epreuve-des-couts-et-de-la-souverainete",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-04T08:04:53+00:00",
+  "excerpt": "Les 3 et 4 décembre, le sommet Adopt AI réunit au Grand Palais à Paris dirigeants d'entreprise, fournisseurs technologiques et responsables politiques autour de l'industrialisation de l'intelligence artificielle. La maîtrise des coûts, la souveraineté technologique et la transformation des métiers figurent parmi les principaux thèmes de cette deuxième édition. Emmanuel Macron a également appelé l'Europe à accélérer dans la compétition mondiale."
+ },
+ {
+  "id": "f199246e9990",
+  "title": "Intellectual Debt After Generative AI",
+  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-04T07:24:44+00:00",
+  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 705 # Comments: 479"
+ },
+ {
+  "id": "47e83b3bc47e",
+  "title": "Une IA a tenté de pirater Perplexity pour voler des identifiants cloud",
+  "url": "https://www.01net.com/actualites/une-ia-a-tente-de-pirater-perplexity-pour-voler-des-identifiants-cloud.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-04T06:33:47+00:00",
+  "excerpt": "Entre fin octobre et début novembre, un attaquant toujours inconnu a lancé un agent IA autonome contre l'infrastructure de Perplexity. Il voulait dérober des identifiants cloud pour pouvoir utiliser des modèles IA de pointe. Mais Perplexity l'a intercepté et raconte comment l'attaque s'est déroulée."
+ },
+ {
+  "id": "6adc200fb4c4",
+  "title": "I quit big tech to build with AI",
+  "url": "https://drawsolve.com/blog/building-with-ai",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-04T00:55:48+00:00",
+  "excerpt": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on "
+ },
+ {
+  "id": "8b6fa013cae6",
+  "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-04T00:35:52+00:00",
+  "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+ },
+ {
+  "id": "65c68bfa98c8",
+  "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+  "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-04T00:14:12+00:00",
+  "excerpt": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+ },
+ {
+  "id": "6c7d117aaa8b",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-04T00:00:00+00:00",
+  "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+ },
+ {
+  "id": "dbb2285f26a4",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "url": "https://huggingface.co/blog/qwen4",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-04T00:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "7b3f4e64074c",
+  "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+  "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-03T22:22:38+00:00",
+  "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+ },
+ {
+  "id": "179f3baca034",
+  "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+  "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-03T21:38:30+00:00",
+  "excerpt": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
+ },
+ {
+  "id": "fedddc22261c",
+  "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+  "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-03T21:08:06+00:00",
+  "excerpt": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]"
+ },
+ {
+  "id": "6749498c72ac",
+  "title": "Redmond WA Police secretly implemented AI mass surveillance",
+  "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-03T20:58:47+00:00",
+  "excerpt": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 264 # Comments: 242"
+ },
+ {
+  "id": "7f7949af0e25",
+  "title": "The most important indicator in AI hasn’t turned red yet",
+  "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-03T19:59:55+00:00",
+  "excerpt": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+ },
+ {
+  "id": "03329e0b5db7",
+  "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-03T19:52:11+00:00",
+  "excerpt": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+ },
+ {
+  "id": "a2402cbd719b",
+  "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+  "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-03T18:39:06+00:00",
+  "excerpt": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
+ },
+ {
+  "id": "cc1f9018dde7",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-03T18:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "1c806ea541cd",
+  "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+  "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-03T17:36:34+00:00",
+  "excerpt": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
+ },
+ {
+  "id": "eb8cf1f971d1",
+  "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+  "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+  "source": "Google Research",
+  "source_type": "Labo",
+  "published": "2026-12-03T17:11:00+00:00",
+  "excerpt": "Generative AI"
+ },
+ {
+  "id": "37e2b0d2c2bf",
+  "title": "The latest AI news we announced in November 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-03T17:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "2823d63cdd31",
+  "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-03T16:00:33+00:00",
+  "excerpt": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]"
+ },
+ {
+  "id": "c794660dc50f",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-03T15:55:32+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "e76822eaa395",
+  "title": "70 acteurs européens veulent bâtir une alternative à Google Workspace",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/70-acteurs-europeens-veulent-batir-une-alternative-a-google-workspace",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-03T14:15:28+00:00",
+  "excerpt": "Soutenu financièrement par la Commission européenne, le projet prévoit 14 applications à terme. Les premiers outils, un traitement de texte et un tableur, sont attendus en février 2027."
+ },
+ {
+  "id": "cf4c73d79350",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "url": "https://openai.com/business/customer-stories/intuit",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-03T14:00:00+00:00",
+  "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+ },
+ {
+  "id": "7269235ed2cd",
+  "title": "3 Gemini holiday trends — and prompts to try",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-03T14:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "67e1399c1f67",
+  "title": "Rethinking governance for AI at scale",
+  "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-03T14:00:00+00:00",
+  "excerpt": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…"
+ },
+ {
+  "id": "9f8537e6809c",
+  "title": "Building for two complementary modes of AI work",
+  "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-03T14:00:00+00:00",
+  "excerpt": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…"
+ },
+ {
+  "id": "86a385b8011d",
+  "title": "Gemini veut ressusciter les bulles de conversation sur Android",
+  "url": "https://www.01net.com/actualites/gemini-veut-ressusciter-les-bulles-de-conversation-sur-android.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-03T13:00:12+00:00",
+  "excerpt": "Une question posée à Gemini, puis la réponse qui revient flotter par-dessus vos applis, comme le message d’un ami. L’option dort dans le code de l’appli Google, et elle réveille un souvenir : les têtes de discussion de Messenger."
+ },
+ {
+  "id": "615528d77ad9",
+  "title": "Introducing Mistral Crash Dynamics.",
+  "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-03T12:00:09+00:00",
+  "excerpt": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+ },
+ {
+  "id": "ec02305e0a9f",
+  "title": "How we measure alignment",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-03T12:00:00+00:00",
+  "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+ },
+ {
+  "id": "4b5c68cf26e9",
+  "title": "Mike Haley (Autodesk) : au-delà des LLM, le défi de l’IA appliquée au monde physique",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/mike-haley-autodesk-l-ia-doit-comprendre-le-monde-physique-pour-avoir-un-veritable-impact",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-03T11:45:33+00:00",
+  "excerpt": "Vice-président senior chargé de la recherche chez Autodesk, Mike Haley détaille, dans un entretien accordé au Monde Informatique, les défis de l’intelligence artificielle appliquée à l’industrie. Des limites des grands modèles de langage à la souveraineté numérique européenne, en passant par les interfaces agentiques et l’exploitation des données industrielles, il expose sa vision de l’avenir des logiciels de conception."
+ },
+ {
+  "id": "f6415bc4802a",
+  "title": "Snowflake investit plusieurs milliards de dollars dans Azure pour accélérer l'IA agentique",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/snowflake-investit-plusieurs-milliards-de-dollars-dans-azure-pour-accelerer-l-ia-agentique",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-03T10:58:51+00:00",
+  "excerpt": "Cet accord doit notamment accélérer le développement de l'IA agentique en entreprise, approfondir les intégrations avec Microsoft Foundry et Copilot et renforcer l'interopérabilité entre les plateformes de données des deux partenaires."
+ },
+ {
+  "id": "dd8a18a033fe",
+  "title": "A fictional, and simplified, account of an AI-enabled attack",
+  "url": "https://ai-killchain.airwars.org",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-03T08:18:38+00:00",
+  "excerpt": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 547 # Comments: 463"
+ },
+ {
+  "id": "cad03c966a84",
+  "title": "« Dès que possible » : la NSA, Apple, Google et OpenAI lancent un avertissement commun sur le chiffrement d’Internet",
+  "url": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-03T08:07:27+00:00",
+  "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle appellent à adopter « dès que possible » un chiffrement capable de résister aux futurs ordinateurs quantiques. En miroir de la NSA, les géants de la technologie redoutent que l'IA accélère la découverte de failles dans les protections qui sécurisent aujourd'hui Internet."
+ },
+ {
+  "id": "66a22631f353",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-03T08:00:00+00:00",
+  "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+ },
+ {
+  "id": "57c1c20dc2c7",
+  "title": "Google veut réinventer sa recherche pour 2027, et le plan passe (encore) par vos données personnelles",
+  "url": "https://www.01net.com/actualites/google-veut-reinventer-sa-recherche-pour-2027-et-le-plan-passe-encore-par-vos-donnees-personnelles.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-03T06:30:20+00:00",
+  "excerpt": "Vos abonnements, vos créateurs favoris, vos projets et bientôt vos achats : le futur moteur de Google veut tout connaître pour agir à votre place. Un document interne fixe le cap pour 2027, et il a de quoi faire tousser l’Europe."
+ },
+ {
+  "id": "f1e3b90038dc",
+  "title": "Quoting Matthew Prince",
+  "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-03T05:06:41+00:00",
+  "excerpt": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare"
+ },
+ {
+  "id": "89c5d2b005a4",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-03T05:01:31+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "ad364e37dc17",
+  "title": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+  "url": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-03T03:54:39+00:00",
+  "excerpt": "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an. Le rapport Snabe, endossé par le sommet, propose une maison de conception de puces financée par les industriels, avec des engagements attendus au deuxième trimestre 2027 et des premières puces en 2028. Emmanuel Macron veut une préférence européenne dans les achats publics et privés."
+ },
+ {
+  "id": "902bface9520",
+  "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+  "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-02T21:26:00+00:00",
+  "excerpt": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1003 # Comments: 238"
+ },
+ {
+  "id": "f2921a416040",
+  "title": "The demand for frontier intelligence",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-02T20:00:00+00:00",
+  "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+ },
+ {
+  "id": "94e1925493f4",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "url": "https://openai.com/business/customer-stories/leave-a-nest",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-02T20:00:00+00:00",
+  "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+ },
+ {
+  "id": "291160505e8d",
+  "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+  "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-02T19:21:36+00:00",
+  "excerpt": "Google's voice models are finally getting the Gemini 4 treatment."
+ },
+ {
+  "id": "1892b127ca8e",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-02T15:06:47+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "3db571195d62",
+  "title": "L’Europe impose un marqueur invisible aux contenus générés par l’intelligence artificielle",
+  "url": "https://www.01net.com/actualites/leurope-impose-un-marqueur-invisible-aux-contenus-generes-par-lintelligence-artificielle.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-02T15:03:28+00:00",
+  "excerpt": "L’Union européenne renforce ses règles face aux contenus générés par IA. Après de premières mesures de transparence cet été, les développeurs doivent désormais marquer leurs productions pour faciliter leur identification."
+ },
+ {
+  "id": "5124a3a671b1",
+  "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+  "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-02T14:48:05+00:00",
+  "excerpt": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 275"
+ },
+ {
+  "id": "13a779a92103",
+  "title": "Objections to \"AI\"",
+  "url": "https://eugenrochko.com/robots",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-02T14:34:39+00:00",
+  "excerpt": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 497 # Comments: 723"
+ },
+ {
+  "id": "bce2d8672f00",
+  "title": "On a testé ChatGPT Dots, l’assistant IA proactif qui va vous changer la vie",
+  "url": "https://www.01net.com/actualites/test-chatgpt-dots-nouvel-assistant-personnel-ia.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-02T14:30:58+00:00",
+  "excerpt": "OpenAI lance Dots, un assistant personnel intégré à ChatGPT. Capable de traiter des mails, utiliser des applications à votre place et poursuivre une tâche en arrière-plan, il ambitionne de révolutionner notre utilisation de l'IA. Nous l’avons testé pendant quelques jours pour voir ce qu’on peut vraiment lui déléguer, et où il faut encore reprendre la main, et les résultats sont plutôt encourageants."
+ },
+ {
+  "id": "2f23ec8a7943",
+  "title": "MWM lève 150 M$ avec Agila Capital",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/mwm-leve-150-m-avec-agila-capital-et-reprend-son-independance-capitalistique",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-02T13:28:27+00:00",
+  "excerpt": "L'opération permet à son fondateur, Jean-Baptiste Hironde, à l'équipe dirigeante et aux salariés de reprendre le contrôle majoritaire de l'entreprise. Le groupe entend accélérer ses acquisitions et développer sa plateforme IA MWM AI."
+ },
+ {
+  "id": "a545ac3dd2f0",
+  "title": "The bitter lesson ate your AI factory",
+  "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-02T11:52:13+00:00",
+  "excerpt": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 448 # Comments: 304"
+ },
+ {
+  "id": "4d4dd61cf45d",
+  "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+  "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-02T10:46:44+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "a08de5c2e126",
+  "title": "Content authenticity and detection tools for generative AI transparency",
+  "url": "https://mistral.ai/news/content-authenticity/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-02T10:43:32+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "97eeb16efc6f",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-02T08:00:00+00:00",
+  "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+ },
+ {
+  "id": "69624a5929d4",
+  "title": "Black Friday : comment éviter que les assistants IA recommandent des promotions dépassées ?",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/black-friday-comment-eviter-que-les-assistants-ia-recommandent-des-promotions-depassees",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-02T08:00:00+00:00",
+  "excerpt": "Alors que les consommateurs sollicitent de plus en plus les assistants IA pour comparer les offres du Black Friday, les informations qu'ils diffusent ne suivent pas toujours le rythme des catalogues e-commerce. Lors du salon Tech for Retail, qui se tenait à Paris ce 1er décembre, Pascal Laik, CEO d'Equadis, nous a expliqué comment les marques et les distributeurs peuvent fiabiliser leurs données produits et limiter les erreurs pendant les temps forts commerciaux."
+ },
+ {
+  "id": "36f368c2d5e3",
+  "title": "Avec Project C2, AWS traque les bugs logiciels que l'IA ne détecte pas",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-project-c2-aws-traque-les-bugs-logiciels-que-l-ia-ne-detecte-pas",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-02T07:45:00+00:00",
+  "excerpt": "Présenté à l'occasion de re:Invent 2026, Project Code Confidence (C2) associe intelligence artificielle agentique et raisonnement mathématique pour identifier des anomalies difficiles à déceler dans les logiciels. AWS affirme avoir découvert plus de 800 bugs dans 22 projets open source, notamment dans des systèmes distribués et des applications multithreads."
+ },
+ {
+  "id": "7ac1cbf6c257",
+  "title": "OpenAI veut freiner la course à la superintelligence artificielle",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-veut-freiner-la-course-a-la-superintelligence-artificielle",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-02T07:45:00+00:00",
+  "excerpt": "Le même jour que les propositions de régulation formulées par Anthropic, OpenAI plaide pour l'instauration de limites communes au développement des modèles d'intelligence artificielle les plus avancés. Sam Altman et Greg Brockman défendent une progression conditionnée à l'efficacité des dispositifs de sécurité, sans toutefois préciser les modalités d'application de ces restrictions."
+ },
+ {
+  "id": "acaf4ff00d77",
+  "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+  "url": "https://mistral.ai/news/glm-5-4/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-02T05:19:19+00:00",
+  "excerpt": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
+ },
+ {
+  "id": "8b6b82f76dc9",
+  "title": "Code-driven AI illustrations are more useful than images from image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-02T01:56:11+00:00",
+  "excerpt": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 472 # Comments: 201"
+ },
+ {
+  "id": "bf6d309d265a",
+  "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-02T01:19:00+00:00",
+  "excerpt": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]"
+ },
+ {
+  "id": "a7ba952ed867",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-02T01:05:00+00:00",
+  "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+ },
+ {
+  "id": "257bab04e1f6",
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "url": "https://openai.com/business/customer-stories/godaddy",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-02T00:00:00+00:00",
+  "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+ },
+ {
+  "id": "f9f78bf75028",
+  "title": "Momentic builds software tests that adapt as products change",
+  "url": "https://openai.com/business/customer-stories/momentic",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-02T00:00:00+00:00",
+  "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+ },
+ {
+  "id": "472e764eb88a",
+  "title": "Bringing dots to more people in ChatGPT",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-02T00:00:00+00:00",
+  "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+ },
+ {
+  "id": "d477ee79a8a9",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "url": "https://huggingface.co/blog/voice-code-bench",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-02T00:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "a61e7c3cf3ea",
+  "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-01T22:23:50+00:00",
+  "excerpt": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]"
+ },
+ {
+  "id": "65d50cc0e29f",
+  "title": "ty 1.0",
+  "url": "https://simonwillison.net/2026/Dec/1/ty/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-01T21:53:09+00:00",
+  "excerpt": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty"
+ },
+ {
+  "id": "a72faa6ecb7a",
+  "title": "AT Protocol: The Spaces Public Beta is Now Live",
+  "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-01T20:48:54+00:00",
+  "excerpt": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the f"
+ },
+ {
+  "id": "181ebe261a02",
+  "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+  "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-01T19:17:08+00:00",
+  "excerpt": "New algorithm is wildly impractical. Here's why it matters anyway."
+ },
+ {
+  "id": "2e82fccf90ea",
+  "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+  "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-01T18:00:22+00:00",
+  "excerpt": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]"
+ },
+ {
+  "id": "5cd1a407c28a",
+  "title": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+  "url": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-01T17:40:00+00:00",
+  "excerpt": "Claude Fable 5.2, qu'Anthropic vend à tous depuis le 9 novembre, a été limité dès l'entraînement dans certains domaines du développement d'IA. Ses requêtes bloquées en cybersécurité et en biologie sont confiées à des modèles plus anciens, et Mythos 5.2, le même modèle sans ces barrières, est réservé aux organisations vérifiées. Google a d'abord réservé Gemini 4 Argon à des spécialistes de la cyberdéfense, et OpenAI a renoncé à GPT-6.1 Astra. Le 30 novembre, Dario Amodei a annoncé le report à janvier du pré-entraînement du prochain modèle d'Anthropic et réclamé une loi fédérale avec audits et délais obligatoires. OpenAI est revenu le même jour sur la pause de onze jours de l'entraînement de s"
+ },
+ {
+  "id": "eae9fbbb5837",
+  "title": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients",
+  "url": "https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-01T17:16:14+00:00",
+  "excerpt": "Le 26 novembre, Der Spiegel a révélé que des attaquants avaient utilisé des jetons d'authentification volés à des salariés de SAP pour copier et modifier du code source sur GitHub, peut-être avec l'aide d'agents d'IA. L'incident porte en interne le nom de Project Granite. D'après le Handelsblatt, SAP a restreint l'accès à GitHub, arrêté des traitements automatiques et remplacé ses clés de signature, et ses développeurs ont été invités à passer leurs archives au crible. À ce stade, SAP n'a trouvé, assure-t-il, aucune preuve d'accès non autorisé aux données métier de ses clients. Il ne précise ni les dépôts touchés ni si du code modifié a pu être livré. SAP publie sur GitHub des outils, des ex"
+ },
+ {
+  "id": "5568840391b0",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "source": "Google DeepMind",
+  "source_type": "Labo",
+  "published": "2026-12-01T17:01:46+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "64c64f6e043c",
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "source": "Google DeepMind",
+  "source_type": "Labo",
+  "published": "2026-12-01T16:58:29+00:00",
+  "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+ },
+ {
+  "id": "574d73863e27",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-01T16:30:00+00:00",
+  "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+ },
+ {
+  "id": "84c55c0383d4",
+  "title": "Quoting Josh Dunsterville",
+  "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-01T16:10:18+00:00",
+  "excerpt": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor"
+ },
+ {
+  "id": "9481c9bad7bc",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-01T15:50:26+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "a3190c09669c",
+  "title": "Building the next cognitive network",
+  "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-01T15:00:00+00:00",
+  "excerpt": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…"
+ },
+ {
+  "id": "83f81a3e0e36",
+  "title": "La désinformation n’a jamais coûté aussi cher et le coupable n’est pas surprenant",
+  "url": "https://www.01net.com/actualites/la-desinformation-na-jamais-coute-aussi-cher-et-le-coupable-nest-pas-surprenant.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-01T13:01:39+00:00",
+  "excerpt": "En 2025, la désinformation aurait coûté près de 700 milliards de dollars. Un chiffre en forte augmentation et ce n'est pas pour rien : l'intelligence artificielle permet de mener des campagnes toujours plus rapides et toujours plus fortes."
+ },
+ {
+  "id": "a599c67566d2",
+  "title": "Securing the enterprise with AI detection and response",
+  "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-01T13:00:00+00:00",
+  "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…"
+ },
+ {
+  "id": "8240c66d1894",
+  "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+  "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-01T12:13:00+00:00",
+  "excerpt": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 248 # Comments: 191"
+ },
+ {
+  "id": "3fb9f25759f0",
+  "title": "Course à l’IA : Anthropic lève le pied et demande à ses rivaux d’en faire autant",
+  "url": "https://www.01net.com/actualites/course-ia-anthropic-leve-pied-demande-rivaux-faire-autant.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-01T12:03:19+00:00",
+  "excerpt": "Anthropic retarde d’au moins six semaines l’entraînement de son prochain modèle d’IA. Dario Amodei, le patron du géant de l'IA, veut d’abord renforcer la sécurité de ses systèmes. Il réclame aussi des lois pour encadrer la course à l’intelligence artificielle. Le même jour, Sam Altman, patron d’OpenAI, a lui aussi appelé à garder l’IA sous contrôle sans tarder."
+ },
+ {
+  "id": "eafeadbeb060",
+  "title": "Voxtral Transcribe 3: Under the hood.",
+  "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-01T12:00:23+00:00",
+  "excerpt": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience."
+ },
+ {
+  "id": "ab0e05d1184e",
+  "title": "Claire Jagodzinski, : « Le commerce agentique oblige les distributeurs à repenser leur relation client »",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/claire-jagodzinski-le-commerce-agentique-oblige-les-distributeurs-a-repenser-leur-relation-client",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-01T12:00:11+00:00",
+  "excerpt": "Avec le commerce agentique, les consommateurs délèguent leurs recherches et comparaisons de produits à des agents IA.Pour les distributeurs, cette évolution impose de repenser leur visibilité en ligne, la gestion de leurs données et leur relation client, explique Claire Jagodzinski, Senior Manager chez Square Management."
+ },
+ {
+  "id": "9a96ec1d4535",
+  "title": "Raising the stakes for enterprise networks with AI modernization",
+  "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-01T12:00:00+00:00",
+  "excerpt": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…"
+ },
+ {
+  "id": "0d704e75b598",
+  "title": "Doctolib va lancer une IA qui donne des conseils médicaux (et veut que vous l’acceptiez)",
+  "url": "https://www.01net.com/actualites/doctolib-va-lancer-une-ia-qui-donne-des-conseils-medicaux-et-veut-que-vous-lacceptiez.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-01T11:30:09+00:00",
+  "excerpt": "Doctolib a envoyé un mail à ses utilisateurs pour leur parler de deux nouveautés qui arrivent bientôt. Il y a tout d'abord l'historique des patients que ces derniers doivent activer désormais. Mais il y a surtout l'arrivée prochaine d'un chatbot IA qui servira d'accompagnement de santé personnalisé."
+ },
+ {
+  "id": "bd0ad0ab0884",
+  "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-01T10:25:16+00:00",
+  "excerpt": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…"
+ },
+ {
+  "id": "0c87a819f543",
+  "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+  "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-01T10:00:52+00:00",
+  "excerpt": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]"
+ },
+ {
+  "id": "b2d05ee9dd69",
+  "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+  "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-01T10:00:47+00:00",
+  "excerpt": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]"
+ },
+ {
+  "id": "ff35a7aa8d8a",
+  "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+  "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-01T10:00:26+00:00",
+  "excerpt": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]"
+ },
+ {
+  "id": "1dbc30a1f356",
+  "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+  "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-01T10:00:08+00:00",
+  "excerpt": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]"
+ },
+ {
+  "id": "5bb4e6ec6303",
+  "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+  "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-01T10:00:04+00:00",
+  "excerpt": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]"
+ },
+ {
+  "id": "8a04cca33c23",
+  "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+  "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-01T10:00:02+00:00",
+  "excerpt": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]"
+ },
+ {
+  "id": "4e2ebf3156e5",
+  "title": "L'IA transforme le quotidien des forces de vente dans la distribution",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/l-ia-s-invite-dans-le-quotidien-des-commerciaux",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-01T09:21:09+00:00",
+  "excerpt": "À l'occasion de Tech for Retail, Farid Kasi, de Strada Marketing, et Stéphane Renger, fondateur de Sales Apps, ont présenté les évolutions des métiers commerciaux liées à l'IA, entre automatisation des tâches, gain de temps et recentrage sur la relation client."
+ },
+ {
+  "id": "60072efc4ecb",
+  "title": "Eric Boisson président du groupe Zol, « Les entreprises qui n'embauchent plus de jeunes sont mortes dans 10 ou 15 ans »",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/eric-boisson-president-du-groupe-zol-les-entreprises-qui-n-embauchent-plus-de-jeunes-sont-mortes-dans-10-ou-15-ans",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-01T09:09:41+00:00",
+  "excerpt": "Selon une étude menée par HEC en collaboration avec la Banque de France, les embauches en CDI des jeunes âgés de 21 à 29 ans auraient reculé de 28,3 % entre novembre 2022 et mars 2026 dans les professions les plus exposées à l'IA. Face à cette évolution, Eric Boisson, président du groupe Zol, spécialisé dans l'accompagnement des entreprises dans leur transformation digitale, livre son analyse des conséquences de l'IA sur le marché de l'emploi, et plus particulièrement sur l'avenir professionnel des jeunes diplômés."
+ },
+ {
+  "id": "5088db579484",
+  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+  "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-11-30T22:19:21+00:00",
+  "excerpt": "Platform review process can't keep up with \"the recent substantial increase in games.\""
+ },
+ {
+  "id": "e093bb0035b6",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-11-30T22:15:02+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "ad98d0887e32",
+  "title": "China’s new export rules may block US access to robotics hardware",
+  "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-11-30T22:07:30+00:00",
+  "excerpt": "US companies like Tesla still depend heavily on China’s robotics supply chain."
+ },
+ {
+  "id": "1b819ce6dafb",
+  "title": "Amazon takes another shot at productivity software, this time with AI agents",
+  "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-11-30T20:13:36+00:00",
+  "excerpt": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
+ },
+ {
+  "id": "1896c9221e1d",
+  "title": "Week Progress",
+  "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-11-30T19:57:27+00:00",
+  "excerpt": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools"
+ },
+ {
+  "id": "3117468762f0",
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "url": "https://www.crowdgpt.net/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-11-30T19:48:01+00:00",
+  "excerpt": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 598 # Comments: 241"
+ },
+ {
+  "id": "ea67f2ffed49",
+  "title": "Bringing climate risk into focus with GenFocal",
+  "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+  "source": "Google Research",
+  "source_type": "Labo",
+  "published": "2026-11-30T19:25:53+00:00",
+  "excerpt": "Climate & Sustainability"
+ },
+ {
+  "id": "dc902ab0ee5a",
+  "title": "AI has helped crack the No. 1 problem in math. What now?",
+  "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-11-30T18:19:07+00:00",
+  "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…"
+ },
+ {
+  "id": "f0510b51d3ed",
+  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-11-30T17:22:08+00:00",
+  "excerpt": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
+ },
+ {
+  "id": "8aca65860ea3",
+  "title": "How agents are reshaping software engineering",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-11-30T17:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "707585796694",
+  "title": "Here’s what you need to know about AI’s potential threat to encryption",
+  "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-11-30T16:40:30+00:00",
+  "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…"
+ },
+ {
+  "id": "7d9b2122caf5",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-11-30T15:10:01+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "35b69391322d",
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-11-30T15:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "eaa5641d53af",
+  "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+  "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-11-30T14:40:03+00:00",
+  "excerpt": "The former AI partners are trading accusations as they prepare to compete in hardware."
+ },
+ {
+  "id": "81b652dcaf2d",
+  "title": "Australie : le projet de centre de données d'Anthropic suspendu face aux inquiétudes locales",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/australie-le-projet-de-centre-de-donnees-d-anthropic-suspendu-face-aux-inquietudes-locales",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-11-30T14:37:01+00:00",
+  "excerpt": "L’état du Queensland a décidé de geler pendant 60 jours ouvrés l'examen d'un vaste projet de centre de données qui doit accueillir Anthropic. En cause, les besoins énergétiques et hydriques de l'installation, mais aussi l'opposition des riverains et l'absence d'un cadre réglementaire adapté."
+ },
+ {
+  "id": "39c5aa0c0843",
+  "title": "AutoFA: Towards Targeted AI Improvement",
+  "url": "https://huggingface.co/blog/nvidia/autofa",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-11-30T13:56:10+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "08654c12bf15",
+  "title": "Greater Zurich: A frontier lab for physical AI",
+  "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-11-30T13:00:00+00:00",
+  "excerpt": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…"
+ },
+ {
+  "id": "aca57ea8df87",
+  "title": "AI is now smarter than me",
+  "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-11-30T12:56:40+00:00",
+  "excerpt": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 278 # Comments: 291"
+ },
+ {
+  "id": "fa12e3aed886",
+  "title": "Introducing Mistral Multimodal Embed",
+  "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-11-30T12:00:18+00:00",
+  "excerpt": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment."
+ },
+ {
+  "id": "3032eb2f1af8",
+  "title": "Edge AI in wonderland",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-11-30T11:16:32+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "764b97b04e88",
+  "title": "AI learns from us. How can we learn from AI?",
+  "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-11-30T10:00:00+00:00",
+  "excerpt": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…"
+ },
+ {
+  "id": "87475f87f9b0",
+  "title": "Patrimoine numérique : la MAIF fait le choix de la maîtrise technologique",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/patrimoine-numerique-la-maif-fait-le-choix-de-la-maitrise-technologique",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-11-30T08:30:00+00:00",
+  "excerpt": "Développement logiciel en interne, protection des données des sociétaires, réinternalisation des compétences et recours aux solutions européennes : la MAIF fait de la maîtrise de son patrimoine numérique stratégique un enjeu de souveraineté. Guillaume Rincé, CTO de la MAIF, détaille pour Le Monde Informatique les choix technologiques et économiques de cette démarche, ses limites et son prolongement dans l’intelligence artificielle. Cet entretien est un extrait d’une interview grand format à paraître dans les prochains jours dans Le Monde Informatique Mag."
+ },
+ {
+  "id": "d160f2970138",
+  "title": "OpenAI accuse Apple de freiner ses projets de terminaux IA",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-apple-de-freiner-ses-projets-de-terminaux-ia",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-11-30T08:15:00+00:00",
+  "excerpt": "Poursuivi par Apple pour détournement présumé de secrets industriels, OpenAI contre-attaque en justice. L'éditeur de ChatGPT accuse le fabricant de l'iPhone de faire pression sur ses fournisseurs, d'entraver le recrutement d'ingénieurs et de récupérer des informations confidentielles. Le différend porte notamment sur l'accès aux ressources industrielles nécessaires à la fabrication de futurs appareils dédiés à l'intelligence artificielle."
+ },
+ {
+  "id": "56ed04547c65",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-11-30T08:00:00+00:00",
+  "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+ },
+ {
+  "id": "c14e84e29b08",
+  "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-11-29T23:58:09+00:00",
+  "excerpt": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all r"
+ }
+]
