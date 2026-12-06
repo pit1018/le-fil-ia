@@ -1691,5 +1691,71 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-06T13:08:56.842171+00:00"
+ },
+ "f336363ab7e2": {
+  "id": "f336363ab7e2",
+  "titre": "La start-up Anything ferme son générateur d'applications par IA",
+  "resume": "Anything arrête son outil de « vibe-coding », qui permet de créer des applications en décrivant ce qu'on veut à une IA, un an après avoir été valorisée 100 millions de dollars. Elle conseille à ses clients de migrer vers son concurrent Replit.",
+  "pourquoi": "Les utilisateurs d'Anything doivent transférer leurs applications vers un autre service.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-06T21:47:40.884957+00:00"
+ },
+ "1280a6591c24": {
+  "id": "1280a6591c24",
+  "titre": "Saturday Night Live parodie l'audition de Jensen Huang au Sénat",
+  "resume": "L'émission satirique américaine SNL a parodié l'audition au Sénat du patron de Nvidia, Jensen Huang.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-06T21:47:40.884957+00:00"
+ },
+ "ab3860f6a0d5": {
+  "id": "ab3860f6a0d5",
+  "titre": "Le ministre américain de la Justice estime que Nvidia n'a commis aucun crime",
+  "resume": "Le procureur général des États-Unis, Todd Blanche, a défendu Nvidia sur plusieurs plateaux télévisés dimanche, affirmant que l'entreprise n'a commis aucun crime.",
+  "pourquoi": "La position du ministre de la Justice rend moins probables des poursuites fédérales contre le premier fournisseur de puces pour l'IA.",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-06T21:47:40.884957+00:00"
+ },
+ "de9e873ad996": {
+  "id": "de9e873ad996",
+  "titre": "Apple pourrait créer une boutique d'applications dédiée aux agents IA",
+  "resume": "Selon Bloomberg, Apple envisage de regrouper dans un espace dédié les services tiers connectés à Siri, que l'entreprise transforme en assistant capable d'agir seul, dit « agentique ». Une simple section de l'App Store était jusqu'ici évoquée.",
+  "pourquoi": "Les développeurs pourraient disposer d'un nouveau canal de distribution pour leurs services auprès des utilisateurs d'iPhone.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-06T21:47:40.884957+00:00"
+ },
+ "e6b718ed3859": {
+  "id": "e6b718ed3859",
+  "titre": "Le patron de Pangram reconnaît que son détecteur d'IA n'est pas infaillible",
+  "resume": "Max Spero, PDG de Pangram, juge que c'est une erreur de considérer son outil de détection de textes écrits par IA comme infaillible.",
+  "pourquoi": "Enseignants et employeurs qui s'appuient sur ces détecteurs pour sanctionner doivent tenir compte du risque d'erreur.",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-06T21:47:40.884957+00:00"
+ },
+ "59c6f2f7c7df": {
+  "id": "59c6f2f7c7df",
+  "titre": "YouTube cesse de rémunérer la musique générée par IA",
+  "resume": "YouTube supprime la monétisation de la musique générée par IA sur ses plateformes, après des mesures similaires de Tidal et Deezer. Il lance aussi un outil qui repère les imitations de voix d'artistes par IA, en complément de la détection déjà existante pour les vidéos.",
+  "pourquoi": "Les producteurs de morceaux entièrement générés par IA perdent une source de revenus, tandis que les artistes peuvent signaler les clones de leur voix.",
+  "categorie": "Outils",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-06T21:47:40.884957+00:00"
  }
 }

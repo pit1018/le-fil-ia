@@ -1,5 +1,59 @@
 [
  {
+  "id": "f336363ab7e2",
+  "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+  "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-06T21:42:49+00:00",
+  "excerpt": "Anything is recommending that its app-building customers migrate to rival Replit."
+ },
+ {
+  "id": "1280a6591c24",
+  "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+  "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-06T21:03:40+00:00",
+  "excerpt": "This was probably inevitable."
+ },
+ {
+  "id": "ab3860f6a0d5",
+  "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+  "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-06T20:29:22+00:00",
+  "excerpt": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+ },
+ {
+  "id": "de9e873ad996",
+  "title": "Apple could build an App Store for AI agents",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-06T19:11:59+00:00",
+  "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]"
+ },
+ {
+  "id": "e6b718ed3859",
+  "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+  "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-06T16:32:36+00:00",
+  "excerpt": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+ },
+ {
+  "id": "59c6f2f7c7df",
+  "title": "YouTube is demonetizing AI music",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-06T16:21:15+00:00",
+  "excerpt": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]"
+ },
+ {
   "id": "a37603599919",
   "title": "Le niveau d’un enfant de 4 ans : ce pionnier de l’IA tacle les modèles actuels",
   "url": "https://www.01net.com/actualites/le-niveau-dun-enfant-de-4-ans-ce-pionnier-de-lia-tacle-les-modeles-actuels.html",
@@ -10,12 +64,12 @@
  },
  {
   "id": "3472e9852ecd",
-  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
   "source": "Simon Willison",
   "source_type": "Communauté",
   "published": "2026-12-05T23:57:34+00:00",
-  "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , da"
+  "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , da"
  },
  {
   "id": "78c9d60c21dd",
@@ -267,7 +321,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T16:00:11+00:00",
-  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 988 # Comments: 674"
+  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 993 # Comments: 676"
  },
  {
   "id": "9d2088865661",
@@ -303,7 +357,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T13:35:38+00:00",
-  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 616 # Comments: 350"
+  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 620 # Comments: 355"
  },
  {
   "id": "d344f882119e",
@@ -357,7 +411,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T07:24:44+00:00",
-  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 706 # Comments: 480"
+  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 714 # Comments: 481"
  },
  {
   "id": "47e83b3bc47e",
@@ -447,7 +501,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-03T20:58:47+00:00",
-  "excerpt": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 264 # Comments: 242"
+  "excerpt": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 265 # Comments: 242"
  },
  {
   "id": "7f7949af0e25",
@@ -627,7 +681,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-03T08:18:38+00:00",
-  "excerpt": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 547 # Comments: 464"
+  "excerpt": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 548 # Comments: 465"
  },
  {
   "id": "cad03c966a84",
@@ -690,7 +744,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T21:26:00+00:00",
-  "excerpt": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1003 # Comments: 238"
+  "excerpt": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1005 # Comments: 238"
  },
  {
   "id": "f2921a416040",
@@ -744,7 +798,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T14:48:05+00:00",
-  "excerpt": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 275"
+  "excerpt": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 276"
  },
  {
   "id": "13a779a92103",
@@ -753,7 +807,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T14:34:39+00:00",
-  "excerpt": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 497 # Comments: 724"
+  "excerpt": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 498 # Comments: 724"
  },
  {
   "id": "bce2d8672f00",
@@ -780,7 +834,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T11:52:13+00:00",
-  "excerpt": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 448 # Comments: 304"
+  "excerpt": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 450 # Comments: 305"
  },
  {
   "id": "4d4dd61cf45d",
