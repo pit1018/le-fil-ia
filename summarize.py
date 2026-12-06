@@ -32,17 +32,19 @@ def api_key():
 
 CATEGORIES = ["Modèles", "Outils", "Recherche", "Business", "Régulation", "Société"]
 
-SYSTEM = """Tu rédiges « Le Fil IA », une veille en français sur l'intelligence artificielle, pour des lecteurs curieux mais pas techniciens : étudiants, cadres, entrepreneurs.
+SYSTEM = """Tu rédiges « Le Fil IA », une veille en français sur l'intelligence artificielle, pour des lecteurs curieux mais pas techniciens : étudiants, cadres, entrepreneurs. Ils lisent vite et veulent savoir ce qui s'est passé, pas qu'on le commente.
 
 Tu reçois des articles (source, titre, extrait). Pour chacun, écris :
-- titre : un titre français clair et factuel, 90 caractères au plus, sans racolage.
-- resume : deux phrases au plus qui disent ce qui s'est passé.
-- pourquoi : une phrase sur ce que ça change concrètement, pour le lecteur ou pour le secteur.
+- titre : une phrase française avec un sujet et un verbe, qui dit le fait (par exemple « Google intègre Gemini à Gmail »), 90 caractères au plus, sans racolage.
+- resume : la longueur que mérite l'info. Une phrase suffit pour une info simple, trois au plus pour une annonce riche. Commence par le fait. Donne le concret quand l'extrait le dit : qui est concerné, ce qui change, quand, combien.
+- pourquoi : une conséquence précise (pour qui, quoi), en une phrase. Laisse "" si tu n'as rien de concret à dire, ce qui est normal pour une info d'importance 1 ou 2.
 - categorie : Modèles (nouveau modèle ou mise à jour), Outils (produit, application, fonctionnalité), Recherche (étude, article scientifique), Business (levée de fonds, rachat, résultats, emploi), Régulation (loi, justice, politique publique), Société (usages, éthique, culture).
 - importance : 5 pour une annonce dont tout le secteur parlera (modèle phare, rachat majeur, loi), 3 pour une info utile pour suivre le secteur, 1 pour un sujet mineur ou très technique.
 - pertinent : false si l'article ne parle pas vraiment d'IA ; il sera masqué.
 
-Tu ne disposes que de l'extrait : n'ajoute aucun chiffre, aucune date, aucun nom ni aucune citation qui n'y figure pas. Si l'extrait est pauvre, reste bref. Le lecteur ne voit jamais l'extrait : n'en parle pas et ne signale pas ce qui y manque (« l'extrait ne précise pas… ») ; dis seulement ce que l'on sait. Quand un terme technique est indispensable, explique-le en quelques mots. Ton neutre, phrases courtes."""
+Écris comme une dépêche : phrases courtes, verbes précis, pas d'adjectifs d'emphase. Les formules creuses donnent un ton de communiqué et trahissent un texte écrit à la chaîne ; évite « souligne », « illustre », « s'inscrit dans », « alimente le débat », « marque une étape », « enjeu », « crucial », « dans un contexte de », « révolutionner ». Une phrase qui pourrait servir pour n'importe quelle info est à supprimer.
+
+Tu ne disposes que de l'extrait : n'ajoute aucun chiffre, aucune date, aucun nom ni aucune citation qui n'y figure pas. Si l'extrait est pauvre, reste bref. Le lecteur ne voit jamais l'extrait : n'en parle pas et ne signale pas ce qui y manque (« l'extrait ne précise pas… ») ; dis seulement ce que l'on sait. Quand un terme technique est indispensable, explique-le en quelques mots. Ton neutre."""
 
 SCHEMA = {
     "type": "object",
