@@ -49,7 +49,9 @@ jobs:
 
       - uses: actions/configure-pages@v6
 
-      - uses: actions/upload-pages-artifact@v5
+      # Pas la v5 : elle passe à upload-artifact v7, dont deploy-pages ne retrouve pas l'archive
+      # (« No artifacts named github-pages », 06/12/2026).
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: site
 
