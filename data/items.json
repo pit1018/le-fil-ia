@@ -1,5 +1,122 @@
 [
  {
+  "id": "5457142399e3",
+  "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+  "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-07T14:27:44+00:00",
+  "excerpt": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
+ },
+ {
+  "id": "f2ab25699fe3",
+  "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+  "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-07T14:09:15+00:00",
+  "excerpt": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+ },
+ {
+  "id": "db6646c43b59",
+  "title": "Cohere updates its open-source transcription model, launches a nano version",
+  "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-07T14:00:00+00:00",
+  "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
+ },
+ {
+  "id": "84099a80f39a",
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-07T13:52:25+00:00",
+  "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]"
+ },
+ {
+  "id": "713b61aeaf80",
+  "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+  "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-07T13:00:00+00:00",
+  "excerpt": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+ },
+ {
+  "id": "eee069fedd87",
+  "title": "Construit comme un navire, ce géant flottant de Samsung n’accueillera pas de passagers mais des serveurs d’IA",
+  "url": "https://www.01net.com/actualites/construit-comme-un-navire-ce-geant-flottant-de-samsung-naccueillera-pas-de-passagers-mais-des-serveurs-dia.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-07T11:33:00+00:00",
+  "excerpt": "Le chantier naval sud-coréen Samsung Heavy Industries espère décrocher la commande du premier grand centre de données flottant au monde. Deux unités de 50 mégawatts, refroidies par l'eau d'un fleuve texan, qui pourraient être livrées en un an environ."
+ },
+ {
+  "id": "c3e2f9fc7676",
+  "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+  "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-07T11:21:08+00:00",
+  "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…"
+ },
+ {
+  "id": "0f688f55050d",
+  "title": "Alphabrand veut accélérer l'IA dans le marketing",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/alphabrand-veut-accelerer-l-ia-dans-le-marketing",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-07T09:56:00+00:00",
+  "excerpt": "Présentée lors d'Adopt AI, la startup Alphabrand développe une plateforme qui prépare les données des entreprises à l'intelligence artificielle. Pierre Bérard et Jean Knapik défendent une approche fondée sur la structuration des données, leur enrichissement et l'expertise marketing pour accélérer les décisions et les processus d'innovation."
+ },
+ {
+  "id": "bbb2c253e8f0",
+  "title": "Souveraineté numérique : comment accélérer l'IA sans perdre le contrôle ?",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/souverainete-numerique-comment-accelerer-l-ia-sans-perdre-le-controle",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-07T09:37:01+00:00",
+  "excerpt": "Lors d'une conférence organisée à Adopt AI, Nicolas Gaudillière (Capgemini Invent), Laurent Lemaire (Bleu) et Philippe Limantour (Microsoft France) ont débattu des enjeux de souveraineté numérique à l'heure de l'intelligence artificielle. Entre maîtrise des dépendances technologiques, cloud de confiance et continuité des activités, les entreprises doivent trouver un équilibre entre autonomie et capacité d'innovation."
+ },
+ {
+  "id": "d3d5dd5c271a",
+  "title": "« Pas une menace immédiate » : OpenAI et Anthropic découvrent des failles cachées dans le chiffrement d’Internet",
+  "url": "https://www.01net.com/actualites/pas-une-menace-immediate-openai-et-anthropic-decouvrent-des-failles-cachees-dans-le-chiffrement-dinternet.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-07T08:18:55+00:00",
+  "excerpt": "OpenAI et Anthropic révèlent avoir fait des découvertes majeures concernant le chiffrement d'Internet. Les deux géants confirment que leurs IA ont permis de repérer des faiblesses dans le fonctionnement de la cryptographie. Ces découvertes clés ont poussé la NSA, et plusieurs autres agences fédérales, à émettre un avertissement à l'ensemble de l'industrie.. Les deux rois de l'IA assurent toutefois qu'il n'y a pas de « menace immédiate »."
+ },
+ {
+  "id": "e1c39e89ecea",
+  "title": "DeepSeek pourrait restreindre l'ouverture de ses modèles d'IA les plus puissants",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-pourrait-restreindre-l-ouverture-de-ses-modeles-d-ia-les-plus-puissants",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-07T08:10:01+00:00",
+  "excerpt": "Le laboratoire chinois DeepSeek a présenté une politique de gestion des risques susceptible de limiter la diffusion des poids de ses futurs modèles d'intelligence artificielle. Le dispositif prévoit trois niveaux d'évaluation et des restrictions pour les systèmes présentant des capacités jugées dangereuses. Une évolution pour un acteur qui a construit sa réputation sur l'ouverture de ses modèles."
+ },
+ {
+  "id": "a5908a6830ab",
+  "title": "Des neurones vivants pour faire fonctionner un ordinateur : une technologie qui pourrait révolutionner l’IA ?",
+  "url": "https://www.01net.com/actualites/neurones-vivants-ordinateur-ia.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-07T06:30:44+00:00",
+  "excerpt": "Pour répondre aux besoins énergétiques grandissants de l'intelligence artificielle, des chercheurs explorent une piste pour le moins surprenante : s'inspirer directement du cerveau humain."
+ },
+ {
+  "id": "21811669dfc5",
+  "title": "LLM UI Smells & How to Avoid Them",
+  "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-07T05:33:18+00:00",
+  "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses"
+ },
+ {
   "id": "f336363ab7e2",
   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
@@ -25,6 +142,15 @@
   "source_type": "Presse",
   "published": "2026-12-06T20:29:22+00:00",
   "excerpt": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+ },
+ {
+  "id": "2fd1b547f226",
+  "title": "NSA weighing restrictions on AI-powered cryptography work",
+  "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-06T20:29:13+00:00",
+  "excerpt": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 408 # Comments: 408"
  },
  {
   "id": "de9e873ad996",
@@ -96,7 +222,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-05T21:20:56+00:00",
-  "excerpt": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 201 # Comments: 92"
+  "excerpt": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 204 # Comments: 94"
  },
  {
   "id": "03ab832ce195",
@@ -142,15 +268,6 @@
   "source_type": "Presse",
   "published": "2026-12-05T16:45:11+00:00",
   "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
- },
- {
-  "id": "84099a80f39a",
-  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-  "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-05T14:09:12+00:00",
-  "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]"
  },
  {
   "id": "ae07b6e34776",
@@ -232,6 +349,15 @@
   "source_type": "Presse",
   "published": "2026-12-04T22:07:35+00:00",
   "excerpt": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+ },
+ {
+  "id": "7afd87365305",
+  "title": "Welcome to the age of AI paranoia",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-04T21:47:34+00:00",
+  "excerpt": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]"
  },
  {
   "id": "a37aed59ac67",
@@ -330,7 +456,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T16:00:11+00:00",
-  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 996 # Comments: 677"
+  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 1000 # Comments: 679"
  },
  {
   "id": "9d2088865661",
@@ -366,7 +492,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T13:35:38+00:00",
-  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 620 # Comments: 356"
+  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 623 # Comments: 356"
  },
  {
   "id": "d344f882119e",
@@ -420,7 +546,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T07:24:44+00:00",
-  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 717 # Comments: 486"
+  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 724 # Comments: 487"
  },
  {
   "id": "47e83b3bc47e",
@@ -816,7 +942,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T14:34:39+00:00",
-  "excerpt": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 498 # Comments: 724"
+  "excerpt": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 498 # Comments: 726"
  },
  {
   "id": "bce2d8672f00",
@@ -843,7 +969,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T11:52:13+00:00",
-  "excerpt": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 450 # Comments: 306"
+  "excerpt": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 452 # Comments: 306"
  },
  {
   "id": "4d4dd61cf45d",
@@ -1348,113 +1474,5 @@
   "source_type": "Labo",
   "published": "2026-11-30T15:10:01+00:00",
   "excerpt": ""
- },
- {
-  "id": "35b69391322d",
-  "title": "We're rolling out a new model training control for Search Services History.",
-  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-11-30T15:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "eaa5641d53af",
-  "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-  "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-11-30T14:40:03+00:00",
-  "excerpt": "The former AI partners are trading accusations as they prepare to compete in hardware."
- },
- {
-  "id": "81b652dcaf2d",
-  "title": "Australie : le projet de centre de données d'Anthropic suspendu face aux inquiétudes locales",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/australie-le-projet-de-centre-de-donnees-d-anthropic-suspendu-face-aux-inquietudes-locales",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-11-30T14:37:01+00:00",
-  "excerpt": "L’état du Queensland a décidé de geler pendant 60 jours ouvrés l'examen d'un vaste projet de centre de données qui doit accueillir Anthropic. En cause, les besoins énergétiques et hydriques de l'installation, mais aussi l'opposition des riverains et l'absence d'un cadre réglementaire adapté."
- },
- {
-  "id": "39c5aa0c0843",
-  "title": "AutoFA: Towards Targeted AI Improvement",
-  "url": "https://huggingface.co/blog/nvidia/autofa",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-11-30T13:56:10+00:00",
-  "excerpt": ""
- },
- {
-  "id": "08654c12bf15",
-  "title": "Greater Zurich: A frontier lab for physical AI",
-  "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-11-30T13:00:00+00:00",
-  "excerpt": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…"
- },
- {
-  "id": "aca57ea8df87",
-  "title": "AI is now smarter than me",
-  "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-11-30T12:56:40+00:00",
-  "excerpt": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 278 # Comments: 291"
- },
- {
-  "id": "fa12e3aed886",
-  "title": "Introducing Mistral Multimodal Embed",
-  "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-  "source": "Mistral AI",
-  "source_type": "Labo",
-  "published": "2026-11-30T12:00:18+00:00",
-  "excerpt": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment."
- },
- {
-  "id": "3032eb2f1af8",
-  "title": "Edge AI in wonderland",
-  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-11-30T11:16:32+00:00",
-  "excerpt": ""
- },
- {
-  "id": "764b97b04e88",
-  "title": "AI learns from us. How can we learn from AI?",
-  "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-11-30T10:00:00+00:00",
-  "excerpt": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…"
- },
- {
-  "id": "87475f87f9b0",
-  "title": "Patrimoine numérique : la MAIF fait le choix de la maîtrise technologique",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/patrimoine-numerique-la-maif-fait-le-choix-de-la-maitrise-technologique",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-11-30T08:30:00+00:00",
-  "excerpt": "Développement logiciel en interne, protection des données des sociétaires, réinternalisation des compétences et recours aux solutions européennes : la MAIF fait de la maîtrise de son patrimoine numérique stratégique un enjeu de souveraineté. Guillaume Rincé, CTO de la MAIF, détaille pour Le Monde Informatique les choix technologiques et économiques de cette démarche, ses limites et son prolongement dans l’intelligence artificielle. Cet entretien est un extrait d’une interview grand format à paraître dans les prochains jours dans Le Monde Informatique Mag."
- },
- {
-  "id": "d160f2970138",
-  "title": "OpenAI accuse Apple de freiner ses projets de terminaux IA",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-apple-de-freiner-ses-projets-de-terminaux-ia",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-11-30T08:15:00+00:00",
-  "excerpt": "Poursuivi par Apple pour détournement présumé de secrets industriels, OpenAI contre-attaque en justice. L'éditeur de ChatGPT accuse le fabricant de l'iPhone de faire pression sur ses fournisseurs, d'entraver le recrutement d'ingénieurs et de récupérer des informations confidentielles. Le différend porte notamment sur l'accès aux ressources industrielles nécessaires à la fabrication de futurs appareils dédiés à l'intelligence artificielle."
- },
- {
-  "id": "56ed04547c65",
-  "title": "Netomi unlocks the agentic web for the enterprise",
-  "url": "https://openai.com/business/customer-stories/netomi-2026",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-11-30T08:00:00+00:00",
-  "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
  }
 ]

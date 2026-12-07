@@ -1768,5 +1768,159 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-07T03:19:51.225351+00:00"
+ },
+ "5457142399e3": {
+  "id": "5457142399e3",
+  "titre": "Tidal supprime 29 millions de morceaux générés par IA",
+  "resume": "Tidal retire 29 millions de chansons générées par IA de son catalogue. Environ 85 000 morceaux de ce type arrivent chaque jour sur la plateforme, et 96 % ne sont jamais écoutés.",
+  "pourquoi": "Les producteurs de musique générée en masse par IA perdent un canal de diffusion sur Tidal.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:06.015458+00:00"
+ },
+ "f2ab25699fe3": {
+  "id": "f2ab25699fe3",
+  "titre": "Tesla et SpaceX renoncent à leur fusion",
+  "resume": "Tesla et SpaceX abandonnent leur projet de fusion après un désaccord sur la valorisation. Tesla dissout aussi le comité spécial créé pour gérer l'opération.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:06.015458+00:00"
+ },
+ "db6646c43b59": {
+  "id": "db6646c43b59",
+  "titre": "Cohere met à jour son modèle de transcription et lance une version nano",
+  "resume": "Cohere publie une nouvelle version de son modèle open source de transcription vocale, ainsi qu'une déclinaison « nano », plus légère. Le modèle dispose d'un mode qui nettoie la parole, adapté à la dictée.",
+  "pourquoi": "",
+  "categorie": "Modèles",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:06.015458+00:00"
+ },
+ "713b61aeaf80": {
+  "id": "713b61aeaf80",
+  "titre": "QIZ Security lève 19 millions de dollars pour le chiffrement",
+  "resume": "La start-up QIZ Security lève 19 millions de dollars en série A pour développer ses outils de chiffrement des données.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 1,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:06.015458+00:00"
+ },
+ "eee069fedd87": {
+  "id": "eee069fedd87",
+  "titre": "Samsung Heavy Industries vise un centre de données flottant au Texas",
+  "resume": "Le chantier naval sud-coréen Samsung Heavy Industries veut construire le premier grand centre de données flottant pour l'IA. Le projet compte deux unités de 50 mégawatts, refroidies par l'eau d'un fleuve texan, livrables en un an environ.",
+  "pourquoi": "Installer les serveurs sur l'eau permettrait de les refroidir sans construire de bâtiment à terre.",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:06.015458+00:00"
+ },
+ "c3e2f9fc7676": {
+  "id": "c3e2f9fc7676",
+  "titre": "Le directeur scientifique d'OpenAI appelle à fixer un point d'arrêt",
+  "resume": "Jakub Pachocki, directeur scientifique d'OpenAI, plaide pour définir un « point d'arrêt » au développement de l'IA. Il dit craindre surtout une course aux armements entre acteurs de l'IA.",
+  "pourquoi": "Cet appel vient du responsable scientifique d'une entreprise qui développe elle-même les modèles les plus avancés.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:06.015458+00:00"
+ },
+ "0f688f55050d": {
+  "id": "0f688f55050d",
+  "titre": "Alphabrand prépare les données des entreprises pour l'IA marketing",
+  "resume": "La start-up Alphabrand, présentée au salon Adopt AI, développe une plateforme qui structure et enrichit les données des entreprises pour les rendre exploitables par l'IA dans le marketing.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:06.015458+00:00"
+ },
+ "bbb2c253e8f0": {
+  "id": "bbb2c253e8f0",
+  "titre": "Capgemini, Bleu et Microsoft débattent de souveraineté et d'IA",
+  "resume": "À Adopt AI, des représentants de Capgemini Invent, Bleu et Microsoft France ont discuté de la manière dont les entreprises peuvent adopter l'IA en limitant leur dépendance technologique, notamment via le cloud de confiance.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:06.015458+00:00"
+ },
+ "d3d5dd5c271a": {
+  "id": "d3d5dd5c271a",
+  "titre": "Les IA d'OpenAI et Anthropic repèrent des failles dans le chiffrement d'Internet",
+  "resume": "OpenAI et Anthropic annoncent que leurs IA ont détecté des faiblesses dans la cryptographie qui protège Internet. La NSA et d'autres agences fédérales américaines ont adressé un avertissement à l'industrie. Les deux entreprises assurent qu'il n'y a pas de menace immédiate.",
+  "pourquoi": "Les éditeurs de logiciels et de services en ligne pourraient devoir revoir leurs protocoles de chiffrement.",
+  "categorie": "Recherche",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:06.015458+00:00"
+ },
+ "e1c39e89ecea": {
+  "id": "e1c39e89ecea",
+  "titre": "DeepSeek pourrait cesser de publier ses modèles les plus puissants",
+  "resume": "Le laboratoire chinois DeepSeek adopte une politique de gestion des risques à trois niveaux d'évaluation. Les modèles jugés dangereux pourraient ne plus voir leurs poids (les paramètres qui permettent de faire tourner le modèle) diffusés librement.",
+  "pourquoi": "Les développeurs qui s'appuient sur les modèles ouverts de DeepSeek pourraient perdre l'accès à ses futures versions les plus avancées.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:06.015458+00:00"
+ },
+ "a5908a6830ab": {
+  "id": "a5908a6830ab",
+  "titre": "Des chercheurs utilisent des neurones vivants pour faire calculer des ordinateurs",
+  "resume": "Des chercheurs explorent des ordinateurs fonctionnant avec des neurones vivants, inspirés du cerveau humain. L'objectif est de réduire la consommation d'énergie de l'IA, qui ne cesse d'augmenter.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:13.889017+00:00"
+ },
+ "21811669dfc5": {
+  "id": "21811669dfc5",
+  "titre": "Un recueil liste les défauts typiques des interfaces conçues par IA",
+  "resume": "Taylor Finley a rassemblé les tics visuels des interfaces générées par des modèles comme Claude, relayés par le développeur Simon Willison. Parmi eux : de petits sous-titres en majuscules au-dessus des sections, ou des mentions ajoutées sans raison comme « tous les fichiers sont traités localement dans votre navigateur ».",
+  "pourquoi": "Les concepteurs qui utilisent l'IA pour leurs interfaces disposent d'une liste de défauts à corriger avant publication.",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:13.889017+00:00"
+ },
+ "2fd1b547f226": {
+  "id": "2fd1b547f226",
+  "titre": "La NSA envisage de restreindre les travaux de cryptographie assistés par IA",
+  "resume": "L'agence de renseignement américaine NSA étudie des restrictions sur les travaux de cryptographie menés avec l'aide de l'IA, selon Reuters.",
+  "pourquoi": "Les chercheurs et entreprises qui utilisent l'IA pour concevoir ou casser des systèmes de chiffrement pourraient voir leurs travaux encadrés aux États-Unis.",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:13.889017+00:00"
+ },
+ "7afd87365305": {
+  "id": "7afd87365305",
+  "titre": "Le public soupçonne l'IA partout dans les films et séries",
+  "resume": "Hollywood recourt de plus en plus à l'IA, mais une partie du public refuse les œuvres qui contiennent des éléments générés par machine. Les studios taisent donc souvent leur usage de ces outils, et des spectateurs finissent par voir de l'IA là où il n'y en a pas.",
+  "pourquoi": "Les studios qui cachent leur usage de l'IA exposent aussi les œuvres faites sans elle à des accusations.",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T15:03:13.889017+00:00"
  }
 }
