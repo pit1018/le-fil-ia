@@ -90,6 +90,15 @@
   "excerpt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]"
  },
  {
+  "id": "041cd0e431e3",
+  "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+  "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-05T21:20:56+00:00",
+  "excerpt": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 201 # Comments: 92"
+ },
+ {
   "id": "03ab832ce195",
   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -321,7 +330,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T16:00:11+00:00",
-  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 993 # Comments: 676"
+  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 996 # Comments: 677"
  },
  {
   "id": "9d2088865661",
@@ -357,7 +366,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T13:35:38+00:00",
-  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 620 # Comments: 355"
+  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 620 # Comments: 356"
  },
  {
   "id": "d344f882119e",
@@ -411,7 +420,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T07:24:44+00:00",
-  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 714 # Comments: 481"
+  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 717 # Comments: 486"
  },
  {
   "id": "47e83b3bc47e",
@@ -681,7 +690,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-03T08:18:38+00:00",
-  "excerpt": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 548 # Comments: 465"
+  "excerpt": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 548 # Comments: 464"
  },
  {
   "id": "cad03c966a84",
@@ -798,7 +807,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T14:48:05+00:00",
-  "excerpt": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 276"
+  "excerpt": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 277"
  },
  {
   "id": "13a779a92103",
@@ -834,7 +843,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T11:52:13+00:00",
-  "excerpt": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 450 # Comments: 305"
+  "excerpt": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 450 # Comments: 306"
  },
  {
   "id": "4d4dd61cf45d",
@@ -906,7 +915,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T01:56:11+00:00",
-  "excerpt": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 472 # Comments: 201"
+  "excerpt": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 473 # Comments: 201"
  },
  {
   "id": "bf6d309d265a",
@@ -1447,14 +1456,5 @@
   "source_type": "Labo",
   "published": "2026-11-30T08:00:00+00:00",
   "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
- },
- {
-  "id": "c14e84e29b08",
-  "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-11-29T23:58:09+00:00",
-  "excerpt": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all r"
  }
 ]

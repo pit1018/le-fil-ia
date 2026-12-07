@@ -1757,5 +1757,16 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-06T21:47:40.884957+00:00"
+ },
+ "041cd0e431e3": {
+  "id": "041cd0e431e3",
+  "titre": "Le Brésil réclame des comptes à Google pour de faux médecins IA sur YouTube",
+  "resume": "Le Brésil s'en prend à Google au sujet de vidéos YouTube mettant en scène de faux médecins générés par IA, et lui en fait porter le coût.",
+  "pourquoi": "Les plateformes vidéo pourraient devoir répondre financièrement des contenus de santé trompeurs créés par IA qu'elles diffusent.",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-07T03:19:51.225351+00:00"
  }
 }
