@@ -1,5 +1,158 @@
 [
  {
+  "id": "f86062a39cd2",
+  "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+  "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-08T16:12:03+00:00",
+  "excerpt": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+ },
+ {
+  "id": "e4b89381288c",
+  "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+  "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T16:00:00+00:00",
+  "excerpt": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+ },
+ {
+  "id": "330596fd3a77",
+  "title": "Nori launches an AI agent to help families manage their everyday lives",
+  "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T16:00:00+00:00",
+  "excerpt": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+ },
+ {
+  "id": "dd2c7da6bb0e",
+  "title": "Nvidia keeps finding out about chip diversion from journalists",
+  "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T15:47:40+00:00",
+  "excerpt": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
+ },
+ {
+  "id": "168f06d52528",
+  "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+  "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-08T15:46:52+00:00",
+  "excerpt": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]"
+ },
+ {
+  "id": "0b5b3ee92d12",
+  "title": "Roblox brings its AI game creation tool Build to the US",
+  "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T15:41:08+00:00",
+  "excerpt": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+ },
+ {
+  "id": "735d35294e09",
+  "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+  "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T15:01:22+00:00",
+  "excerpt": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+ },
+ {
+  "id": "bc43c86f3078",
+  "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+  "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-08T14:30:39+00:00",
+  "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+ },
+ {
+  "id": "1d57f0c6bde2",
+  "title": "The Verge’s 2026 in review",
+  "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-08T14:10:00+00:00",
+  "excerpt": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]"
+ },
+ {
+  "id": "40fed6cb80fa",
+  "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+  "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T14:00:00+00:00",
+  "excerpt": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats."
+ },
+ {
+  "id": "f5057674b758",
+  "title": "New York Times sues SpaceX over Grok copyright infringement",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-08T13:09:28+00:00",
+  "excerpt": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]"
+ },
+ {
+  "id": "3959e130ad60",
+  "title": "Amazon dévoile FAR-1, un modèle multimodal dédié à la robotique",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/amazon-devoile-far-1-un-modele-multimodal-dedie-a-la-robotique",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-08T11:22:19+00:00",
+  "excerpt": "Selon les évaluations publiées par ses équipes, le modèle dépasse plusieurs modèles généralistes et spécialisés sur certaines tâches visuelles, dont GPT-6 Astra et Claude Fable 5.2."
+ },
+ {
+  "id": "d225005933e1",
+  "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+  "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T11:00:00+00:00",
+  "excerpt": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
+ },
+ {
+  "id": "008d127f1b12",
+  "title": "Nvidia : un actionnaire poursuit le conseil pour avoir réintégré Jensen Huang",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/nvidia-un-actionnaire-poursuit-le-conseil-pour-avoir-reintegre-jensen-huang",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-08T07:45:00+00:00",
+  "excerpt": "Un actionnaire de Nvidia a engagé une procédure judiciaire contre Jensen Huang et le conseil d'administration du fabricant de puces, accusés d'avoir manqué à leurs obligations en réinstallant le dirigeant après sa démission. Cette plainte intervient alors que les autorités américaines enquêtent sur ses liens avec une ancienne responsable d'une entreprise soupçonnée d'avoir détourné des accélérateurs d'IA vers la Chine."
+ },
+ {
+  "id": "0eb8cbbc7c80",
+  "title": "Microsoft ouvre Copilot Code aux testeurs Windows aux États-Unis et au Canada",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-ouvre-copilot-code-aux-testeurs-windows-aux-etats-unis-et-au-canada",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-08T07:45:00+00:00",
+  "excerpt": "Microsoft étend les capacités de son assistant Copilot avec un environnement capable de créer des applications et des scripts à partir d'instructions en langage naturel. Accessible en préversion aux membres du programme Windows Insider aux États-Unis et au Canada, Copilot Code s'appuie sur les modèles d'OpenAI et d'Anthropic. Son arrivée en Europe pour les particuliers reste sans calendrier."
+ },
+ {
+  "id": "9d8294588bf0",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "url": "https://openai.com/index/millennium-expands-openai-access",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-08T05:00:00+00:00",
+  "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+ },
+ {
+  "id": "58b934a41ffd",
+  "title": "Post-quantum SSH on the Hub",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-08T00:00:00+00:00",
+  "excerpt": ""
+ },
+ {
   "id": "a941d232ddf2",
   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
   "url": "https://simonwillison.net/2026/Dec/7/llm/",
@@ -117,15 +270,6 @@
   "excerpt": "Après avoir levé 28 M€ en septembre et conclu un partenariat de recherche avec Inria, Arlequin AI se rapproche de Scaleway pour accroître ses capacités de calcul. La jeune entreprise française veut accélérer l'entraînement de ses réseaux de neurones topologiques sur des infrastructures européennes équipées notamment de GPU Nvidia B300. Les modalités techniques et financières de l'accord restent à préciser."
  },
  {
-  "id": "bc43c86f3078",
-  "title": "Ars Live: How to make sure AI benefits society",
-  "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-07T16:00:39+00:00",
-  "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
- },
- {
   "id": "01fef3f40621",
   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
@@ -133,6 +277,15 @@
   "source_type": "Presse",
   "published": "2026-12-07T15:47:33+00:00",
   "excerpt": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+ },
+ {
+  "id": "d4327896f5ce",
+  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "url": "https://news.ycombinator.com/item?id=50796504",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-07T15:39:06+00:00",
+  "excerpt": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output. This is not to say workflows don't matter at all but they are kind of personal in terms of how people like to work, tasks they need to "
  },
  {
   "id": "66e1a961f81f",
@@ -243,6 +396,15 @@
   "excerpt": "Le laboratoire chinois DeepSeek a présenté une politique de gestion des risques susceptible de limiter la diffusion des poids de ses futurs modèles d'intelligence artificielle. Le dispositif prévoit trois niveaux d'évaluation et des restrictions pour les systèmes présentant des capacités jugées dangereuses. Une évolution pour un acteur qui a construit sa réputation sur l'ouverture de ses modèles."
  },
  {
+  "id": "c23e5b105743",
+  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+  "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-07T07:08:03+00:00",
+  "excerpt": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 255 # Comments: 102"
+ },
+ {
   "id": "370e6ca039d1",
   "title": "datasette-llm 0.3a0",
   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
@@ -312,7 +474,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-06T20:29:13+00:00",
-  "excerpt": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 408 # Comments: 408"
+  "excerpt": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 477 # Comments: 499"
  },
  {
   "id": "de9e873ad996",
@@ -384,7 +546,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-05T21:20:56+00:00",
-  "excerpt": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 204 # Comments: 94"
+  "excerpt": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 206 # Comments: 95"
  },
  {
   "id": "03ab832ce195",
@@ -609,7 +771,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T16:00:11+00:00",
-  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 1000 # Comments: 679"
+  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 1005 # Comments: 680"
  },
  {
   "id": "9d2088865661",
@@ -645,7 +807,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T13:35:38+00:00",
-  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 623 # Comments: 356"
+  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 627 # Comments: 356"
  },
  {
   "id": "d344f882119e",
@@ -699,7 +861,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T07:24:44+00:00",
-  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 724 # Comments: 487"
+  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 739 # Comments: 499"
  },
  {
   "id": "47e83b3bc47e",
@@ -789,7 +951,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-03T20:58:47+00:00",
-  "excerpt": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 265 # Comments: 242"
+  "excerpt": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 265 # Comments: 241"
  },
  {
   "id": "7f7949af0e25",
@@ -969,7 +1131,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-03T08:18:38+00:00",
-  "excerpt": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 548 # Comments: 464"
+  "excerpt": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 549 # Comments: 468"
  },
  {
   "id": "cad03c966a84",
@@ -1032,7 +1194,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T21:26:00+00:00",
-  "excerpt": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1005 # Comments: 238"
+  "excerpt": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1008 # Comments: 237"
  },
  {
   "id": "f2921a416040",
@@ -1062,6 +1224,15 @@
   "excerpt": "Google's voice models are finally getting the Gemini 4 treatment."
  },
  {
+  "id": "8aac28745f51",
+  "title": "AI adoption is an org design problem",
+  "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-02T18:22:32+00:00",
+  "excerpt": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 202 # Comments: 183"
+ },
+ {
   "id": "1892b127ca8e",
   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -1086,7 +1257,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T14:48:05+00:00",
-  "excerpt": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 277"
+  "excerpt": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 278"
  },
  {
   "id": "13a779a92103",
@@ -1095,7 +1266,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T14:34:39+00:00",
-  "excerpt": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 498 # Comments: 726"
+  "excerpt": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 501 # Comments: 728"
  },
  {
   "id": "bce2d8672f00",
@@ -1122,7 +1293,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T11:52:13+00:00",
-  "excerpt": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 452 # Comments: 306"
+  "excerpt": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 454 # Comments: 306"
  },
  {
   "id": "4d4dd61cf45d",
@@ -1330,194 +1501,5 @@
   "source_type": "Labo",
   "published": "2026-12-01T16:58:29+00:00",
   "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
- },
- {
-  "id": "574d73863e27",
-  "title": "OpenAI and AWS expand partnership at re:Invent",
-  "url": "https://openai.com/index/openai-aws-reinvent-2026",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-01T16:30:00+00:00",
-  "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
- },
- {
-  "id": "84c55c0383d4",
-  "title": "Quoting Josh Dunsterville",
-  "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-01T16:10:18+00:00",
-  "excerpt": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor"
- },
- {
-  "id": "9481c9bad7bc",
-  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-01T15:50:26+00:00",
-  "excerpt": ""
- },
- {
-  "id": "a3190c09669c",
-  "title": "Building the next cognitive network",
-  "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-01T15:00:00+00:00",
-  "excerpt": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…"
- },
- {
-  "id": "83f81a3e0e36",
-  "title": "La désinformation n’a jamais coûté aussi cher et le coupable n’est pas surprenant",
-  "url": "https://www.01net.com/actualites/la-desinformation-na-jamais-coute-aussi-cher-et-le-coupable-nest-pas-surprenant.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-01T13:01:39+00:00",
-  "excerpt": "En 2025, la désinformation aurait coûté près de 700 milliards de dollars. Un chiffre en forte augmentation et ce n'est pas pour rien : l'intelligence artificielle permet de mener des campagnes toujours plus rapides et toujours plus fortes."
- },
- {
-  "id": "a599c67566d2",
-  "title": "Securing the enterprise with AI detection and response",
-  "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-01T13:00:00+00:00",
-  "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…"
- },
- {
-  "id": "8240c66d1894",
-  "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-  "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-01T12:13:00+00:00",
-  "excerpt": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 248 # Comments: 191"
- },
- {
-  "id": "3fb9f25759f0",
-  "title": "Course à l’IA : Anthropic lève le pied et demande à ses rivaux d’en faire autant",
-  "url": "https://www.01net.com/actualites/course-ia-anthropic-leve-pied-demande-rivaux-faire-autant.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-01T12:03:19+00:00",
-  "excerpt": "Anthropic retarde d’au moins six semaines l’entraînement de son prochain modèle d’IA. Dario Amodei, le patron du géant de l'IA, veut d’abord renforcer la sécurité de ses systèmes. Il réclame aussi des lois pour encadrer la course à l’intelligence artificielle. Le même jour, Sam Altman, patron d’OpenAI, a lui aussi appelé à garder l’IA sous contrôle sans tarder."
- },
- {
-  "id": "eafeadbeb060",
-  "title": "Voxtral Transcribe 3: Under the hood.",
-  "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-  "source": "Mistral AI",
-  "source_type": "Labo",
-  "published": "2026-12-01T12:00:23+00:00",
-  "excerpt": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience."
- },
- {
-  "id": "ab0e05d1184e",
-  "title": "Claire Jagodzinski, : « Le commerce agentique oblige les distributeurs à repenser leur relation client »",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/claire-jagodzinski-le-commerce-agentique-oblige-les-distributeurs-a-repenser-leur-relation-client",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-01T12:00:11+00:00",
-  "excerpt": "Avec le commerce agentique, les consommateurs délèguent leurs recherches et comparaisons de produits à des agents IA.Pour les distributeurs, cette évolution impose de repenser leur visibilité en ligne, la gestion de leurs données et leur relation client, explique Claire Jagodzinski, Senior Manager chez Square Management."
- },
- {
-  "id": "9a96ec1d4535",
-  "title": "Raising the stakes for enterprise networks with AI modernization",
-  "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-01T12:00:00+00:00",
-  "excerpt": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…"
- },
- {
-  "id": "0d704e75b598",
-  "title": "Doctolib va lancer une IA qui donne des conseils médicaux (et veut que vous l’acceptiez)",
-  "url": "https://www.01net.com/actualites/doctolib-va-lancer-une-ia-qui-donne-des-conseils-medicaux-et-veut-que-vous-lacceptiez.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-01T11:30:09+00:00",
-  "excerpt": "Doctolib a envoyé un mail à ses utilisateurs pour leur parler de deux nouveautés qui arrivent bientôt. Il y a tout d'abord l'historique des patients que ces derniers doivent activer désormais. Mais il y a surtout l'arrivée prochaine d'un chatbot IA qui servira d'accompagnement de santé personnalisé."
- },
- {
-  "id": "bd0ad0ab0884",
-  "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-  "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-01T10:25:16+00:00",
-  "excerpt": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…"
- },
- {
-  "id": "0c87a819f543",
-  "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-  "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-01T10:00:52+00:00",
-  "excerpt": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]"
- },
- {
-  "id": "b2d05ee9dd69",
-  "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-  "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-01T10:00:47+00:00",
-  "excerpt": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]"
- },
- {
-  "id": "ff35a7aa8d8a",
-  "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-  "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-01T10:00:26+00:00",
-  "excerpt": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]"
- },
- {
-  "id": "1dbc30a1f356",
-  "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-  "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-01T10:00:08+00:00",
-  "excerpt": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]"
- },
- {
-  "id": "5bb4e6ec6303",
-  "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-  "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-01T10:00:04+00:00",
-  "excerpt": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]"
- },
- {
-  "id": "8a04cca33c23",
-  "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-  "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-01T10:00:02+00:00",
-  "excerpt": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]"
- },
- {
-  "id": "4e2ebf3156e5",
-  "title": "L'IA transforme le quotidien des forces de vente dans la distribution",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/l-ia-s-invite-dans-le-quotidien-des-commerciaux",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-01T09:21:09+00:00",
-  "excerpt": "À l'occasion de Tech for Retail, Farid Kasi, de Strada Marketing, et Stéphane Renger, fondateur de Sales Apps, ont présenté les évolutions des métiers commerciaux liées à l'IA, entre automatisation des tâches, gain de temps et recentrage sur la relation client."
- },
- {
-  "id": "60072efc4ecb",
-  "title": "Eric Boisson président du groupe Zol, « Les entreprises qui n'embauchent plus de jeunes sont mortes dans 10 ou 15 ans »",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/eric-boisson-president-du-groupe-zol-les-entreprises-qui-n-embauchent-plus-de-jeunes-sont-mortes-dans-10-ou-15-ans",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-01T09:09:41+00:00",
-  "excerpt": "Selon une étude menée par HEC en collaboration avec la Banque de France, les embauches en CDI des jeunes âgés de 21 à 29 ans auraient reculé de 28,3 % entre novembre 2022 et mars 2026 dans les professions les plus exposées à l'IA. Face à cette évolution, Eric Boisson, président du groupe Zol, spécialisé dans l'accompagnement des entreprises dans leur transformation digitale, livre son analyse des conséquences de l'IA sur le marché de l'emploi, et plus particulièrement sur l'avenir professionnel des jeunes diplômés."
  }
 ]
