@@ -1,5 +1,149 @@
 [
  {
+  "id": "a941d232ddf2",
+  "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+  "url": "https://simonwillison.net/2026/Dec/7/llm/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-07T23:57:32+00:00",
+  "excerpt": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't ev"
+ },
+ {
+  "id": "b9c85b8a1882",
+  "title": "Instinct and DoorDash team up for agent-led deliveries",
+  "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-07T23:21:34+00:00",
+  "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+ },
+ {
+  "id": "f54128ca3bfc",
+  "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+  "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-07T22:09:17+00:00",
+  "excerpt": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]"
+ },
+ {
+  "id": "a465ea7fa9e6",
+  "title": "A web app for running live transcription through Cohere Transcribe 2",
+  "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-07T21:46:56+00:00",
+  "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration -"
+ },
+ {
+  "id": "9b4ea3bd6d90",
+  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-07T21:23:35+00:00",
+  "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+ },
+ {
+  "id": "3f1b15fb070a",
+  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-07T20:41:43+00:00",
+  "excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]"
+ },
+ {
+  "id": "9c635c989ec3",
+  "title": "Suno wants to redefine what counts as AI-generated music with new label",
+  "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-07T20:00:00+00:00",
+  "excerpt": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+ },
+ {
+  "id": "b6e5ccdd6482",
+  "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+  "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-07T19:02:43+00:00",
+  "excerpt": "Iran posted photos and video of a beached US Saronic Corsair drone boat."
+ },
+ {
+  "id": "7c6e87c8ffeb",
+  "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+  "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-07T18:28:21+00:00",
+  "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…"
+ },
+ {
+  "id": "be4a6b22ba43",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-07T18:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "0ab8ce7682ba",
+  "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+  "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-07T17:52:54+00:00",
+  "excerpt": "Admission highlights how Steam's AI disclosure rules can be insufficient."
+ },
+ {
+  "id": "dcda26bb8081",
+  "title": "Meta Muse est disponible en Europe : voici ce que cette nouvelle IA peut faire pour vous",
+  "url": "https://www.01net.com/actualites/meta-muse-est-disponible-en-europe-voici-ce-que-cette-nouvelle-ia-peut-faire-pour-vous.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-07T17:30:27+00:00",
+  "excerpt": "Meta Muse, l’assistant IA agentique de Meta, est désormais disponible en Europe sur iOS et Android. Capable d’effectuer des tâches à votre place, cette IA soulève toutefois quelques questions concernant la confidentialité et la sécurité des données."
+ },
+ {
+  "id": "58fe4139d08e",
+  "title": "Arlequin AI mise sur les GPU B300 de Scaleway pour entraîner ses modèles d'IA",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/arlequin-ai-mise-sur-les-gpu-b300-de-scaleway-pour-entrainer-ses-modeles-d-ia",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-07T16:36:52+00:00",
+  "excerpt": "Après avoir levé 28 M€ en septembre et conclu un partenariat de recherche avec Inria, Arlequin AI se rapproche de Scaleway pour accroître ses capacités de calcul. La jeune entreprise française veut accélérer l'entraînement de ses réseaux de neurones topologiques sur des infrastructures européennes équipées notamment de GPU Nvidia B300. Les modalités techniques et financières de l'accord restent à préciser."
+ },
+ {
+  "id": "bc43c86f3078",
+  "title": "Ars Live: How to make sure AI benefits society",
+  "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-07T16:00:39+00:00",
+  "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+ },
+ {
+  "id": "01fef3f40621",
+  "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+  "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-07T15:47:33+00:00",
+  "excerpt": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+ },
+ {
+  "id": "66e1a961f81f",
+  "title": "Sam Altman appelle les laboratoires d'IA à encadrer la course à la superintelligence",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/sam-altman-appelle-les-laboratoires-d-ia-a-encadrer-la-course-a-la-superintelligence",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-07T15:14:02+00:00",
+  "excerpt": "Face à l'accélération des progrès de l'intelligence artificielle, Sam Altman plaide pour des limites communes entre les principaux laboratoires. Le directeur général d'OpenAI s'inquiète notamment de l'émergence de systèmes capables de contribuer à leur propre amélioration. Les récentes découvertes en cryptographie illustrent les risques d'une évolution technologique plus rapide que la capacité des organisations à s'y adapter."
+ },
+ {
   "id": "5457142399e3",
   "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
   "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
@@ -19,12 +163,12 @@
  },
  {
   "id": "db6646c43b59",
-  "title": "Cohere updates its open-source transcription model, launches a nano version",
+  "title": "Cohere updates its open source transcription model, launches a nano version",
   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-07T14:00:00+00:00",
-  "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
+  "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
  },
  {
   "id": "84099a80f39a",
@@ -37,7 +181,7 @@
  },
  {
   "id": "713b61aeaf80",
-  "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+  "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
   "source": "TechCrunch",
   "source_type": "Presse",
@@ -99,6 +243,15 @@
   "excerpt": "Le laboratoire chinois DeepSeek a présenté une politique de gestion des risques susceptible de limiter la diffusion des poids de ses futurs modèles d'intelligence artificielle. Le dispositif prévoit trois niveaux d'évaluation et des restrictions pour les systèmes présentant des capacités jugées dangereuses. Une évolution pour un acteur qui a construit sa réputation sur l'ouverture de ses modèles."
  },
  {
+  "id": "370e6ca039d1",
+  "title": "datasette-llm 0.3a0",
+  "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-07T07:03:41+00:00",
+  "excerpt": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette"
+ },
+ {
   "id": "a5908a6830ab",
   "title": "Des neurones vivants pour faire fonctionner un ordinateur : une technologie qui pourrait révolutionner l’IA ?",
   "url": "https://www.01net.com/actualites/neurones-vivants-ordinateur-ia.html",
@@ -117,6 +270,15 @@
   "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses"
  },
  {
+  "id": "40bcf391c440",
+  "title": "Harness Adapters for All, Now!",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-07T00:00:00+00:00",
+  "excerpt": ""
+ },
+ {
   "id": "f336363ab7e2",
   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
@@ -127,7 +289,7 @@
  },
  {
   "id": "1280a6591c24",
-  "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+  "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
   "source": "TechCrunch",
   "source_type": "Presse",
@@ -168,7 +330,7 @@
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-06T16:32:36+00:00",
-  "excerpt": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+  "excerpt": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”"
  },
  {
   "id": "59c6f2f7c7df",
@@ -376,15 +538,6 @@
   "source_type": "Presse",
   "published": "2026-12-04T20:37:49+00:00",
   "excerpt": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
- },
- {
-  "id": "bc43c86f3078",
-  "title": "Ars Live: How to make sure AI benefits society",
-  "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-04T19:48:39+00:00",
-  "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
  },
  {
   "id": "a9a9d5e638d8",
@@ -1366,113 +1519,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-01T09:09:41+00:00",
   "excerpt": "Selon une étude menée par HEC en collaboration avec la Banque de France, les embauches en CDI des jeunes âgés de 21 à 29 ans auraient reculé de 28,3 % entre novembre 2022 et mars 2026 dans les professions les plus exposées à l'IA. Face à cette évolution, Eric Boisson, président du groupe Zol, spécialisé dans l'accompagnement des entreprises dans leur transformation digitale, livre son analyse des conséquences de l'IA sur le marché de l'emploi, et plus particulièrement sur l'avenir professionnel des jeunes diplômés."
- },
- {
-  "id": "5088db579484",
-  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-  "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-11-30T22:19:21+00:00",
-  "excerpt": "Platform review process can't keep up with \"the recent substantial increase in games.\""
- },
- {
-  "id": "e093bb0035b6",
-  "title": "State of Open Source on Hugging Face: Fall 2026",
-  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-11-30T22:15:02+00:00",
-  "excerpt": ""
- },
- {
-  "id": "ad98d0887e32",
-  "title": "China’s new export rules may block US access to robotics hardware",
-  "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-11-30T22:07:30+00:00",
-  "excerpt": "US companies like Tesla still depend heavily on China’s robotics supply chain."
- },
- {
-  "id": "1b819ce6dafb",
-  "title": "Amazon takes another shot at productivity software, this time with AI agents",
-  "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-11-30T20:13:36+00:00",
-  "excerpt": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
- },
- {
-  "id": "1896c9221e1d",
-  "title": "Week Progress",
-  "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-11-30T19:57:27+00:00",
-  "excerpt": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools"
- },
- {
-  "id": "3117468762f0",
-  "title": "CrowdGPT – A Collaboratively Trained AI",
-  "url": "https://www.crowdgpt.net/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-11-30T19:48:01+00:00",
-  "excerpt": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 598 # Comments: 241"
- },
- {
-  "id": "ea67f2ffed49",
-  "title": "Bringing climate risk into focus with GenFocal",
-  "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-  "source": "Google Research",
-  "source_type": "Labo",
-  "published": "2026-11-30T19:25:53+00:00",
-  "excerpt": "Climate & Sustainability"
- },
- {
-  "id": "dc902ab0ee5a",
-  "title": "AI has helped crack the No. 1 problem in math. What now?",
-  "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-11-30T18:19:07+00:00",
-  "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…"
- },
- {
-  "id": "f0510b51d3ed",
-  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-  "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-11-30T17:22:08+00:00",
-  "excerpt": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
- },
- {
-  "id": "8aca65860ea3",
-  "title": "How agents are reshaping software engineering",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-11-30T17:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "707585796694",
-  "title": "Here’s what you need to know about AI’s potential threat to encryption",
-  "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-11-30T16:40:30+00:00",
-  "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…"
- },
- {
-  "id": "7d9b2122caf5",
-  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-11-30T15:10:01+00:00",
-  "excerpt": ""
  }
 ]

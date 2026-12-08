@@ -1922,5 +1922,192 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-07T15:03:13.889017+00:00"
+ },
+ "a941d232ddf2": {
+  "id": "a941d232ddf2",
+  "titre": "L'outil LLM de Simon Willison affiche le raisonnement des modèles",
+  "resume": "Simon Willison présente en vidéo les deux principales nouveautés de LLM 0.32, son outil en ligne de commande pour interroger des modèles de langage. L'outil affiche désormais le « raisonnement » des modèles (les étapes intermédiaires qu'ils produisent avant de répondre) et l'enregistre. Une nouvelle commande permet d'envoyer des requêtes à n'importe quel service compatible avec l'interface d'OpenAI.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:04.590507+00:00"
+ },
+ "b9c85b8a1882": {
+  "id": "b9c85b8a1882",
+  "titre": "Instinct et DoorDash s'associent pour faire commander les repas par des agents IA",
+  "resume": "Instinct et DoorDash concluent un partenariat pour que des agents IA, des assistants capables d'agir seuls, passent des commandes de livraison de repas à la place des utilisateurs.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:04.590507+00:00"
+ },
+ "f54128ca3bfc": {
+  "id": "f54128ca3bfc",
+  "titre": "Nvidia met des modèles ouverts à disposition des chercheurs à NeurIPS",
+  "resume": "Nvidia présente à NeurIPS, grande conférence d'apprentissage automatique organisée à Sydney jusqu'au 12 décembre, des modèles ouverts que les chercheurs peuvent posséder et adapter à leurs travaux.",
+  "pourquoi": "",
+  "categorie": "Modèles",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:04.590507+00:00"
+ },
+ "a465ea7fa9e6": {
+  "id": "a465ea7fa9e6",
+  "titre": "Cohere publie Transcribe 2, des modèles de transcription vocale libres",
+  "resume": "Cohere sort Transcribe 2, deux modèles de conversion de la parole en texte sous licence libre Apache 2.0 : une version complète de 4,32 Go et une version « nano » de 933 Mo. Ils obtiennent de bons scores au classement OpenASR de Hugging Face. Simon Willison a fait construire par Claude une application web qui les utilise pour de la transcription en direct.",
+  "pourquoi": "La licence libre et la petite taille de la version nano permettent aux développeurs d'intégrer la transcription dans leurs produits sans payer de service externe.",
+  "categorie": "Modèles",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:04.590507+00:00"
+ },
+ "9b4ea3bd6d90": {
+  "id": "9b4ea3bd6d90",
+  "titre": "DeepSeek dit avoir profité d'un accord secret entre Nvidia et Pékin",
+  "resume": "DeepSeek affirme avoir entraîné un grand modèle de langage de pointe en 2024 avec une technologie couverte par un accord secret entre Nvidia et le gouvernement chinois. Cet accord aurait aidé les laboratoires chinois à rattraper leur retard.",
+  "pourquoi": "Cette révélation peut exposer Nvidia à des questions des autorités américaines, qui limitent les ventes de puces d'IA à la Chine.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:04.590507+00:00"
+ },
+ "3f1b15fb070a": {
+  "id": "3f1b15fb070a",
+  "titre": "OpenAI, Nvidia, Microsoft et Notion s'allient pour connecter les agents IA",
+  "resume": "OpenAI, Nvidia, Microsoft et Notion s'engagent à adopter des normes communes, baptisées « Interoperable Context ». Elles permettront aux agents IA de différentes plateformes de partager compétences, extensions et instructions.",
+  "pourquoi": "Un agent configuré chez un éditeur pourrait réutiliser ses réglages chez un autre, ce qui réduit la dépendance des entreprises à un seul fournisseur.",
+  "categorie": "Business",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:04.590507+00:00"
+ },
+ "9c635c989ec3": {
+  "id": "9c635c989ec3",
+  "titre": "Suno lance un label pour classer la musique générée par IA",
+  "resume": "Suno crée une nouvelle étiquette pour la musique produite avec l'IA. Elle ne signifie pas que l'IA a été peu ou pas utilisée dans la création.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:04.590507+00:00"
+ },
+ "b6e5ccdd6482": {
+  "id": "b6e5ccdd6482",
+  "titre": "L'Iran dit avoir capturé un drone naval américain près d'Ormuz",
+  "resume": "L'Iran a publié des photos et une vidéo d'un drone naval américain Saronic Corsair échoué, qui avait secouru un pilote de F-16.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:04.590507+00:00"
+ },
+ "7c6e87c8ffeb": {
+  "id": "7c6e87c8ffeb",
+  "titre": "Une alerte sur l'IA et la cryptographie révèle des problèmes de communication",
+  "resume": "Une récente alerte sur la capacité de l'IA à menacer la cryptographie, qui protège données bancaires et secrets d'État, a montré un problème de communication persistant entre spécialistes et public.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:04.590507+00:00"
+ },
+ "be4a6b22ba43": {
+  "id": "be4a6b22ba43",
+  "titre": "Google et Kaggle lancent une formation sur l'évaluation de l'IA",
+  "resume": "Google et Kaggle ouvrent les inscriptions à un programme intensif consacré à l'évaluation des systèmes d'IA.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:04.590507+00:00"
+ },
+ "0ab8ce7682ba": {
+  "id": "0ab8ce7682ba",
+  "titre": "Paradox reconnaît avoir utilisé l'IA pour écrire des textes de Crusader Kings 3",
+  "resume": "L'éditeur suédois Paradox a admis avoir recouru à l'IA pour rédiger des textes de Crusader Kings 3, après des soupçons de joueurs. L'affaire montre les limites des règles de Steam qui obligent les studios à déclarer l'usage de l'IA.",
+  "pourquoi": "Les acheteurs sur Steam ne peuvent pas se fier aux seules déclarations des éditeurs pour savoir si un jeu contient du contenu généré par IA.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:17.305426+00:00"
+ },
+ "dcda26bb8081": {
+  "id": "dcda26bb8081",
+  "titre": "Meta lance son assistant Meta Muse en Europe sur iOS et Android",
+  "resume": "Meta Muse, l'assistant IA « agentique » de Meta, capable d'effectuer des tâches à la place de l'utilisateur, est disponible en Europe sur iOS et Android. Il pose des questions sur la confidentialité et la sécurité des données.",
+  "pourquoi": "Les utilisateurs européens peuvent déléguer des tâches à l'assistant, mais doivent lui confier l'accès à leurs données.",
+  "categorie": "Outils",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:17.305426+00:00"
+ },
+ "58fe4139d08e": {
+  "id": "58fe4139d08e",
+  "titre": "Arlequin AI s'appuie sur les GPU Nvidia B300 de Scaleway pour entraîner ses modèles",
+  "resume": "La start-up française Arlequin AI, qui a levé 28 M€ en septembre, s'associe à Scaleway pour augmenter sa puissance de calcul. Elle veut accélérer l'entraînement de ses réseaux de neurones topologiques sur des serveurs européens équipés de puces Nvidia B300. Les termes techniques et financiers de l'accord ne sont pas encore fixés.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:17.305426+00:00"
+ },
+ "01fef3f40621": {
+  "id": "01fef3f40621",
+  "titre": "OpenAI demande le rejet des plaintes liées à la fusillade de Tumbler Ridge",
+  "resume": "OpenAI demande l'abandon des poursuites liées à la fusillade dans une école de Tumbler Ridge et nie toute responsabilité juridique. Quelques jours plus tôt, un juge fédéral avait refusé de garder confidentiels des extraits de conversations ChatGPT versés au dossier.",
+  "pourquoi": "L'issue dira si un éditeur de chatbot peut être tenu responsable des actes d'un utilisateur.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:17.305426+00:00"
+ },
+ "66e1a961f81f": {
+  "id": "66e1a961f81f",
+  "titre": "Sam Altman appelle les laboratoires d'IA à fixer des limites communes",
+  "resume": "Le patron d'OpenAI plaide pour des règles partagées entre les grands laboratoires face à la course à la superintelligence. Il s'inquiète des systèmes capables de contribuer à leur propre amélioration, et cite les récentes découvertes en cryptographie comme exemple d'une technologie qui avance plus vite que les organisations.",
+  "pourquoi": "Les concurrents d'OpenAI sont invités à s'accorder sur des freins communs à leur développement.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:17.305426+00:00"
+ },
+ "370e6ca039d1": {
+  "id": "370e6ca039d1",
+  "titre": "datasette-llm 0.3a0 permet de choisir les modèles autorisés par usage",
+  "resume": "La nouvelle version de l'extension datasette-llm permet aux administrateurs de définir le modèle d'IA par défaut pour chaque usage et de bloquer ou autoriser des modèles, avec un historique des modifications.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:17.305426+00:00"
+ },
+ "40bcf391c440": {
+  "id": "40bcf391c440",
+  "titre": "Hugging Face publie un article sur les « harness adapters »",
+  "resume": "Hugging Face publie un billet intitulé « Harness Adapters for All, Now! ».",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-08T04:16:17.305426+00:00"
  }
 }
