@@ -1,5 +1,257 @@
 [
  {
+  "id": "8f283be08d28",
+  "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+  "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T23:54:44+00:00",
+  "excerpt": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+ },
+ {
+  "id": "20245a4e49f5",
+  "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+  "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T23:06:51+00:00",
+  "excerpt": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+ },
+ {
+  "id": "dc10e040f6b5",
+  "title": "Earshot: speech to text that stays on your device",
+  "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-08T22:38:00+00:00",
+  "excerpt": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-"
+ },
+ {
+  "id": "94f28cd590f8",
+  "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+  "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+  "source": "Google Research",
+  "source_type": "Labo",
+  "published": "2026-12-08T22:34:04+00:00",
+  "excerpt": "Climate & Sustainability"
+ },
+ {
+  "id": "e94cbfe69674",
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-08T21:31:00+00:00",
+  "excerpt": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]"
+ },
+ {
+  "id": "ca039f23cbf9",
+  "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+  "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T20:32:13+00:00",
+  "excerpt": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
+ },
+ {
+  "id": "a2c35f269a2e",
+  "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-08T20:23:37+00:00",
+  "excerpt": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]"
+ },
+ {
+  "id": "cc13536b529a",
+  "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+  "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T20:08:46+00:00",
+  "excerpt": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+ },
+ {
+  "id": "7f54199f24ce",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-08T20:06:21+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "6e5daaebf4ab",
+  "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+  "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-08T19:53:50+00:00",
+  "excerpt": "Amazon’s new delivery robots are part of a broader push into robotics, drones."
+ },
+ {
+  "id": "0c74f7b722d8",
+  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T19:45:07+00:00",
+  "excerpt": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+ },
+ {
+  "id": "a128a6e40500",
+  "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+  "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-08T19:44:47+00:00",
+  "excerpt": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
+ },
+ {
+  "id": "6bc4b238dcda",
+  "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+  "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-08T19:22:29+00:00",
+  "excerpt": "NYT wants all Grok models trained on its articles destroyed."
+ },
+ {
+  "id": "ae2745b24428",
+  "title": "Quoting Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-08T19:17:25+00:00",
+  "excerpt": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography"
+ },
+ {
+  "id": "4904b6c2b0b1",
+  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+  "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-08T18:21:20+00:00",
+  "excerpt": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]"
+ },
+ {
+  "id": "ccbd5e3cd687",
+  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+  "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T18:04:02+00:00",
+  "excerpt": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+ },
+ {
+  "id": "32a73805d662",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-08T18:00:00+00:00",
+  "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+ },
+ {
+  "id": "fe45116b5387",
+  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+  "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T18:00:00+00:00",
+  "excerpt": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+ },
+ {
+  "id": "2856f9b624bb",
+  "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+  "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-08T17:53:05+00:00",
+  "excerpt": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers."
+ },
+ {
+  "id": "168f06d52528",
+  "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+  "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-08T17:31:25+00:00",
+  "excerpt": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]"
+ },
+ {
+  "id": "e76e2cccc9cd",
+  "title": "Canva’s new AI agent can design across its entire platform",
+  "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-08T17:26:06+00:00",
+  "excerpt": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]"
+ },
+ {
+  "id": "623145ed06b9",
+  "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+  "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-08T17:14:00+00:00",
+  "excerpt": "The new model rolls out across Google's Gemini ecosystem today."
+ },
+ {
+  "id": "ff8d7327501c",
+  "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+  "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T17:00:38+00:00",
+  "excerpt": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+ },
+ {
+  "id": "bb3d53942d34",
+  "title": "State of AI, 2026",
+  "url": "https://openrouter.ai/state-of-ai/2026",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-08T17:00:16+00:00",
+  "excerpt": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 319 # Comments: 115"
+ },
+ {
+  "id": "6beea8712156",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-08T17:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "2539737451c2",
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-08T17:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "2bf5ef28f4dd",
+  "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+  "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T17:00:00+00:00",
+  "excerpt": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
+ },
+ {
+  "id": "aba798d2b850",
+  "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+  "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-08T17:00:00+00:00",
+  "excerpt": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…"
+ },
+ {
   "id": "f86062a39cd2",
   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
@@ -27,6 +279,15 @@
   "excerpt": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
  },
  {
+  "id": "c72215c4114c",
+  "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+  "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-08T16:00:00+00:00",
+  "excerpt": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+ },
+ {
   "id": "dd2c7da6bb0e",
   "title": "Nvidia keeps finding out about chip diversion from journalists",
   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
@@ -36,22 +297,13 @@
   "excerpt": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
  },
  {
-  "id": "168f06d52528",
-  "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-  "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-08T15:46:52+00:00",
-  "excerpt": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]"
- },
- {
   "id": "0b5b3ee92d12",
-  "title": "Roblox brings its AI game creation tool Build to the US",
+  "title": "Roblox brings its AI game-creation tool Build to the US",
   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-08T15:41:08+00:00",
-  "excerpt": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+  "excerpt": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games."
  },
  {
   "id": "735d35294e09",
@@ -72,6 +324,15 @@
   "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
  },
  {
+  "id": "00e8920eed20",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "source": "Google DeepMind",
+  "source_type": "Labo",
+  "published": "2026-12-08T14:20:38+00:00",
+  "excerpt": ""
+ },
+ {
   "id": "1d57f0c6bde2",
   "title": "The Verge’s 2026 in review",
   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
@@ -82,7 +343,7 @@
  },
  {
   "id": "40fed6cb80fa",
-  "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+  "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
   "source": "TechCrunch",
   "source_type": "Presse",
@@ -115,6 +376,15 @@
   "source_type": "Presse",
   "published": "2026-12-08T11:00:00+00:00",
   "excerpt": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
+ },
+ {
+  "id": "cc87b25e8611",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-08T08:00:00+00:00",
+  "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
  },
  {
   "id": "008d127f1b12",
@@ -169,6 +439,15 @@
   "source_type": "Presse",
   "published": "2026-12-07T23:21:34+00:00",
   "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+ },
+ {
+  "id": "6ba31eae9ec8",
+  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-07T22:45:39+00:00",
+  "excerpt": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]"
  },
  {
   "id": "f54128ca3bfc",
@@ -402,7 +681,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-07T07:08:03+00:00",
-  "excerpt": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 255 # Comments: 102"
+  "excerpt": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 263 # Comments: 106"
  },
  {
   "id": "370e6ca039d1",
@@ -474,7 +753,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-06T20:29:13+00:00",
-  "excerpt": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 477 # Comments: 499"
+  "excerpt": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 479 # Comments: 499"
  },
  {
   "id": "de9e873ad996",
@@ -771,7 +1050,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T16:00:11+00:00",
-  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 1005 # Comments: 680"
+  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 1006 # Comments: 680"
  },
  {
   "id": "9d2088865661",
@@ -807,7 +1086,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T13:35:38+00:00",
-  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 627 # Comments: 356"
+  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 627 # Comments: 358"
  },
  {
   "id": "d344f882119e",
@@ -861,7 +1140,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-04T07:24:44+00:00",
-  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 739 # Comments: 499"
+  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 740 # Comments: 499"
  },
  {
   "id": "47e83b3bc47e",
@@ -1194,7 +1473,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-02T21:26:00+00:00",
-  "excerpt": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1008 # Comments: 237"
+  "excerpt": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1009 # Comments: 237"
  },
  {
   "id": "f2921a416040",
@@ -1357,149 +1636,5 @@
   "source_type": "Labo",
   "published": "2026-12-02T05:19:19+00:00",
   "excerpt": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
- },
- {
-  "id": "8b6b82f76dc9",
-  "title": "Code-driven AI illustrations are more useful than images from image models",
-  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-02T01:56:11+00:00",
-  "excerpt": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 473 # Comments: 201"
- },
- {
-  "id": "bf6d309d265a",
-  "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-02T01:19:00+00:00",
-  "excerpt": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]"
- },
- {
-  "id": "a7ba952ed867",
-  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-02T01:05:00+00:00",
-  "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
- },
- {
-  "id": "257bab04e1f6",
-  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-  "url": "https://openai.com/business/customer-stories/godaddy",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-02T00:00:00+00:00",
-  "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
- },
- {
-  "id": "f9f78bf75028",
-  "title": "Momentic builds software tests that adapt as products change",
-  "url": "https://openai.com/business/customer-stories/momentic",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-02T00:00:00+00:00",
-  "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
- },
- {
-  "id": "472e764eb88a",
-  "title": "Bringing dots to more people in ChatGPT",
-  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-02T00:00:00+00:00",
-  "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
- },
- {
-  "id": "d477ee79a8a9",
-  "title": "Voice Code Bench joins the Open ASR Leaderboard",
-  "url": "https://huggingface.co/blog/voice-code-bench",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-02T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "a61e7c3cf3ea",
-  "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-01T22:23:50+00:00",
-  "excerpt": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]"
- },
- {
-  "id": "65d50cc0e29f",
-  "title": "ty 1.0",
-  "url": "https://simonwillison.net/2026/Dec/1/ty/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-01T21:53:09+00:00",
-  "excerpt": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty"
- },
- {
-  "id": "a72faa6ecb7a",
-  "title": "AT Protocol: The Spaces Public Beta is Now Live",
-  "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-01T20:48:54+00:00",
-  "excerpt": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the f"
- },
- {
-  "id": "181ebe261a02",
-  "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-  "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-01T19:17:08+00:00",
-  "excerpt": "New algorithm is wildly impractical. Here's why it matters anyway."
- },
- {
-  "id": "2e82fccf90ea",
-  "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-  "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-01T18:00:22+00:00",
-  "excerpt": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]"
- },
- {
-  "id": "5cd1a407c28a",
-  "title": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
-  "url": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-01T17:40:00+00:00",
-  "excerpt": "Claude Fable 5.2, qu'Anthropic vend à tous depuis le 9 novembre, a été limité dès l'entraînement dans certains domaines du développement d'IA. Ses requêtes bloquées en cybersécurité et en biologie sont confiées à des modèles plus anciens, et Mythos 5.2, le même modèle sans ces barrières, est réservé aux organisations vérifiées. Google a d'abord réservé Gemini 4 Argon à des spécialistes de la cyberdéfense, et OpenAI a renoncé à GPT-6.1 Astra. Le 30 novembre, Dario Amodei a annoncé le report à janvier du pré-entraînement du prochain modèle d'Anthropic et réclamé une loi fédérale avec audits et délais obligatoires. OpenAI est revenu le même jour sur la pause de onze jours de l'entraînement de s"
- },
- {
-  "id": "eae9fbbb5837",
-  "title": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients",
-  "url": "https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-01T17:16:14+00:00",
-  "excerpt": "Le 26 novembre, Der Spiegel a révélé que des attaquants avaient utilisé des jetons d'authentification volés à des salariés de SAP pour copier et modifier du code source sur GitHub, peut-être avec l'aide d'agents d'IA. L'incident porte en interne le nom de Project Granite. D'après le Handelsblatt, SAP a restreint l'accès à GitHub, arrêté des traitements automatiques et remplacé ses clés de signature, et ses développeurs ont été invités à passer leurs archives au crible. À ce stade, SAP n'a trouvé, assure-t-il, aucune preuve d'accès non autorisé aux données métier de ses clients. Il ne précise ni les dépôts touchés ni si du code modifié a pu être livré. SAP publie sur GitHub des outils, des ex"
- },
- {
-  "id": "5568840391b0",
-  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-  "source": "Google DeepMind",
-  "source_type": "Labo",
-  "published": "2026-12-01T17:01:46+00:00",
-  "excerpt": ""
- },
- {
-  "id": "64c64f6e043c",
-  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-  "source": "Google DeepMind",
-  "source_type": "Labo",
-  "published": "2026-12-01T16:58:29+00:00",
-  "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
  }
 ]
