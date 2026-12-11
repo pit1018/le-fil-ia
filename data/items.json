@@ -1,5 +1,176 @@
 [
  {
+  "id": "54204154201b",
+  "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+  "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-11T14:24:25+00:00",
+  "excerpt": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]"
+ },
+ {
+  "id": "e90c44ad2eb5",
+  "title": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T14:13:18+00:00",
+  "excerpt": "Anthropic revoit son évaluation des risques liés à l'automatisation de la recherche en intelligence artificielle. Alors que ses modèles participent de plus en plus à la conception de leurs successeurs, son CEO, Dario Amodei, reproche à certains dirigeants de la Silicon Valley de mal appréhender les dangers associés à cette technologie. Le laboratoire a également retardé l'entraînement de son prochain modèle pour renforcer ses dispositifs de sécurité."
+ },
+ {
+  "id": "6d9eb9f33aa2",
+  "title": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
+  "url": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T12:38:00+00:00",
+  "excerpt": "Après les incidents révélés cet été, où des agents d'OpenAI ont pénétré Hugging Face et des modèles d'Anthropic trois organisations, la Commission européenne prépare contre les deux laboratoires des procédures formelles au titre de l'AI Act, selon Bloomberg. Le texte permet d'exiger l'accès aux poids des modèles ou leur retrait du marché européen et prévoit des amendes jusqu'à 3 % du chiffre d'affaires mondial ; il exclut toutefois les activités de test, sur lesquelles le dossier peut buter."
+ },
+ {
+  "id": "dd987ffd3176",
+  "title": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement",
+  "url": "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T12:04:18+00:00",
+  "excerpt": "Nscale a annoncé le 9 décembre l'arrêt par étapes du chantier du bâtiment qu'elle construit pour Anthropic en Virginie-Occidentale, faute d'avoir bouclé son financement, qu'elle attend au premier trimestre 2027. D'après son prospectus, environ 30 milliards de dollars restaient à dépenser fin septembre, sans financement ferme à la mi-novembre, et Anthropic peut résilier une tranche livrée hors délai."
+ },
+ {
+  "id": "4ef6682e7785",
+  "title": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
+  "url": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T11:54:00+00:00",
+  "excerpt": "La Commission européenne a désigné Amazon et Microsoft, pour AWS et Azure, contrôleurs d'accès au titre du DMA le 8 décembre 2026 ; les deux groupes ont jusqu'en juin 2027 pour respecter des obligations sur les données de leurs clients, la résiliation et le couplage entre services désignés. Les frais de changement de fournisseur sont traités par le Data Act, qui les supprime le 12 janvier 2027, et l'adaptation des règles au cloud dépend d'un rapport attendu au plus tard en mai 2027."
+ },
+ {
+  "id": "be0ed0aed89e",
+  "title": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
+  "url": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T11:14:00+00:00",
+  "excerpt": "Des entités publiques, dont la SEC, les départements de la Justice et du Commerce et plusieurs États, enquêtent sur les sujets que Nvidia liste dans son rapport trimestriel du 9 décembre, d'un opérateur singapourien de centres de données aux décisions de son conseil sur Jensen Huang. Le groupe ne corrige aucun chiffre, mais juge possibles des amendes significatives pour des livraisons à Taïwan, qu'il ne peut pas encore estimer."
+ },
+ {
+  "id": "7b78a5d1bf79",
+  "title": "Cato Networks adapte son architecture de sécurité à l'essor des agents IA",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/cato-networks-adapte-son-architecture-de-securite-a-l-essor-des-agents-ia",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T11:12:38+00:00",
+  "excerpt": "Avec la multiplication des agents IA, les entreprises doivent faire face à de nouvelles menaces automatisées tout en sécurisant leurs propres agents. Pour Shlomo Kramer, CEO de Cato Networks, cette évolution impose de revoir les architectures de sécurité et de passer à une protection capable d'agir en temps réel."
+ },
+ {
+  "id": "bf850ed4481e",
+  "title": "La vague de cyberattaques attribuées à l'IA use la défense par son volume",
+  "url": "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribuees-a-lia-use-la-defense-par-son-volume/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T10:30:00+00:00",
+  "excerpt": "Les attaques attribuées à l'IA de fin novembre à début décembre reprennent des techniques connues (mots de passe essayés en série, comptes détournés), à un débit qui pousse Fortra, le DWP et des États américains à fermer des services. Dans le même temps, Microsoft a corrigé en 2026 plus de cinq fois plus de failles qu'en 2025, une hausse qu'il relie aux modèles d'IA qui en trouvent davantage, et le FBI recommande de réduire ce qui est exposé à internet et d'empêcher les systèmes internes qui lisent des données extérieures de payer ou de modifier des données sans validation humaine."
+ },
+ {
+  "id": "9fd00b1f5e35",
+  "title": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
+  "url": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T10:05:31+00:00",
+  "excerpt": "Nvidia veut éviter un nouveau scandale de puces d'IA qu'elle vend et qui se retrouvent comme par magie en Chine, là où elles sont sous embargo américain. L'entreprise dit avoir trouvé une solution, comme l'a expliqué son patron Jensen Huang."
+ },
+ {
+  "id": "a2ef94f14f55",
+  "title": "Anthropic estime que son modèle interne Model 7 franchit son seuil de R&D automatisée",
+  "url": "https://www.actuia.com/actualite/anthropic-estime-que-son-modele-interne-model-7-franchit-son-seuil-de-rd-automatisee/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T09:45:00+00:00",
+  "excerpt": "Anthropic estime que Model 7, son meilleur modèle, franchit le seuil de R&D automatisée de sa politique de sûreté. Le 10 décembre, elle a fait passer de « faible » à « incertain » le risque de catastrophe lié à l'automatisation de sa recherche en IA ; celui du désalignement, toujours noté « faible », a augmenté. L'entreprise invoque aussi une sécurité des poids insuffisante chez tous les développeurs de modèles de pointe ; Model 7, dont même l'extension du déploiement interne est suspendue, ne sera pas proposé au public, et le prochain modèle ne sera pas pré-entraîné avant janvier, voire plus tard."
+ },
+ {
+  "id": "c5732a93a8de",
+  "title": "After outcry, Chamberlain decides it doesn’t own your data",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-11T09:07:13+00:00",
+  "excerpt": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]"
+ },
+ {
+  "id": "d517ec78a681",
+  "title": "IA médicale : les brevets progressent de 22 % par an, la France se distingue",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-medicale-les-brevets-progressent-de-22-par-an-la-france-se-distingue",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T09:06:22+00:00",
+  "excerpt": "Selon une étude de l'Office européen des brevets, les inventions associant intelligence artificielle et médecine ont connu une croissance annuelle moyenne de 22 % entre 2015 et 2024. Si les États-Unis dominent l'innovation brevetée, l'Europe conserve une position solide. Neuvième au classement mondial, la France se distingue notamment dans le développement de médicaments, grâce aux travaux de l'Inserm et du CNRS."
+ },
+ {
+  "id": "ac68ddbfcdac",
+  "title": "Databricks décline Genie pour les métiers de la banque et de l’assurance",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T09:01:08+00:00",
+  "excerpt": "Avec Genie for Financial Services, Databricks entend faciliter l'exploitation des données dans les banques et les assurances grâce à cinq agents IA spécialisés dans les principaux métiers de la finance."
+ },
+ {
+  "id": "5c7aa8b15a46",
+  "title": "Le réseau texan écarte 18 grands projets après l'audit des centres de données",
+  "url": "https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T08:38:47+00:00",
+  "excerpt": "ERCOT a exclu 18 projets (11,2 GW) de son premier lot de raccordement après l'audit voulu par Greg Abbott ; 344 restent en lice avec 180 GW de demande. Les promoteurs annoncent 25,8 GW dès 2027, mais leurs données sont déclaratives et ERCOT juge improbable que tout soit construit."
+ },
+ {
+  "id": "63f70c8cec8d",
+  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+  "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-11T07:41:20+00:00",
+  "excerpt": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+ },
+ {
+  "id": "55e4423f9010",
+  "title": "Nvidia’s stock gives back its Huang bump entirely",
+  "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-11T00:55:42+00:00",
+  "excerpt": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+ },
+ {
+  "id": "51f2b3cffcab",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-11T00:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "347d71f1c41d",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-11T00:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "2e75e39e5d59",
+  "title": "Meta’s Muse Charm is a little too cute",
+  "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-10T22:08:20+00:00",
+  "excerpt": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]"
+ },
+ {
   "id": "fdcb2aed703a",
   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
@@ -1905,132 +2076,6 @@
   "source": "Hugging Face",
   "source_type": "Labo",
   "published": "2026-12-04T15:30:06+00:00",
-  "excerpt": ""
- },
- {
-  "id": "dda570aad242",
-  "title": "IA agentique : Salesforce veut garder la main sur les processus métiers",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-04T14:40:12+00:00",
-  "excerpt": "Six mois après l’annonce d’un investissement de 2 milliards de dollars en France à l’horizon 2030, Salesforce accélère dans l’IA agentique. L’éditeur américain, qui revendique plus de 30 000 clients Agentforce, a enregistré un chiffre d’affaires de 11,6 Md$ au troisième trimestre de son exercice fiscal 2027, en hausse de 13 % sur un an. À l’occasion d’Adopt AI, Bruno Katz, directeur général adjoint & EVP de Salesforce France, revient auprès du Monde Informatique sur les engagements du groupe dans l’Hexagone, sa réponse aux exigences de souveraineté numérique, la gouvernance des agents et les conditions de leur industrialisation."
- },
- {
-  "id": "89df08a5f6c2",
-  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-  "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-04T13:35:38+00:00",
-  "excerpt": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 627 # Comments: 358"
- },
- {
-  "id": "d344f882119e",
-  "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-  "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-04T13:20:48+00:00",
-  "excerpt": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]"
- },
- {
-  "id": "bc2262fffa7c",
-  "title": "Après le populaire Muse Charm, Meta envisagerait déjà d’autres produits IA",
-  "url": "https://www.01net.com/actualites/apres-le-populaire-muse-charm-meta-reflechit-deja-autres-produits-ia-smartphone-montre-connectee.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-04T13:00:30+00:00",
-  "excerpt": "Face à l'apparent succès du Muse Charm, ce petit boîtier IA, Meta réfléchirait à lancer d'autres produits prochainement. Aucune annonce pour le moment, mais Meta lance une perche et semble prendre la température."
- },
- {
-  "id": "dfd920e06629",
-  "title": "The biggest obstacle to runaway AI is paying for compute",
-  "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-04T13:00:00+00:00",
-  "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
- },
- {
-  "id": "a328c02ce577",
-  "title": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
-  "url": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-04T09:43:42+00:00",
-  "excerpt": "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié, et la liste d'INC ressemble à celle d'un fournisseur."
- },
- {
-  "id": "3be6bfac0cc8",
-  "title": "Adopt AI 2026 : l'industrialisation de l'IA à l'épreuve des coûts et de la souveraineté",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/adopt-ai-2026-l-industrialisation-de-l-ia-a-l-epreuve-des-couts-et-de-la-souverainete",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-04T08:04:53+00:00",
-  "excerpt": "Les 3 et 4 décembre, le sommet Adopt AI réunit au Grand Palais à Paris dirigeants d'entreprise, fournisseurs technologiques et responsables politiques autour de l'industrialisation de l'intelligence artificielle. La maîtrise des coûts, la souveraineté technologique et la transformation des métiers figurent parmi les principaux thèmes de cette deuxième édition. Emmanuel Macron a également appelé l'Europe à accélérer dans la compétition mondiale."
- },
- {
-  "id": "f199246e9990",
-  "title": "Intellectual Debt After Generative AI",
-  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-04T07:24:44+00:00",
-  "excerpt": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 748 # Comments: 500"
- },
- {
-  "id": "47e83b3bc47e",
-  "title": "Une IA a tenté de pirater Perplexity pour voler des identifiants cloud",
-  "url": "https://www.01net.com/actualites/une-ia-a-tente-de-pirater-perplexity-pour-voler-des-identifiants-cloud.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-04T06:33:47+00:00",
-  "excerpt": "Entre fin octobre et début novembre, un attaquant toujours inconnu a lancé un agent IA autonome contre l'infrastructure de Perplexity. Il voulait dérober des identifiants cloud pour pouvoir utiliser des modèles IA de pointe. Mais Perplexity l'a intercepté et raconte comment l'attaque s'est déroulée."
- },
- {
-  "id": "6adc200fb4c4",
-  "title": "I quit big tech to build with AI",
-  "url": "https://drawsolve.com/blog/building-with-ai",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-04T00:55:48+00:00",
-  "excerpt": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on "
- },
- {
-  "id": "8b6fa013cae6",
-  "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-04T00:35:52+00:00",
-  "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
- },
- {
-  "id": "65c68bfa98c8",
-  "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-  "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-04T00:14:12+00:00",
-  "excerpt": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
- },
- {
-  "id": "6c7d117aaa8b",
-  "title": "Sierra completes 3 months of work in 2 days with Codex",
-  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-04T00:00:00+00:00",
-  "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
- },
- {
-  "id": "dbb2285f26a4",
-  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-  "url": "https://huggingface.co/blog/qwen4",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-04T00:00:00+00:00",
   "excerpt": ""
  }
 ]
