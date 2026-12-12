@@ -1,5 +1,158 @@
 [
  {
+  "id": "301308459997",
+  "title": "Fini les appels pénibles : ChatGPT pourrait bientôt téléphoner à votre place",
+  "url": "https://www.01net.com/actualites/fini-les-appels-penibles-chatgpt-pourrait-bientot-telephoner-a-votre-place.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-12T06:11:54+00:00",
+  "excerpt": "OpenAI teste une nouvelle fonctionnalité permettant à ChatGPT Dot de passer des appels téléphoniques à la place de l'utilisateur. Une capacité qui pourrait notamment servir à prendre des rendez-vous ou à vérifier la disponibilité d’un produit en magasin."
+ },
+ {
+  "id": "cc07113791c6",
+  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+  "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-12T00:11:21+00:00",
+  "excerpt": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+ },
+ {
+  "id": "9d66665f419c",
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-11T23:52:35+00:00",
+  "excerpt": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datasette , datasette-agent"
+ },
+ {
+  "id": "1c8aad50fffc",
+  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-11T23:13:05+00:00",
+  "excerpt": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]"
+ },
+ {
+  "id": "cdb713280ca9",
+  "title": "GPT-6.3 Astra",
+  "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-11T22:30:41+00:00",
+  "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6"
+ },
+ {
+  "id": "176d910dd271",
+  "title": "datasette-graphql 3.2a0",
+  "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-11T21:16:05+00:00",
+  "excerpt": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql"
+ },
+ {
+  "id": "b981da76d36a",
+  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-11T21:05:42+00:00",
+  "excerpt": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]"
+ },
+ {
+  "id": "258b5fbced17",
+  "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+  "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-11T20:57:05+00:00",
+  "excerpt": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+ },
+ {
+  "id": "a0beaac744c1",
+  "title": "Introducing GPT‑6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-11T19:00:00+00:00",
+  "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+ },
+ {
+  "id": "b6eb3b962eac",
+  "title": "Why dim software factories are the way forward",
+  "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-11T18:23:07+00:00",
+  "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…"
+ },
+ {
+  "id": "9142f0950fbe",
+  "title": "10 years: From a landmark paper to one million AI eye screenings",
+  "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+  "source": "Google Research",
+  "source_type": "Labo",
+  "published": "2026-12-11T17:00:02+00:00",
+  "excerpt": "Health & Bioscience"
+ },
+ {
+  "id": "0aec5051d17a",
+  "title": "Cette fonctionnalité de ChatGPT disparaît aujourd’hui, et Gemini fait pareil dans six jours",
+  "url": "https://www.01net.com/actualites/cette-fonctionnalite-de-chatgpt-disparait-aujourdhui-et-gemini-fait-pareil-dans-six-jours.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T16:17:06+00:00",
+  "excerpt": "Les GPT personnalisés de ChatGPT tirent leur révérence ce 11 décembre. OpenAI les remplace par des plugins, mais tout ne passera pas d'un format à l'autre."
+ },
+ {
+  "id": "cae27a30d7f7",
+  "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+  "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-11T16:10:27+00:00",
+  "excerpt": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+ },
+ {
+  "id": "b06431319ad1",
+  "title": "Anthropic ajoute 2 nouveautés majeures à Claude",
+  "url": "https://www.01net.com/actualites/anthropic-ajoute-2-nouveautes-majeures-a-claude.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-11T16:08:36+00:00",
+  "excerpt": "Un agent qui avance sur vos dossiers pendant que vous dormez, puis une vitrine d'applications à copier en un clic : Anthropic vient d'enchaîner deux lancements coup sur coup. La France, elle, reste sur le quai."
+ },
+ {
+  "id": "2d350c2846b7",
+  "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+  "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-11T16:05:06+00:00",
+  "excerpt": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
+ },
+ {
+  "id": "4733519b2d25",
+  "title": "Jensen Huang had another bad day in Congress",
+  "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-11T15:59:27+00:00",
+  "excerpt": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+ },
+ {
+  "id": "34019ad79910",
+  "title": "Easing power grid congestion",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "source": "Google DeepMind",
+  "source_type": "Labo",
+  "published": "2026-12-11T14:59:34+00:00",
+  "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+ },
+ {
   "id": "54204154201b",
   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
@@ -135,13 +288,22 @@
   "excerpt": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
  },
  {
+  "id": "34b91454b0bc",
+  "title": "The minimalist phones are starting to figure it out",
+  "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-11T01:02:05+00:00",
+  "excerpt": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]"
+ },
+ {
   "id": "55e4423f9010",
   "title": "Nvidia’s stock gives back its Huang bump entirely",
   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-11T00:55:42+00:00",
-  "excerpt": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+  "excerpt": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
  },
  {
   "id": "51f2b3cffcab",
@@ -160,6 +322,15 @@
   "source_type": "Labo",
   "published": "2026-12-11T00:00:00+00:00",
   "excerpt": ""
+ },
+ {
+  "id": "e9e709dd7903",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-11T00:00:00+00:00",
+  "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
  },
  {
   "id": "2e75e39e5d59",
@@ -1906,176 +2077,5 @@
   "source_type": "Labo",
   "published": "2026-12-05T09:00:00+00:00",
   "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
- },
- {
-  "id": "eb725a415862",
-  "title": "Quoting Lawrence Lessig",
-  "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-05T06:14:18+00:00",
-  "excerpt": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence L"
- },
- {
-  "id": "b60826091ad0",
-  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-05T01:29:08+00:00",
-  "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
- },
- {
-  "id": "dde2fffd59d4",
-  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-  "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-05T00:14:47+00:00",
-  "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
- },
- {
-  "id": "94ed6855d64a",
-  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-  "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-04T23:54:46+00:00",
-  "excerpt": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent"
- },
- {
-  "id": "dd6541651691",
-  "title": "Rumors of the encryption AI apocalypse keep coming",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-04T22:09:09+00:00",
-  "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]"
- },
- {
-  "id": "0e8759300aa8",
-  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-  "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-04T22:07:35+00:00",
-  "excerpt": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
- },
- {
-  "id": "7afd87365305",
-  "title": "Welcome to the age of AI paranoia",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-04T21:47:34+00:00",
-  "excerpt": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]"
- },
- {
-  "id": "a37aed59ac67",
-  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-  "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-04T21:02:42+00:00",
-  "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
- },
- {
-  "id": "d11da8cbbe9c",
-  "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-  "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-04T20:37:49+00:00",
-  "excerpt": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
- },
- {
-  "id": "a9a9d5e638d8",
-  "title": "Silicon Valley, is this your king?",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-04T19:15:02+00:00",
-  "excerpt": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]"
- },
- {
-  "id": "b8ef15878878",
-  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-  "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-04T18:52:15+00:00",
-  "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
- },
- {
-  "id": "14801dcea69b",
-  "title": "November sponsors-only newsletter",
-  "url": "https://simonwillison.net/2026/Dec/4/november/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-04T18:48:52+00:00",
-  "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter"
- },
- {
-  "id": "4e02ed2490cf",
-  "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-  "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-04T18:45:03+00:00",
-  "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]"
- },
- {
-  "id": "868471174bd5",
-  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-04T17:44:43+00:00",
-  "excerpt": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]"
- },
- {
-  "id": "3acae8b22898",
-  "title": "DoorDash systems were hacked using ‘automated AI tools’",
-  "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-04T17:11:26+00:00",
-  "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]"
- },
- {
-  "id": "964880bd9fec",
-  "title": "Commitment tuning: Training reasoning models without annotated rationales",
-  "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-  "source": "Google Research",
-  "source_type": "Labo",
-  "published": "2026-12-04T16:05:00+00:00",
-  "excerpt": "General Science"
- },
- {
-  "id": "28b623dd60bf",
-  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-  "url": "https://an.dywa.ng/ecc.html",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-04T16:00:11+00:00",
-  "excerpt": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 1008 # Comments: 680"
- },
- {
-  "id": "9d2088865661",
-  "title": "Expanding AI access for California’s public servants",
-  "url": "https://openai.com/index/expanding-ai-access-california-government",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-04T16:00:00+00:00",
-  "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
- },
- {
-  "id": "294380d1fa5d",
-  "title": "Ash: a leading Physical AI model built for the edge",
-  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-04T15:30:06+00:00",
-  "excerpt": ""
  }
 ]
