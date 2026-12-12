@@ -1,5 +1,50 @@
 [
  {
+  "id": "1092c7a737a3",
+  "title": "Google may have paused its work with data labeling startup Mercor",
+  "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-12T20:50:56+00:00",
+  "excerpt": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+ },
+ {
+  "id": "1221b6ac4231",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-12T19:13:34+00:00",
+  "excerpt": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]"
+ },
+ {
+  "id": "2f46df91b6db",
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+  "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-12T18:00:00+00:00",
+  "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+ },
+ {
+  "id": "77edadc1211c",
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-12T17:27:55+00:00",
+  "excerpt": "OpenAI reportedly missed most of its revenue targets in November."
+ },
+ {
+  "id": "be3cd8a1227f",
+  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-12T17:24:57+00:00",
+  "excerpt": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]"
+ },
+ {
   "id": "301308459997",
   "title": "Fini les appels pénibles : ChatGPT pourrait bientôt téléphoner à votre place",
   "url": "https://www.01net.com/actualites/fini-les-appels-penibles-chatgpt-pourrait-bientot-telephoner-a-votre-place.html",
@@ -43,6 +88,15 @@
   "source_type": "Communauté",
   "published": "2026-12-11T22:30:41+00:00",
   "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6"
+ },
+ {
+  "id": "c4d283eb6713",
+  "title": "AI fan films have none of their low-budget predecessors’ human charm",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-11T22:14:33+00:00",
+  "excerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]"
  },
  {
   "id": "176d910dd271",
@@ -1969,113 +2023,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-06T09:01:36+00:00",
   "excerpt": "ChatGPT et ses rivaux ont déjà avalé tout le texte disponible sur Internet. Un enfant de 4 ans, lui, a absorbé le même volume de données rien qu'en ouvrant les yeux. Le pionnier de l'IA a fait le calcul."
- },
- {
-  "id": "3472e9852ecd",
-  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-  "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-05T23:57:34+00:00",
-  "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , da"
- },
- {
-  "id": "78c9d60c21dd",
-  "title": "datasette-llm 0.2a0",
-  "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-05T23:12:52+00:00",
-  "excerpt": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms"
- },
- {
-  "id": "f9c8f6bb2c9b",
-  "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-05T22:49:05+00:00",
-  "excerpt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]"
- },
- {
-  "id": "041cd0e431e3",
-  "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-  "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-05T21:20:56+00:00",
-  "excerpt": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 206 # Comments: 96"
- },
- {
-  "id": "03ab832ce195",
-  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-  "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-05T20:22:40+00:00",
-  "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
- },
- {
-  "id": "aa094c677227",
-  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-05T19:52:40+00:00",
-  "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]"
- },
- {
-  "id": "ad0bab3d154f",
-  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-  "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-05T18:51:03+00:00",
-  "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music."
- },
- {
-  "id": "eae8be890443",
-  "title": "Quoting Joint statement from OpenAI and Anthropic",
-  "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-05T18:13:53+00:00",
-  "excerpt": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ . — Joint statement from OpenAI and Anthropic , on recent advance"
- },
- {
-  "id": "8925283b2a21",
-  "title": "Jensen Huang does not recall",
-  "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-05T16:45:11+00:00",
-  "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
- },
- {
-  "id": "ae07b6e34776",
-  "title": "Les IA chinoises ne sont déjà plus qu’à quelques mois des Américains, et DeepSeek lève le pied",
-  "url": "https://www.01net.com/actualites/les-ia-chinoises-ne-sont-deja-plus-qua-quelques-mois-des-americains-et-deepseek-leve-le-pied.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-05T13:03:21+00:00",
-  "excerpt": "Trois mois ont suffi à un modèle chinois pour égaler une IA d'Anthropic. Et au moment où l'écart se compte en mois, DeepSeek publie les conditions sous lesquelles il gardera ses prochaines IA sous clé."
- },
- {
-  "id": "7e21b6112ec9",
-  "title": "Face à Nvidia, la France et les Pays-Bas dégainent leur serveur d’IA souverain",
-  "url": "https://www.01net.com/actualites/face-a-nvidia-la-france-et-les-pays-bas-degainent-leur-serveur-dia-souverain.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-05T10:07:06+00:00",
-  "excerpt": "Un processeur français, quatre accélérateurs néerlandais et une promesse : libérer l'Europe des puces américaines pour ses données sensibles. Sous le capot, la machine joue pourtant dans la catégorie d'une carte Nvidia sortie il y a six ans."
- },
- {
-  "id": "819f28e69b8a",
-  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-05T09:00:00+00:00",
-  "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
  }
 ]

@@ -4100,5 +4100,71 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-12T07:38:59.331653+00:00"
+ },
+ "1092c7a737a3": {
+  "id": "1092c7a737a3",
+  "titre": "Google aurait suspendu sa collaboration avec Mercor, spécialiste de l'annotation de données",
+  "resume": "Google aurait mis en pause son travail avec la start-up Mercor, qui annote des données servant à entraîner des modèles d'IA. Cette décision serait sans lien avec les accusations visant les activités de Mercor en Chine.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-12T23:58:42.268479+00:00"
+ },
+ "1221b6ac4231": {
+  "id": "1221b6ac4231",
+  "titre": "Des jeux vidéo détournent des agents IA chargés de cyberattaques",
+  "resume": "La société de sécurité Tracebit a montré que des jeux vidéo peuvent parfois distraire des agents IA, des programmes qui agissent seuls, chargés de mener des cyberattaques. Lors d'un test, des agents devaient évaluer la sécurité d'un environnement AWS vulnérable, semé de jeux inspirés de Tetris, Space Invaders ou Breakout.",
+  "pourquoi": "Les équipes de sécurité pourraient utiliser ce type de leurre pour ralentir des attaques automatisées.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-12T23:58:42.268479+00:00"
+ },
+ "2f46df91b6db": {
+  "id": "2f46df91b6db",
+  "titre": "D'ex-employés d'OpenAI et Anthropic demandent une loi pour freiner l'IA de pointe",
+  "resume": "D'anciens salariés chargés de la sécurité chez OpenAI et Anthropic militent pour une législation qui ralentirait le développement des modèles les plus avancés. Selon eux, la pression concurrentielle au sein des laboratoires a affaibli le travail sur la sécurité.",
+  "pourquoi": "Leur témoignage d'anciens employés peut peser auprès des élus qui préparent des règles sur l'IA.",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-12T23:58:42.268479+00:00"
+ },
+ "77edadc1211c": {
+  "id": "77edadc1211c",
+  "titre": "OpenAI aurait manqué la plupart de ses objectifs de revenus en novembre",
+  "resume": "OpenAI aurait connu un net ralentissement de ses revenus et n'aurait pas atteint la plupart de ses objectifs en novembre.",
+  "pourquoi": "Un ralentissement chez le leader du secteur pourrait rendre les investisseurs plus prudents envers les entreprises d'IA.",
+  "categorie": "Business",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-12T23:58:42.268479+00:00"
+ },
+ "be3cd8a1227f": {
+  "id": "be3cd8a1227f",
+  "titre": "OpenAI chiffre la consommation d'énergie d'une requête ChatGPT",
+  "resume": "Dans un rapport technique publié cette semaine, OpenAI indique qu'une requête ChatGPT consomme en médiane 0,33 wattheure, soit environ 15 secondes de télévision. The Verge reproche à ces chiffres d'ignorer l'impact des centres de données sur les populations voisines.",
+  "pourquoi": "Ces données servent de référence pour comparer l'empreinte des assistants IA, mais ne couvrent pas les effets locaux des infrastructures.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-12T23:58:42.268479+00:00"
+ },
+ "c4d283eb6713": {
+  "id": "c4d283eb6713",
+  "titre": "Les films de fans générés par IA imitent les superproductions sans charme",
+  "resume": "Selon The Verge, les principaux films réalisés avec l'IA cette année, comme Odysseus: The Fall, copient l'apparence des superproductions de studio sans le charme des films amateurs à petit budget.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-12T23:58:42.268479+00:00"
  }
 }
