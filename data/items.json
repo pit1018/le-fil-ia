@@ -1,5 +1,23 @@
 [
  {
+  "id": "9880053ba84f",
+  "title": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+  "url": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-13T11:02:19+00:00",
+  "excerpt": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Dans les tests d'OpenAI, il passe plus souvent outre un avertissement, et OpenAI durcit par défaut ses restrictions sur l'aide la plus risquée en cybersécurité, domaine où le modèle reste classé « Critical » comme ses deux prédécesseurs."
+ },
+ {
+  "id": "3f095e39711b",
+  "title": "datasette-auth-atproto 0.1",
+  "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-12T23:35:39+00:00",
+  "excerpt": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just"
+ },
+ {
   "id": "1092c7a737a3",
   "title": "Google may have paused its work with data labeling startup Mercor",
   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -52,6 +70,15 @@
   "source_type": "Presse FR",
   "published": "2026-12-12T06:11:54+00:00",
   "excerpt": "OpenAI teste une nouvelle fonctionnalité permettant à ChatGPT Dot de passer des appels téléphoniques à la place de l'utilisateur. Une capacité qui pourrait notamment servir à prendre des rendez-vous ou à vérifier la disponibilité d’un produit en magasin."
+ },
+ {
+  "id": "d59d804c32f9",
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-12T06:09:21+00:00",
+  "excerpt": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 734 # Comments: 205"
  },
  {
   "id": "cc07113791c6",
@@ -198,6 +225,15 @@
   "excerpt": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
  },
  {
+  "id": "76cf2a922ea1",
+  "title": "Ask HN: Technical books for learning AI?",
+  "url": "https://news.ycombinator.com/item?id=50854831",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-11T15:57:15+00:00",
+  "excerpt": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 360 # Comments: 154"
+ },
+ {
   "id": "34019ad79910",
   "title": "Easing power grid congestion",
   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -324,6 +360,15 @@
   "excerpt": "Avec Genie for Financial Services, Databricks entend faciliter l'exploitation des données dans les banques et les assurances grâce à cinq agents IA spécialisés dans les principaux métiers de la finance."
  },
  {
+  "id": "9a4edaca56c9",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "url": "https://openface.co/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-11T08:57:01+00:00",
+  "excerpt": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 994 # Comments: 183"
+ },
+ {
   "id": "5c7aa8b15a46",
   "title": "Le réseau texan écarte 18 grands projets après l'audit des centres de données",
   "url": "https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/",
@@ -342,6 +387,33 @@
   "excerpt": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
  },
  {
+  "id": "abb26cd63179",
+  "title": "How to make real pixel art games with AI",
+  "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-11T06:19:26+00:00",
+  "excerpt": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 246 # Comments: 166"
+ },
+ {
+  "id": "f41254cd83eb",
+  "title": "Is your son an open source AI hacker?",
+  "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-11T05:00:21+00:00",
+  "excerpt": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1152 # Comments: 200"
+ },
+ {
+  "id": "eccf946fc529",
+  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+  "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-11T02:39:54+00:00",
+  "excerpt": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 976 # Comments: 502"
+ },
+ {
   "id": "34b91454b0bc",
   "title": "The minimalist phones are starting to figure it out",
   "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
@@ -358,6 +430,15 @@
   "source_type": "Presse",
   "published": "2026-12-11T00:55:42+00:00",
   "excerpt": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+ },
+ {
+  "id": "315b1944e606",
+  "title": "Artex: AI autonomous penetration testing system",
+  "url": "https://github.com/BaaRai/ARTEX",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-11T00:31:36+00:00",
+  "excerpt": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 211 # Comments: 79"
  },
  {
   "id": "51f2b3cffcab",
@@ -466,6 +547,15 @@
   "source_type": "Labo",
   "published": "2026-12-10T19:15:09+00:00",
   "excerpt": ""
+ },
+ {
+  "id": "19f07b3c74b5",
+  "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+  "url": "https://twitter.com/superalesha/status/2130956967006908910",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-10T18:59:11+00:00",
+  "excerpt": "Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 218 # Comments: 198"
  },
  {
   "id": "b4e87c7f7e28",
@@ -771,7 +861,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-10T04:24:35+00:00",
-  "excerpt": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 421 # Comments: 330"
+  "excerpt": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 448 # Comments: 354"
  },
  {
   "id": "df4c6874f536",
@@ -915,7 +1005,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-09T21:02:22+00:00",
-  "excerpt": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 259 # Comments: 277"
+  "excerpt": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 265 # Comments: 283"
  },
  {
   "id": "c8daf44ca4b7",
@@ -1365,7 +1455,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-08T18:25:27+00:00",
-  "excerpt": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 518 # Comments: 1350"
+  "excerpt": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 527 # Comments: 1386"
  },
  {
   "id": "4904b6c2b0b1",
@@ -1455,7 +1545,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-08T17:00:16+00:00",
-  "excerpt": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 627 # Comments: 199"
+  "excerpt": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 636 # Comments: 202"
  },
  {
   "id": "6beea8712156",
@@ -1914,7 +2004,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-07T07:08:03+00:00",
-  "excerpt": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 266 # Comments: 106"
+  "excerpt": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 267 # Comments: 106"
  },
  {
   "id": "370e6ca039d1",
@@ -2014,14 +2104,5 @@
   "source_type": "Presse",
   "published": "2026-12-06T16:21:15+00:00",
   "excerpt": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]"
- },
- {
-  "id": "a37603599919",
-  "title": "Le niveau d’un enfant de 4 ans : ce pionnier de l’IA tacle les modèles actuels",
-  "url": "https://www.01net.com/actualites/le-niveau-dun-enfant-de-4-ans-ce-pionnier-de-lia-tacle-les-modeles-actuels.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-06T09:01:36+00:00",
-  "excerpt": "ChatGPT et ses rivaux ont déjà avalé tout le texte disponible sur Internet. Un enfant de 4 ans, lui, a absorbé le même volume de données rien qu'en ouvrant les yeux. Le pionnier de l'IA a fait le calcul."
  }
 ]

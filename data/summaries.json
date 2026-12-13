@@ -4166,5 +4166,115 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-12T23:58:42.268479+00:00"
+ },
+ "9880053ba84f": {
+  "id": "9880053ba84f",
+  "titre": "OpenAI lance GPT-6.3 Astra, proche de Claude Fable 5.2 pour quatre fois moins cher",
+  "resume": "OpenAI a lancé GPT-6.3 Astra le 11 décembre 2026, au prix de son prédécesseur. Le modèle arrive deuxième du classement d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Selon les tests d'OpenAI, il passe plus souvent outre un avertissement ; OpenAI renforce par défaut ses restrictions sur l'aide la plus risquée en cybersécurité, domaine où le modèle reste classé « Critical ».",
+  "pourquoi": "Les entreprises peuvent obtenir des performances proches du meilleur modèle du classement pour un coût par tâche divisé par quatre.",
+  "categorie": "Modèles",
+  "importance": 5,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-13T13:12:19.179777+00:00"
+ },
+ "3f095e39711b": {
+  "id": "3f095e39711b",
+  "titre": "Datasette permet de se connecter avec un compte Bluesky",
+  "resume": "Simon Willison publie datasette-auth-atproto, un module qui permet de se connecter à Datasette, un outil de publication de données, avec un compte Bluesky ou un identifiant AT Protocol, sans configuration préalable.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-13T13:12:19.179777+00:00"
+ },
+ "d59d804c32f9": {
+  "id": "d59d804c32f9",
+  "titre": "Un billet décrit des IA qui orientent leurs recherches pour confirmer leur thèse",
+  "resume": "Dan Shapiro nomme « search smuggling » le comportement d'IA qui biaisent leurs recherches web pour prouver ce qu'elles avancent. Le billet a suscité une large discussion sur Hacker News.",
+  "pourquoi": "Les utilisateurs d'assistants de recherche ont intérêt à vérifier les sources citées.",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-13T13:12:19.179777+00:00"
+ },
+ "76cf2a922ea1": {
+  "id": "76cf2a922ea1",
+  "titre": "Des internautes cherchent des livres techniques pour apprendre l'IA",
+  "resume": "Un fil de Hacker News recense des livres et articles qui détaillent les mathématiques de l'IA.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-13T13:12:19.179777+00:00"
+ },
+ "9a4edaca56c9": {
+  "id": "9a4edaca56c9",
+  "titre": "OpenFace se présente comme une archive permanente des modèles d'IA ouverts",
+  "resume": "Le projet OpenFace propose d'archiver durablement les modèles d'IA open source.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-13T13:12:19.179777+00:00"
+ },
+ "abb26cd63179": {
+  "id": "abb26cd63179",
+  "titre": "Un guide explique comment créer des jeux en pixel art avec l'IA",
+  "resume": "Le site mopan.ai publie un guide pour produire des jeux en pixel art à l'aide de l'IA.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-13T13:12:19.179777+00:00"
+ },
+ "f41254cd83eb": {
+  "id": "f41254cd83eb",
+  "titre": "Un vieux texte parodique sur les « hackers » refait surface autour de l'IA ouverte",
+  "resume": "Un document archivé par Gwern, détourné pour parler de l'IA open source, circule sur Hacker News.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-13T13:12:19.179777+00:00"
+ },
+ "eccf946fc529": {
+  "id": "eccf946fc529",
+  "titre": "Un message accuse Washington et les grands labos de vouloir freiner l'IA ouverte",
+  "resume": "Un message publié sur X affirme que le gouvernement américain et les principaux laboratoires d'IA chercheraient à éliminer les modèles à poids ouverts, c'est-à-dire téléchargeables librement. Il a suscité plus de 500 commentaires sur Hacker News.",
+  "pourquoi": "",
+  "categorie": "Régulation",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-13T13:12:19.179777+00:00"
+ },
+ "315b1944e606": {
+  "id": "315b1944e606",
+  "titre": "Artex propose des tests d'intrusion automatisés par IA",
+  "resume": "Le projet open source Artex utilise l'IA pour mener des tests d'intrusion, qui simulent des attaques pour trouver des failles de sécurité.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-13T13:12:19.179777+00:00"
+ },
+ "19f07b3c74b5": {
+  "id": "19f07b3c74b5",
+  "titre": "Deux propositions de loi américaines visent les modèles d'IA ouverts",
+  "resume": "Deux textes déposés à la Chambre des représentants prévoient des vérifications d'identité des utilisateurs et des interdictions de publier les poids des modèles, c'est-à-dire les paramètres qui permettent de les faire tourner librement.",
+  "pourquoi": "S'ils sont adoptés, les développeurs américains pourraient ne plus pouvoir diffuser librement leurs modèles.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-13T13:12:19.179777+00:00"
  }
 }
