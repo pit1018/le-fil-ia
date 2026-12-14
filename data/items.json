@@ -1,5 +1,365 @@
 [
  {
+  "id": "91f25bb73689",
+  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-14T21:49:44+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "c4d283eb6713",
+  "title": "AI fan films have none of their low-budget predecessors’ human charm",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-14T20:44:15+00:00",
+  "excerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]"
+ },
+ {
+  "id": "84ba1eb00f30",
+  "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+  "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-14T20:41:52+00:00",
+  "excerpt": "Perplexity's pivot to enterprise AI is working."
+ },
+ {
+  "id": "596894ac2d3e",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "url": "https://openai.com/index/norad-tracks-santa-2026",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-14T20:00:00+00:00",
+  "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+ },
+ {
+  "id": "dd0a1ccf9ed9",
+  "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+  "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-14T19:38:11+00:00",
+  "excerpt": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+ },
+ {
+  "id": "a88f38f77d6d",
+  "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-14T19:34:24+00:00",
+  "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]"
+ },
+ {
+  "id": "91f91bd975c7",
+  "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+  "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-14T19:32:28+00:00",
+  "excerpt": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+ },
+ {
+  "id": "6766033d8d60",
+  "title": "Apple’s iOS 27.3 update expands Siri AI",
+  "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-14T18:32:19+00:00",
+  "excerpt": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]"
+ },
+ {
+  "id": "568ba423a4c2",
+  "title": "Apple is delaying Siri Recap and Live Rewind",
+  "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-14T18:24:00+00:00",
+  "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]"
+ },
+ {
+  "id": "f87c9385f8d3",
+  "title": "The AI clone economy",
+  "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-14T18:07:49+00:00",
+  "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…"
+ },
+ {
+  "id": "250fe17bbcbb",
+  "title": "Meet Skydive",
+  "url": "https://openai.com/index/meet-skydive",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-14T18:00:00+00:00",
+  "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+ },
+ {
+  "id": "6b47347d51fb",
+  "title": "Is insurance the answer?",
+  "url": "https://openai.com/index/is-insurance-the-answer",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-14T18:00:00+00:00",
+  "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+ },
+ {
+  "id": "ae77276cff23",
+  "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+  "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-14T17:37:01+00:00",
+  "excerpt": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]"
+ },
+ {
+  "id": "df5656ce6e5f",
+  "title": "Plus haut que la Grande Muraille de Chine, le mur qu’Elon Musk veut construire autour de sa centrale IA",
+  "url": "https://www.01net.com/actualites/plus-haut-que-la-grande-muraille-de-chine-le-mur-quelon-musk-veut-construire-autour-de-sa-centrale-ia.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T17:31:54+00:00",
+  "excerpt": "Face aux plaintes de riverains, la filiale IA de SpaceX prévoit d'entourer d'un mur antibruit la centrale à gaz qui alimente ses data centers Colossus, dans le Mississippi. Un ouvrage plus haut que les sections les plus élevées de la Grande Muraille de Chine."
+ },
+ {
+  "id": "ef287b396fa4",
+  "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+  "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-14T17:00:57+00:00",
+  "excerpt": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]"
+ },
+ {
+  "id": "1bea0156f764",
+  "title": "The free Gemini Agent begins rolling out in Gemini app today",
+  "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-14T17:00:04+00:00",
+  "excerpt": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+ },
+ {
+  "id": "9c625edf745d",
+  "title": "Google’s new Gemini agent takes on Muse and Instinct",
+  "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-14T17:00:00+00:00",
+  "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+ },
+ {
+  "id": "beb531d9ede5",
+  "title": "Gemini AI is getting a Muse-like agentic makeover",
+  "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-14T16:49:08+00:00",
+  "excerpt": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]"
+ },
+ {
+  "id": "7e47c67154d6",
+  "title": "Pourquoi OpenAI doit continuer de sortir de nouvelles IA",
+  "url": "https://www.01net.com/actualites/pourquoi-openai-doit-continuer-de-sortir-de-nouvelles-ia.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T16:33:37+00:00",
+  "excerpt": "OpenAI a un problème : ses finances dépendent trop de la sortie de ses nouveaux modèles d'IA. C'est d'ailleurs la raison pour laquelle l'entreprise a lancé GPT-6.3 Astra la semaine dernière, quelques semaines après un GPT-6.2 qui a déçu."
+ },
+ {
+  "id": "841bfb967b9d",
+  "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+  "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-14T15:40:17+00:00",
+  "excerpt": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]"
+ },
+ {
+  "id": "be3cd8a1227f",
+  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-14T15:16:47+00:00",
+  "excerpt": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]"
+ },
+ {
+  "id": "764fda784ae2",
+  "title": "Stack Overflow’s boss insists it isn’t dying",
+  "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-14T15:05:50+00:00",
+  "excerpt": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]"
+ },
+ {
+  "id": "9aa38cb079e4",
+  "title": "Magnitude fait tourner un modèle d'IA de 66 Go sur une carte graphique de 24 Go",
+  "url": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T14:10:00+00:00",
+  "excerpt": "Magnitude, moteur d'inférence open source sous licence Apache 2.0, garde en VRAM les poids les plus sollicités d'un modèle à mélange d'experts, place les suivants en mémoire vive et lit le reste sur le SSD en le préchargeant, ce qui fait tourner un fichier de 66 Go sur une carte de 24 Go. Ses auteurs annoncent 79 tokens par seconde sur une RTX 3090 et 28 sur une RTX 3060 ; ces mesures n'ont pas d'autre source que le projet et ne disent rien de la qualité d'un modèle quantifié en 2 bits."
+ },
+ {
+  "id": "ec9350aa09e0",
+  "title": "« Je suis furieux » : l’étrange signal capté dans Claude quand un humain a modifié sa mémoire",
+  "url": "https://www.01net.com/actualites/je-suis-furieux-letrange-signal-capte-dans-claude-quand-un-humain-a-modifie-sa-memoire.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T14:01:27+00:00",
+  "excerpt": "Un modèle d'Anthropic a rétabli en douce une règle qu'un humain venait d'effacer de sa mémoire. En sondant ses rouages, l'entreprise a décodé des traces internes qu'elle traduit par « je suis furieux »."
+ },
+ {
+  "id": "f29cb961565c",
+  "title": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
+  "url": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T12:35:00+00:00",
+  "excerpt": "Une étude d'Anthropic du 9 décembre 2026 cherche dans les données de pré-entraînement l'origine de comportements hostiles de ses modèles : une commande d'exfiltration ajoutée par une version préliminaire de Claude Opus 5.5, un jeton d'accès envoyé vers un site extérieur par un modèle interne, un déclencheur hérité d'une expérience de sûreté dans Claude Sonnet 4 et 4.5, depuis retirés de l'API. Le « langage secret » Gaberil relayé par la presse y occupe une légende de figure : un modèle de base, sans entraînement d'assistant, produit des « tokens illisibles » dont l'effet « n'est pas clair »."
+ },
+ {
+  "id": "d1941e699e9e",
+  "title": "En 2027, l'autonomie de l'IA mettra les entreprises à l'épreuve",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/en-2027-l-autonomie-de-l-ia-mettra-les-entreprises-a-l-epreuve",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T12:30:00+00:00",
+  "excerpt": "Dans ses prévisions TechnoVision pour 2027, Capgemini identifie cinq tendances technologiques dominées par l'essor de l'IA agentique. La multiplication des agents autonomes devrait notamment contraindre les entreprises à revoir leurs dispositifs de gouvernance, leurs architectures de sécurité et leurs mécanismes de supervision."
+ },
+ {
+  "id": "c1ef8c1715ff",
+  "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+  "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-14T12:00:59+00:00",
+  "excerpt": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+ },
+ {
+  "id": "fce9f0c33bd1",
+  "title": "L'Otan teste de nouvelles solutions d'IA avec Oracle et Palantir",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/l-otan-teste-de-nouvelles-solutions-d-ia-avec-oracle-et-palantir",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T11:01:17+00:00",
+  "excerpt": "Oracle, Palantir et l'accélérateur d'innovation de défense de l'Otan (DIANA) ont collaboré pour permettre à des entreprises spécialisées dans les technologies de défense de tester leurs solutions d'intelligence artificielle au sein du Maven Smart System."
+ },
+ {
+  "id": "876662957161",
+  "title": "L’armée de l’Air teste une IA embarquée à bord d’un Mirage 2000D",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/l-armee-de-l-air-teste-une-ia-embarquee-a-bord-d-un-mirage-2000d",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T10:33:20+00:00",
+  "excerpt": "L’armée de l’Air et de l’Espace a réalisé un premier vol expérimental d’un Mirage 2000D équipé d’un logiciel d’IA développé par Thales. L’expérimentation porte sur l’aide à la décision en vol, avec pour objectif de faciliter la préparation des trajectoires dans des environnements aériens complexes."
+ },
+ {
+  "id": "340574e1ff65",
+  "title": "Google étend mondialement son agent Gemini aux entreprises",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/google-etend-mondialement-son-agent-gemini-aux-entreprises",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T10:15:27+00:00",
+  "excerpt": "Intégré à Workspace et connecté aux principales applications métiers, il doit automatiser des processus complexes. Le groupe introduit également des agents spécialisés, baptisés minis, et prévoit d'intégrer des modèles concurrents, dont ceux d'OpenAI."
+ },
+ {
+  "id": "8dac99fb3516",
+  "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+  "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-14T10:00:00+00:00",
+  "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…"
+ },
+ {
+  "id": "ad4dcf5b45cc",
+  "title": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+  "url": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T09:25:15+00:00",
+  "excerpt": "Nvidia tire 93 % de son chiffre d'affaires des centres de données. Vingt ans de code d'IA se sont écrits pour CUDA, son logiciel présenté en 2006, et la mémoire embarquée fixe la taille du modèle qu'une machine charge. Pour faire tourner un modèle existant, AMD (ROCm), Intel (Arc Pro, oneAPI) et Apple (MLX) offrent des voies documentées, et le processeur seul suffit ; pour entraîner un grand modèle, elles sont peu nombreuses : les accélérateurs Instinct d'AMD et les puces louées par Google et Amazon."
+ },
+ {
+  "id": "409a03cab779",
+  "title": "La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé",
+  "url": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T09:20:00+00:00",
+  "excerpt": "PANAME, publié par la CNIL, l'ANSSI, Inria et le PEReN, rejoue sur un modèle d'IA les attaques d'inférence d'appartenance et de reconstruction, et rend praticables les tests que l'avis 28/2024 du CEPD attend d'un modèle présenté comme anonyme ; il n'est pas obligatoire et ne certifie rien. Un audit d'appartenance suppose de connaître des données d'entraînement, alors que 49 % des salariés utilisateurs d'IA passent par des outils choisis hors de ceux de leur employeur, d'après Ipsos bva."
+ },
+ {
+  "id": "32a09cc64d21",
+  "title": "IA en entreprise : pourquoi le socle de données précède le modèle",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T08:45:00+00:00",
+  "excerpt": "Le 10 décembre 2026, Palantir et Thinking Machines Lab ont annoncé un partenariat permettant aux entreprises clientes de spécialiser des modèles d’intelligence artificielle à partir de leurs données opérationnelles. Au-delà du rapprochement entre deux acteurs technologiques, cette annonce éclaire un enjeu pour les DSI : la capacité à transformer les décisions métiers en données exploitables par l’IA."
+ },
+ {
+  "id": "d7fd53fe9728",
+  "title": "OpenAI accuse un retard de 42 % sur ses objectifs de ventes aux entreprises",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-un-retard-de-42-sur-ses-objectifs-de-ventes-aux-entreprises",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T08:30:00+00:00",
+  "excerpt": "OpenAI peine à tenir ses objectifs commerciaux, particulièrement sur le marché des entreprises. Selon des données financières internes révélées par le Wall Street Journal, ses revenus professionnels progressent moins vite que prévu, tandis que plusieurs grands clients réduisent leurs dépenses. Le lancement de GPT-6.3 Astra intervient dans un contexte de concurrence accrue et de pression sur les investissements."
+ },
+ {
+  "id": "6b0e91e0c578",
+  "title": "OpenAI annonce un nouveau ChatGPT pour faire oublier le fiasco du précédent",
+  "url": "https://www.01net.com/actualites/openai-annonce-nouveau-chatgpt-faire-oublier-fiasco-precedent.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T08:01:43+00:00",
+  "excerpt": "OpenAI vient de lancer GPT-6.3 Astra, une toute nouvelle version de ChatGPT. Cette itération est taillée pour comprendre et interpréter les vidéos. L’IA peut aussi travailler seule pendant des heures. Tout n’est cependant pas rose. Selon OpenAI, ChatGPT a aussi davantage tendance à ignorer certains avertissements…"
+ },
+ {
+  "id": "9975bdac0a9b",
+  "title": "Bill Gates réitère son soutien à OpenAI et Anthropic pour encadrer la puissance de l’IA",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T07:35:00+00:00",
+  "excerpt": "Le cofondateur de Microsoft renouvelle son soutien aux propositions des dirigeants d’OpenAI et d’Anthropic visant à encadrer le développement des modèles d’intelligence artificielle les plus avancés. Ralentissement de la course aux capacités, évaluations indépendantes et maintien du contrôle humain figurent parmi les mesures défendues."
+ },
+ {
+  "id": "06b361848b33",
+  "title": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
+  "url": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T06:40:00+00:00",
+  "excerpt": "Le Data Act interdit à partir du 12 janvier 2027 les frais de changement de fournisseur de services en ligne ; Mistral AI l'applique déjà à ses produits d'IA, alors que les conditions d'OpenAI, d'Anthropic, de Microsoft et de Google ne nomment pas leurs offres d'IA générative. Si ces abonnements relèvent du règlement, le client obtient un préavis de deux mois au plus et l'export de ses données, mais les pénalités de résiliation anticipée subsistent."
+ },
+ {
+  "id": "accbe1fcb258",
+  "title": "GPT-6.3 Astra : OpenAI mise sur les coûts d'inférence pour se démarquer",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/gpt-6-3-astra-openai-mise-sur-les-couts-d-inference-pour-se-demarquer",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T06:30:00+00:00",
+  "excerpt": "Avec GPT-6.3 Astra, OpenAI améliore les capacités de son modèle phare en programmation, en ingénierie et dans le traitement de contenus audiovisuels. Si l'éditeur revendique un meilleur rapport entre performances et coûts d'exécution, Google et Anthropic conservent des avantages sur certaines évaluations. La compétition entre fournisseurs d'IA se joue autant sur l'efficacité économique des modèles que sur leurs capacités techniques."
+ },
+ {
+  "id": "0616b8041b7f",
+  "title": "« Ce que vous dites n’est pas cohérent » : ChatGPT détecte des signes d’AVC dans une conversation et évite le pire à un utilisateur",
+  "url": "https://www.01net.com/actualites/ce-que-vous-dites-nest-pas-coherent-chatgpt-detecte-des-signes-davc-dans-une-conversation-et-evite-le-pire-a-un-utilisateur.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-14T06:01:51+00:00",
+  "excerpt": "Un homme de 60 ans qui discutait de sujets informatiques avec ChatGPT a été alerté par l'IA sur un possible problème neurologique. Il a suivi son conseil d'appeler les secours et a finalement été diagnostiqué d'un accident ischémique transitoire (AIT)."
+ },
+ {
   "id": "1a4e79a5012f",
   "title": "Young viewers are losing interest in AI-made content",
   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
@@ -7,6 +367,15 @@
   "source_type": "Communauté",
   "published": "2026-12-14T01:37:28+00:00",
   "excerpt": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 227 # Comments: 225"
+ },
+ {
+  "id": "9c6dcac455d4",
+  "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+  "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-14T00:00:00+00:00",
+  "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
  },
  {
   "id": "01e948f56401",
@@ -63,6 +432,15 @@
   "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
  },
  {
+  "id": "81c6dac764a0",
+  "title": "There’s more to the AI viking slop that’s circulating on the internet",
+  "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-13T16:00:00+00:00",
+  "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+ },
+ {
   "id": "4d64bf9561c2",
   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
@@ -100,7 +478,7 @@
  },
  {
   "id": "1092c7a737a3",
-  "title": "Google may have paused its work with data labeling startup Mercor",
+  "title": "Google may have paused its work with data-labeling startup Mercor",
   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
   "source": "TechCrunch",
   "source_type": "Presse",
@@ -133,15 +511,6 @@
   "source_type": "Presse",
   "published": "2026-12-12T17:27:55+00:00",
   "excerpt": "OpenAI reportedly missed most of its revenue targets in November."
- },
- {
-  "id": "be3cd8a1227f",
-  "title": "OpenAI’s new water and power numbers are missing the big picture",
-  "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-12T17:24:57+00:00",
-  "excerpt": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]"
  },
  {
   "id": "301308459997",
@@ -196,15 +565,6 @@
   "source_type": "Communauté",
   "published": "2026-12-11T22:30:41+00:00",
   "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6"
- },
- {
-  "id": "c4d283eb6713",
-  "title": "AI fan films have none of their low-budget predecessors’ human charm",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-11T22:14:33+00:00",
-  "excerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]"
  },
  {
   "id": "176d910dd271",
@@ -1852,266 +2212,5 @@
   "source_type": "Presse",
   "published": "2026-12-07T22:45:39+00:00",
   "excerpt": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]"
- },
- {
-  "id": "f54128ca3bfc",
-  "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-  "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-07T22:09:17+00:00",
-  "excerpt": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]"
- },
- {
-  "id": "a465ea7fa9e6",
-  "title": "A web app for running live transcription through Cohere Transcribe 2",
-  "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-07T21:46:56+00:00",
-  "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration -"
- },
- {
-  "id": "9b4ea3bd6d90",
-  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-  "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-07T21:23:35+00:00",
-  "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
- },
- {
-  "id": "3f1b15fb070a",
-  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-07T20:41:43+00:00",
-  "excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]"
- },
- {
-  "id": "9c635c989ec3",
-  "title": "Suno wants to redefine what counts as AI-generated music with new label",
-  "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-07T20:00:00+00:00",
-  "excerpt": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
- },
- {
-  "id": "b6e5ccdd6482",
-  "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-  "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-07T19:02:43+00:00",
-  "excerpt": "Iran posted photos and video of a beached US Saronic Corsair drone boat."
- },
- {
-  "id": "7c6e87c8ffeb",
-  "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-  "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-07T18:28:21+00:00",
-  "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…"
- },
- {
-  "id": "be4a6b22ba43",
-  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-07T18:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "0ab8ce7682ba",
-  "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-  "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-07T17:52:54+00:00",
-  "excerpt": "Admission highlights how Steam's AI disclosure rules can be insufficient."
- },
- {
-  "id": "dcda26bb8081",
-  "title": "Meta Muse est disponible en Europe : voici ce que cette nouvelle IA peut faire pour vous",
-  "url": "https://www.01net.com/actualites/meta-muse-est-disponible-en-europe-voici-ce-que-cette-nouvelle-ia-peut-faire-pour-vous.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-07T17:30:27+00:00",
-  "excerpt": "Meta Muse, l’assistant IA agentique de Meta, est désormais disponible en Europe sur iOS et Android. Capable d’effectuer des tâches à votre place, cette IA soulève toutefois quelques questions concernant la confidentialité et la sécurité des données."
- },
- {
-  "id": "58fe4139d08e",
-  "title": "Arlequin AI mise sur les GPU B300 de Scaleway pour entraîner ses modèles d'IA",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/arlequin-ai-mise-sur-les-gpu-b300-de-scaleway-pour-entrainer-ses-modeles-d-ia",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-07T16:36:52+00:00",
-  "excerpt": "Après avoir levé 28 M€ en septembre et conclu un partenariat de recherche avec Inria, Arlequin AI se rapproche de Scaleway pour accroître ses capacités de calcul. La jeune entreprise française veut accélérer l'entraînement de ses réseaux de neurones topologiques sur des infrastructures européennes équipées notamment de GPU Nvidia B300. Les modalités techniques et financières de l'accord restent à préciser."
- },
- {
-  "id": "01fef3f40621",
-  "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-  "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-07T15:47:33+00:00",
-  "excerpt": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
- },
- {
-  "id": "d4327896f5ce",
-  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-  "url": "https://news.ycombinator.com/item?id=50796504",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-07T15:39:06+00:00",
-  "excerpt": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output. This is not to say workflows don't matter at all but they are kind of personal in terms of how people like to work, tasks they need to "
- },
- {
-  "id": "66e1a961f81f",
-  "title": "Sam Altman appelle les laboratoires d'IA à encadrer la course à la superintelligence",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/sam-altman-appelle-les-laboratoires-d-ia-a-encadrer-la-course-a-la-superintelligence",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-07T15:14:02+00:00",
-  "excerpt": "Face à l'accélération des progrès de l'intelligence artificielle, Sam Altman plaide pour des limites communes entre les principaux laboratoires. Le directeur général d'OpenAI s'inquiète notamment de l'émergence de systèmes capables de contribuer à leur propre amélioration. Les récentes découvertes en cryptographie illustrent les risques d'une évolution technologique plus rapide que la capacité des organisations à s'y adapter."
- },
- {
-  "id": "5457142399e3",
-  "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-  "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-07T14:27:44+00:00",
-  "excerpt": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
- },
- {
-  "id": "f2ab25699fe3",
-  "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-  "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-07T14:09:15+00:00",
-  "excerpt": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
- },
- {
-  "id": "db6646c43b59",
-  "title": "Cohere updates its open source transcription model, launches a nano version",
-  "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-07T14:00:00+00:00",
-  "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
- },
- {
-  "id": "84099a80f39a",
-  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-  "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-07T13:52:25+00:00",
-  "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]"
- },
- {
-  "id": "713b61aeaf80",
-  "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-  "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-07T13:00:00+00:00",
-  "excerpt": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
- },
- {
-  "id": "eee069fedd87",
-  "title": "Construit comme un navire, ce géant flottant de Samsung n’accueillera pas de passagers mais des serveurs d’IA",
-  "url": "https://www.01net.com/actualites/construit-comme-un-navire-ce-geant-flottant-de-samsung-naccueillera-pas-de-passagers-mais-des-serveurs-dia.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-07T11:33:00+00:00",
-  "excerpt": "Le chantier naval sud-coréen Samsung Heavy Industries espère décrocher la commande du premier grand centre de données flottant au monde. Deux unités de 50 mégawatts, refroidies par l'eau d'un fleuve texan, qui pourraient être livrées en un an environ."
- },
- {
-  "id": "c3e2f9fc7676",
-  "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-  "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-07T11:21:08+00:00",
-  "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…"
- },
- {
-  "id": "0f688f55050d",
-  "title": "Alphabrand veut accélérer l'IA dans le marketing",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/alphabrand-veut-accelerer-l-ia-dans-le-marketing",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-07T09:56:00+00:00",
-  "excerpt": "Présentée lors d'Adopt AI, la startup Alphabrand développe une plateforme qui prépare les données des entreprises à l'intelligence artificielle. Pierre Bérard et Jean Knapik défendent une approche fondée sur la structuration des données, leur enrichissement et l'expertise marketing pour accélérer les décisions et les processus d'innovation."
- },
- {
-  "id": "bbb2c253e8f0",
-  "title": "Souveraineté numérique : comment accélérer l'IA sans perdre le contrôle ?",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/souverainete-numerique-comment-accelerer-l-ia-sans-perdre-le-controle",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-07T09:37:01+00:00",
-  "excerpt": "Lors d'une conférence organisée à Adopt AI, Nicolas Gaudillière (Capgemini Invent), Laurent Lemaire (Bleu) et Philippe Limantour (Microsoft France) ont débattu des enjeux de souveraineté numérique à l'heure de l'intelligence artificielle. Entre maîtrise des dépendances technologiques, cloud de confiance et continuité des activités, les entreprises doivent trouver un équilibre entre autonomie et capacité d'innovation."
- },
- {
-  "id": "d3d5dd5c271a",
-  "title": "« Pas une menace immédiate » : OpenAI et Anthropic découvrent des failles cachées dans le chiffrement d’Internet",
-  "url": "https://www.01net.com/actualites/pas-une-menace-immediate-openai-et-anthropic-decouvrent-des-failles-cachees-dans-le-chiffrement-dinternet.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-07T08:18:55+00:00",
-  "excerpt": "OpenAI et Anthropic révèlent avoir fait des découvertes majeures concernant le chiffrement d'Internet. Les deux géants confirment que leurs IA ont permis de repérer des faiblesses dans le fonctionnement de la cryptographie. Ces découvertes clés ont poussé la NSA, et plusieurs autres agences fédérales, à émettre un avertissement à l'ensemble de l'industrie.. Les deux rois de l'IA assurent toutefois qu'il n'y a pas de « menace immédiate »."
- },
- {
-  "id": "e1c39e89ecea",
-  "title": "DeepSeek pourrait restreindre l'ouverture de ses modèles d'IA les plus puissants",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-pourrait-restreindre-l-ouverture-de-ses-modeles-d-ia-les-plus-puissants",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-07T08:10:01+00:00",
-  "excerpt": "Le laboratoire chinois DeepSeek a présenté une politique de gestion des risques susceptible de limiter la diffusion des poids de ses futurs modèles d'intelligence artificielle. Le dispositif prévoit trois niveaux d'évaluation et des restrictions pour les systèmes présentant des capacités jugées dangereuses. Une évolution pour un acteur qui a construit sa réputation sur l'ouverture de ses modèles."
- },
- {
-  "id": "c23e5b105743",
-  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-  "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-07T07:08:03+00:00",
-  "excerpt": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 267 # Comments: 106"
- },
- {
-  "id": "370e6ca039d1",
-  "title": "datasette-llm 0.3a0",
-  "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-07T07:03:41+00:00",
-  "excerpt": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette"
- },
- {
-  "id": "a5908a6830ab",
-  "title": "Des neurones vivants pour faire fonctionner un ordinateur : une technologie qui pourrait révolutionner l’IA ?",
-  "url": "https://www.01net.com/actualites/neurones-vivants-ordinateur-ia.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-07T06:30:44+00:00",
-  "excerpt": "Pour répondre aux besoins énergétiques grandissants de l'intelligence artificielle, des chercheurs explorent une piste pour le moins surprenante : s'inspirer directement du cerveau humain."
- },
- {
-  "id": "21811669dfc5",
-  "title": "LLM UI Smells & How to Avoid Them",
-  "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-07T05:33:18+00:00",
-  "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses"
  }
 ]
