@@ -4276,5 +4276,104 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-13T13:12:19.179777+00:00"
+ },
+ "1a4e79a5012f": {
+  "id": "1a4e79a5012f",
+  "titre": "Les jeunes spectateurs se détournent des contenus créés par IA",
+  "resume": "Selon un rapport relayé par Kidscreen, les jeunes spectateurs perdent rapidement intérêt pour les contenus fabriqués par intelligence artificielle.",
+  "pourquoi": "Les studios et chaînes jeunesse qui misent sur la production par IA risquent de perdre leur audience.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-14T04:59:08.259440+00:00"
+ },
+ "01e948f56401": {
+  "id": "01e948f56401",
+  "titre": "Simon Willison ajoute une commande vidéo à son outil shot-scraper",
+  "resume": "La commande « shot-scraper video » enregistre une vidéo pendant qu'une suite d'actions s'exécute sur un site web. Ces actions sont décrites dans un fichier texte au format YAML, conçu pour être facile à écrire par des agents d'IA, ces programmes qui accomplissent des tâches de façon autonome. Un agent peut ainsi filmer le travail qu'il a réalisé.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-14T04:59:08.259440+00:00"
+ },
+ "ae819e39d3f5": {
+  "id": "ae819e39d3f5",
+  "titre": "GPT-6.3 Astra d'OpenAI se distingue en animation et en modélisation 3D",
+  "resume": "Disponible pour tous depuis environ 48 heures, le nouveau modèle GPT-6.3 Astra d'OpenAI produit des animations 2D et des modèles 3D. Simon Willison l'a testé dans l'application ChatGPT sur iPhone, avec la version Astra Ultra, en lui demandant la vidéo la plus caricaturale possible du « slop », ces contenus IA de piètre qualité.",
+  "pourquoi": "Les créateurs de vidéos et de contenus 3D disposent d'un outil généraliste capable de produire des animations à partir d'une simple demande.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-14T04:59:08.259440+00:00"
+ },
+ "8f5741f38e62": {
+  "id": "8f5741f38e62",
+  "titre": "Apple pourrait lancer des lunettes connectées et plusieurs iPhone en 2027",
+  "resume": "Pour les 20 ans de l'iPhone, Apple prévoit une série de nouveaux produits en 2027, dont possiblement des lunettes connectées.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-14T04:59:08.259440+00:00"
+ },
+ "602f3ea3b04b": {
+  "id": "602f3ea3b04b",
+  "titre": "Les utilisateurs de Claude réclament d'abord une IA sûre",
+  "resume": "Anthropic a interrogé 490 074 utilisateurs de Claude et Claude Code sur l'effet de l'IA sur leur vie et leurs attentes envers l'entreprise. La sécurité de l'IA arrive en tête de leurs demandes.",
+  "pourquoi": "Anthropic dispose d'un argument chiffré pour orienter ses produits vers la sécurité face à ses concurrents.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-14T04:59:08.259440+00:00"
+ },
+ "d80592ee5eb6": {
+  "id": "d80592ee5eb6",
+  "titre": "L'IA produit l'équivalent du web public tous les 15 jours",
+  "resume": "Selon une étude de sid.ai, les modèles de langage génèrent tous les 15 jours un volume de texte équivalent à l'ensemble de l'internet public.",
+  "pourquoi": "Le texte écrit par des humains devient minoritaire, ce qui complique l'entraînement des futurs modèles et la vérification des sources.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-14T04:59:08.259440+00:00"
+ },
+ "392619e752cb": {
+  "id": "392619e752cb",
+  "titre": "Des vidéos IA de Vikings reprennent l'imagerie de l'extrême droite",
+  "resume": "Des vidéos générées par IA sur le thème des Vikings circulent en ligne et reprennent une imagerie associée aux mouvements politiques d'extrême droite.",
+  "pourquoi": "Les plateformes doivent repérer des contenus IA à connotation politique sous des apparences anodines.",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-14T04:59:08.259440+00:00"
+ },
+ "4d64bf9561c2": {
+  "id": "4d64bf9561c2",
+  "titre": "Des jeux comme Tetris peuvent freiner les cyberattaques menées par IA",
+  "resume": "Des chercheurs ont découvert que des jeux vidéo comme Tetris peuvent gêner les cyberattaques conduites par des IA.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-14T04:59:08.259440+00:00"
+ },
+ "421169943485": {
+  "id": "421169943485",
+  "titre": "Un agent IA casse le chiffrement HDCP 2.x de l'HDMI",
+  "resume": "Un agent d'IA a cassé HDCP 2.x, la protection anticopie des flux vidéo transmis en HDMI, à l'aide de clés privées extraites de 303 modèles d'écrans.",
+  "pourquoi": "Les ayants droit voient fragilisée la protection qui empêche de copier les contenus vidéo diffusés vers les écrans.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-14T04:59:08.259440+00:00"
  }
 }
