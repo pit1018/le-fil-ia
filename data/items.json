@@ -1,5 +1,248 @@
 [
  {
+  "id": "ee0c297df332",
+  "title": "Public’s new trading platform is built around AI",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-15T16:03:16+00:00",
+  "excerpt": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]"
+ },
+ {
+  "id": "ba2aeecae33d",
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-15T15:47:52+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "7b1a45eb0a6a",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-15T15:13:08+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "809a3077f821",
+  "title": "Nvidia reportedly pauses AI chip shipments to China",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-15T15:11:14+00:00",
+  "excerpt": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws."
+ },
+ {
+  "id": "a4534d543522",
+  "title": "How scientists really use AI, according to new data",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-15T15:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "dd7b1108263f",
+  "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-15T14:48:54+00:00",
+  "excerpt": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]"
+ },
+ {
+  "id": "0d9100fa6fca",
+  "title": "Claude peut désormais créer des widgets pour votre smartphone",
+  "url": "https://www.01net.com/actualites/claude-peut-desormais-creer-des-widgets-pour-votre-smartphone.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-15T14:42:33+00:00",
+  "excerpt": "Décrire en une phrase le widget dont on rêve, puis le voir s'installer parmi les icônes : Claude sait désormais le faire sur iPhone, iPad et Android. La condition tient en un mot : l'abonnement."
+ },
+ {
+  "id": "77ed80f7ef22",
+  "title": "3 things we learned from 60 million AI interactions",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-15T14:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "f95f531be0eb",
+  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+  "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-15T14:00:00+00:00",
+  "excerpt": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+ },
+ {
+  "id": "be2337c4b238",
+  "title": "Cloudflare veut rapprocher ses infrastructures des entreprises pour faire tourner les agents IA",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-15T13:01:40+00:00",
+  "excerpt": "L'entreprise lance Cloudflare Everywhere, une offre qui permet d'exécuter certains composants de sa plateforme dans les infrastructures privées et les datacenters de ses clients."
+ },
+ {
+  "id": "3d0dfa0d47c3",
+  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+  "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-15T12:41:58+00:00",
+  "excerpt": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
+ },
+ {
+  "id": "81906828a5ee",
+  "title": "Claude now lets you create widgets on iOS and Android",
+  "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-15T12:24:20+00:00",
+  "excerpt": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store."
+ },
+ {
+  "id": "e87e02aded45",
+  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+  "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-15T12:00:00+00:00",
+  "excerpt": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
+ },
+ {
+  "id": "f75bb34ebc0e",
+  "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+  "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-15T11:30:59+00:00",
+  "excerpt": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]"
+ },
+ {
+  "id": "4175c386957b",
+  "title": "DeepSeek V4.1 Flash progresse dans la programmation et l'IA agentique",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-1-flash-progresse-dans-la-programmation-et-l-ia-agentique",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-15T10:36:01+00:00",
+  "excerpt": "Avec DeepSeek-V4.1-Flash-1214, le fournisseur chinois améliore les capacités de programmation et d'utilisation autonome des ordinateurs de son modèle à poids ouverts. Entraînée sur des accélérateurs Nvidia et Huawei, cette nouvelle version affiche des résultats proches de ceux des modèles propriétaires d'OpenAI et d'Anthropic sur certains tests, sans augmentation des tarifs de son API."
+ },
+ {
+  "id": "2febe055e49d",
+  "title": "Mistral AI emprunte 229 M€ pour étendre ses capacités de calcul aux Ulis",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-etendre-ses-capacites-de-calcul-aux-ulis",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-15T09:47:36+00:00",
+  "excerpt": "Mistral AI a obtenu un financement bancaire de 229 M€ pour développer ses infrastructures de calcul aux Ulis, dans l'Essonne. Soutenue par six établissements financiers et garantie en partie par l'État français, l'opération doit permettre au spécialiste de l'IA générative de renforcer ses capacités de calcul sur le territoire national."
+ },
+ {
+  "id": "4c62060054cd",
+  "title": "De la parole aux actes : ChatGPT pilote désormais votre Mac à la voix, en temps réel",
+  "url": "https://www.01net.com/actualites/de-la-parole-aux-actes-chatgpt-pilote-desormais-votre-mac-a-la-voix-en-temps-reel.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-15T08:46:47+00:00",
+  "excerpt": "OpenAI lance Skydive, une nouvelle fonctionnalité de l'application ChatGPT pour Mac. L'assistant voit votre écran en direct, puis clique, tape et navigue dans vos applications pendant que vous lui parlez. En France et en Belgique, seuls les comptes Business Premium y ont accès pour l'instant."
+ },
+ {
+  "id": "4be2f6ec4246",
+  "title": "AI taught robots to think. Now they need to learn to move.",
+  "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-15T08:24:23+00:00",
+  "excerpt": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…"
+ },
+ {
+  "id": "b2a19a536192",
+  "title": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
+  "url": "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-15T07:58:11+00:00",
+  "excerpt": "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi ce jour-là visent 140 à 185 dollars, 158 en moyenne. Cinq de ces banques prévoient environ 60 milliards de dollars de trésorerie consommée en 2027 et une trésorerie positive entre 2029 et 2031. Le lendemain, 303 millions d'actions bloquées deviennent vendables."
+ },
+ {
+  "id": "8c57a9e55661",
+  "title": "Apple préparerait une mise à jour majeure de ses serveurs : Siri AI pourrait enfin décoller",
+  "url": "https://www.01net.com/actualites/apple-preparerait-une-mise-a-jour-majeure-de-ses-serveurs-siri-ia-pourrait-enfin-decoller.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-15T07:53:12+00:00",
+  "excerpt": "Apple préparerait le remplacement des puces M2 Ultra de ses serveurs Private Cloud Compute par des modèles plus performants dès 2027. Cette mise à niveau pourrait améliorer les performances de Siri et d’Apple Intelligence, tout en permettant à l’entreprise de proposer de nouvelles fonctionnalités d’IA."
+ },
+ {
+  "id": "1198acd7a006",
+  "title": "C12 progresse vers un ordinateur quantique à nanotubes de carbone",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/c12-progresse-vers-un-ordinateur-quantique-a-nanotubes-de-carbone",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-15T07:45:00+00:00",
+  "excerpt": "La start-up française C12 annonce trois avancées dans le développement de ses processeurs quantiques. Ses travaux portent sur la réduction du bruit, l'amélioration de la cohérence des qubits et leur interconnexion. Des résultats prometteurs, dont l'intégration dans une architecture capable de corriger les erreurs quantiques reste toutefois à démontrer."
+ },
+ {
+  "id": "4d79b0607dd2",
+  "title": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-15T07:30:00+00:00",
+  "excerpt": "OpenAI lance Skydive, une fonctionnalité de ChatGPT capable de piloter les applications d'un ordinateur à partir de commandes vocales ou écrites. Grâce à l'analyse continue de l'écran, l'éditeur annonce une exécution des tâches plus de cinq fois plus rapide qu'avec sa fonction de contrôle informatique existante. Une avancée qui ouvre de nouvelles perspectives d'automatisation, mais soulève aussi des questions de sécurité et de confidentialité pour les entreprises."
+ },
+ {
+  "id": "6276ecf02783",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-15T06:00:00+00:00",
+  "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+ },
+ {
+  "id": "aa83af113eb3",
+  "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+  "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-15T00:46:47+00:00",
+  "excerpt": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+ },
+ {
+  "id": "a914997cff1f",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-15T00:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "028845f08757",
+  "title": "Quoting Sarah Drasner",
+  "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-14T23:01:10+00:00",
+  "excerpt": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly"
+ },
+ {
+  "id": "6d941193a2c2",
+  "title": "sqlite-utils 4.4",
+  "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-14T22:41:58+00:00",
+  "excerpt": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes"
+ },
+ {
   "id": "91f25bb73689",
   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
@@ -19,7 +262,7 @@
  },
  {
   "id": "84ba1eb00f30",
-  "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+  "title": "Perplexity raises at $35B valuation with participation from Nvidia",
   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
   "source": "TechCrunch",
   "source_type": "Presse",
@@ -82,7 +325,7 @@
  },
  {
   "id": "f87c9385f8d3",
-  "title": "The AI clone economy",
+  "title": "We might be easier to clone than we think",
   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
   "source": "MIT Technology Review",
   "source_type": "Presse",
@@ -151,6 +394,15 @@
   "source_type": "Presse",
   "published": "2026-12-14T17:00:00+00:00",
   "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+ },
+ {
+  "id": "5194aaaa867e",
+  "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+  "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-14T17:00:00+00:00",
+  "excerpt": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks."
  },
  {
   "id": "beb531d9ede5",
@@ -243,6 +495,15 @@
   "excerpt": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
  },
  {
+  "id": "763f7b94f118",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "url": "https://openai.com/index/preserving-human-understanding",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-14T12:00:00+00:00",
+  "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+ },
+ {
   "id": "fce9f0c33bd1",
   "title": "L'Otan teste de nouvelles solutions d'IA avec Oracle et Palantir",
   "url": "https://www.lemondeinformatique.fr/donnees-ia/l-otan-teste-de-nouvelles-solutions-d-ia-avec-oracle-et-palantir",
@@ -285,7 +546,7 @@
   "source": "ActuIA",
   "source_type": "Presse FR",
   "published": "2026-12-14T09:25:15+00:00",
-  "excerpt": "Nvidia tire 93 % de son chiffre d'affaires des centres de données. Vingt ans de code d'IA se sont écrits pour CUDA, son logiciel présenté en 2006, et la mémoire embarquée fixe la taille du modèle qu'une machine charge. Pour faire tourner un modèle existant, AMD (ROCm), Intel (Arc Pro, oneAPI) et Apple (MLX) offrent des voies documentées, et le processeur seul suffit ; pour entraîner un grand modèle, elles sont peu nombreuses : les accélérateurs Instinct d'AMD et les puces louées par Google et Amazon."
+  "excerpt": "Une carte graphique applique la même opération à des milliers de données à la fois, ce qui convient aux calculs d'un modèle d'IA comme à l'affichage d'une image. Nvidia doit sa place à ce calcul parallèle, à CUDA, son logiciel présenté en 2006, et à vingt ans de code écrit pour lui. Pour faire tourner un modèle existant, AMD (ROCm), Intel (Arc Pro, oneAPI) et Apple (MLX) offrent des voies documentées, souvent avec plus de mémoire, et le processeur seul suffit ; pour entraîner un grand modèle, elles sont peu nombreuses."
  },
  {
   "id": "409a03cab779",
@@ -378,6 +639,24 @@
   "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
  },
  {
+  "id": "b14c2b6f4293",
+  "title": "How teams across MIXI build software with Codex",
+  "url": "https://openai.com/business/customer-stories/mixi-codex",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-14T00:00:00+00:00",
+  "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+ },
+ {
+  "id": "e7d1442e1656",
+  "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-14T00:00:00+00:00",
+  "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+ },
+ {
   "id": "01e948f56401",
   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
@@ -433,7 +712,7 @@
  },
  {
   "id": "81c6dac764a0",
-  "title": "There’s more to the AI viking slop that’s circulating on the internet",
+  "title": "There’s more to the AI Viking slop that’s circulating on the internet",
   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
   "source": "TechCrunch",
   "source_type": "Presse",
@@ -673,6 +952,15 @@
   "source_type": "Communauté",
   "published": "2026-12-11T15:57:15+00:00",
   "excerpt": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 367 # Comments: 154"
+ },
+ {
+  "id": "650a8d19d1a5",
+  "title": "In 2026, AI entertainment was still too sloppy for its own good",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-11T15:35:12+00:00",
+  "excerpt": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]"
  },
  {
   "id": "34019ad79910",
@@ -2023,194 +2311,5 @@
   "source_type": "Presse",
   "published": "2026-12-08T17:00:00+00:00",
   "excerpt": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…"
- },
- {
-  "id": "f86062a39cd2",
-  "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-  "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-08T16:12:03+00:00",
-  "excerpt": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
- },
- {
-  "id": "e4b89381288c",
-  "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-  "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-08T16:00:00+00:00",
-  "excerpt": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
- },
- {
-  "id": "330596fd3a77",
-  "title": "Nori launches an AI agent to help families manage their everyday lives",
-  "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-08T16:00:00+00:00",
-  "excerpt": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
- },
- {
-  "id": "c72215c4114c",
-  "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-  "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-08T16:00:00+00:00",
-  "excerpt": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
- },
- {
-  "id": "dd2c7da6bb0e",
-  "title": "Nvidia keeps finding out about chip diversion from journalists",
-  "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-08T15:47:40+00:00",
-  "excerpt": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
- },
- {
-  "id": "0b5b3ee92d12",
-  "title": "Roblox brings its AI game-creation tool Build to the US",
-  "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-08T15:41:08+00:00",
-  "excerpt": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games."
- },
- {
-  "id": "735d35294e09",
-  "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-  "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-08T15:01:22+00:00",
-  "excerpt": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
- },
- {
-  "id": "bc43c86f3078",
-  "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-  "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-08T14:30:39+00:00",
-  "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
- },
- {
-  "id": "00e8920eed20",
-  "title": "Nano Banana 3 brings precise creative control to your images",
-  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-  "source": "Google DeepMind",
-  "source_type": "Labo",
-  "published": "2026-12-08T14:20:38+00:00",
-  "excerpt": ""
- },
- {
-  "id": "40fed6cb80fa",
-  "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-  "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-08T14:00:00+00:00",
-  "excerpt": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats."
- },
- {
-  "id": "f5057674b758",
-  "title": "New York Times sues SpaceX over Grok copyright infringement",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-08T13:09:28+00:00",
-  "excerpt": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]"
- },
- {
-  "id": "3959e130ad60",
-  "title": "Amazon dévoile FAR-1, un modèle multimodal dédié à la robotique",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/amazon-devoile-far-1-un-modele-multimodal-dedie-a-la-robotique",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-08T11:22:19+00:00",
-  "excerpt": "Selon les évaluations publiées par ses équipes, le modèle dépasse plusieurs modèles généralistes et spécialisés sur certaines tâches visuelles, dont GPT-6 Astra et Claude Fable 5.2."
- },
- {
-  "id": "d225005933e1",
-  "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-  "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-08T11:00:00+00:00",
-  "excerpt": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
- },
- {
-  "id": "cc87b25e8611",
-  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-08T08:00:00+00:00",
-  "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
- },
- {
-  "id": "008d127f1b12",
-  "title": "Nvidia : un actionnaire poursuit le conseil pour avoir réintégré Jensen Huang",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/nvidia-un-actionnaire-poursuit-le-conseil-pour-avoir-reintegre-jensen-huang",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-08T07:45:00+00:00",
-  "excerpt": "Un actionnaire de Nvidia a engagé une procédure judiciaire contre Jensen Huang et le conseil d'administration du fabricant de puces, accusés d'avoir manqué à leurs obligations en réinstallant le dirigeant après sa démission. Cette plainte intervient alors que les autorités américaines enquêtent sur ses liens avec une ancienne responsable d'une entreprise soupçonnée d'avoir détourné des accélérateurs d'IA vers la Chine."
- },
- {
-  "id": "0eb8cbbc7c80",
-  "title": "Microsoft ouvre Copilot Code aux testeurs Windows aux États-Unis et au Canada",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-ouvre-copilot-code-aux-testeurs-windows-aux-etats-unis-et-au-canada",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-08T07:45:00+00:00",
-  "excerpt": "Microsoft étend les capacités de son assistant Copilot avec un environnement capable de créer des applications et des scripts à partir d'instructions en langage naturel. Accessible en préversion aux membres du programme Windows Insider aux États-Unis et au Canada, Copilot Code s'appuie sur les modèles d'OpenAI et d'Anthropic. Son arrivée en Europe pour les particuliers reste sans calendrier."
- },
- {
-  "id": "9d8294588bf0",
-  "title": "Millennium expands access to OpenAI models and expertise",
-  "url": "https://openai.com/index/millennium-expands-openai-access",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-08T05:00:00+00:00",
-  "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
- },
- {
-  "id": "58b934a41ffd",
-  "title": "Post-quantum SSH on the Hub",
-  "url": "https://huggingface.co/blog/ssh-post-quantum",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-08T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "a941d232ddf2",
-  "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-  "url": "https://simonwillison.net/2026/Dec/7/llm/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-07T23:57:32+00:00",
-  "excerpt": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't ev"
- },
- {
-  "id": "b9c85b8a1882",
-  "title": "Instinct and DoorDash team up for agent-led deliveries",
-  "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-07T23:21:34+00:00",
-  "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
- },
- {
-  "id": "6ba31eae9ec8",
-  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-  "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-07T22:45:39+00:00",
-  "excerpt": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]"
  }
 ]
