@@ -1,5 +1,302 @@
 [
  {
+  "id": "29f276b729dc",
+  "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+  "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-16T18:47:34+00:00",
+  "excerpt": "US tech firms found Russian recruiters using their AI and social media tools."
+ },
+ {
+  "id": "2d5e1291902f",
+  "title": "Google scraps plan to force schools to allow AI summaries to use search",
+  "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-16T18:20:59+00:00",
+  "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]"
+ },
+ {
+  "id": "ea7daf6e72e1",
+  "title": "You can talk to Muse on Meta’s AI smart glasses now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-16T18:00:15+00:00",
+  "excerpt": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]"
+ },
+ {
+  "id": "14a15c302f35",
+  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+  "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-16T18:00:00+00:00",
+  "excerpt": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+ },
+ {
+  "id": "0b0d32334bf4",
+  "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+  "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-16T17:49:10+00:00",
+  "excerpt": "FTC gets Google to cave to parents’ demands on AI search in schools."
+ },
+ {
+  "id": "db43181a3d67",
+  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+  "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-16T17:39:53+00:00",
+  "excerpt": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+ },
+ {
+  "id": "e57aa52fc5ee",
+  "title": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+  "url": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T17:12:00+00:00",
+  "excerpt": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après quatre vues, Sandflow le mesure à un centième de Claude Opus 5.5 réglé au minimum de réflexion, derrière GPT-6.2 Sol."
+ },
+ {
+  "id": "a4ae258174f6",
+  "title": "L’Assurance Maladie va lancer une IA médicale gratuite pour répondre à toutes vos questions de santé",
+  "url": "https://www.01net.com/actualites/lassurance-maladie-va-lancer-une-ia-medicale-gratuite-pour-repondre-a-toutes-vos-questions-de-sante.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T17:02:47+00:00",
+  "excerpt": "L’État français et l’Assurance Maladie préparent un assistant IA gratuit et souverain dédié à la santé, dont le déploiement débutera au printemps 2027. Il permettra de répondre à des questions d’ordre médical, sans toutefois poser de diagnostic ni recommander de traitement."
+ },
+ {
+  "id": "b58f395e0bf1",
+  "title": "OpenAI thinks AI agents need to get simpler",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-16T16:34:02+00:00",
+  "excerpt": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]"
+ },
+ {
+  "id": "486cd75f8f63",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "source": "Google DeepMind",
+  "source_type": "Labo",
+  "published": "2026-12-16T16:00:35+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "49d14c1f92e5",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-16T16:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "09e0afba4943",
+  "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+  "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-16T15:54:58+00:00",
+  "excerpt": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
+ },
+ {
+  "id": "a28126769731",
+  "title": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T15:51:49+00:00",
+  "excerpt": "Adobe a dévoilé le 16 décembre 2026 Commerce Business Agent, un nouvel outil intégré à sa suite CX Enterprise. Il doit permettre aux marques d'identifier les agents d'achat personnels des consommateurs, de leur proposer des offres adaptées et de faciliter les transactions automatisées."
+ },
+ {
+  "id": "abd11cb3bd40",
+  "title": "Photoshop and Lightroom will let you disable generative AI",
+  "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-16T15:45:27+00:00",
+  "excerpt": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]"
+ },
+ {
+  "id": "b5da8f1a33f6",
+  "title": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
+  "url": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T15:37:00+00:00",
+  "excerpt": "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux points perdus sur trois épreuves aux mesures de l'auteur. Le code, sous licence MIT, tourne sur Mac et sur carte Nvidia."
+ },
+ {
+  "id": "389fc7a5346d",
+  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+  "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-16T15:34:04+00:00",
+  "excerpt": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
+ },
+ {
+  "id": "f35ffb5a3abf",
+  "title": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T15:02:56+00:00",
+  "excerpt": "Selon une étude d'Accenture, seules 10 % des organisations disposent de l'ensemble des mesures nécessaires pour sécuriser leurs usages de l'IA."
+ },
+ {
+  "id": "3e457bc6400d",
+  "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-16T14:58:08+00:00",
+  "excerpt": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]"
+ },
+ {
+  "id": "951f3651dc6a",
+  "title": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T14:47:56+00:00",
+  "excerpt": "Google étend aux utilisateurs gratuits de Gemini sur Mac sa fonction Computer Use, capable d'effectuer des opérations directement dans les applications de bureau. Annoncée le 15 décembre, cette ouverture concerne quatre pays et reste limitée aux comptes personnels anglophones."
+ },
+ {
+  "id": "72fff048a68d",
+  "title": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T14:34:30+00:00",
+  "excerpt": "Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction des licenciements décidés par des algorithmes, droit à la déconnexion et protection renforcée des données personnelles des salariés."
+ },
+ {
+  "id": "df2fb08c2cf3",
+  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+  "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-16T14:00:00+00:00",
+  "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
+ },
+ {
+  "id": "c2431685fe9b",
+  "title": "Bots have taken over the internet. The data confirms it",
+  "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-16T14:00:00+00:00",
+  "excerpt": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…"
+ },
+ {
+  "id": "529244ac2529",
+  "title": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T13:34:04+00:00",
+  "excerpt": "Salesforce dévoile une nouvelle génération de Marketing Cloud associant les technologies de Palmata, Listen Labs, Qualified et Cimulate à des agents IA. L'éditeur de CRM entend aider les marques à maîtriser leur image dans les réponses des IA génératives, à mieux comprendre leurs clients, à convertir les intentions d'achat en opportunités commerciales et à proposer des campagnes qui s'adaptent à chaque client."
+ },
+ {
+  "id": "e5d3209b7348",
+  "title": "Modernizing enterprise infrastructure for AI",
+  "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-16T13:30:00+00:00",
+  "excerpt": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…"
+ },
+ {
+  "id": "c08d0e268cda",
+  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-16T13:13:06+00:00",
+  "excerpt": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]"
+ },
+ {
+  "id": "466db88afb32",
+  "title": "Making data security an advantage in the AI era",
+  "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-16T13:00:00+00:00",
+  "excerpt": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…"
+ },
+ {
+  "id": "19e31c1d63ba",
+  "title": "Hugging Face Memo Series",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-16T12:20:44+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "cae0bbd1e356",
+  "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+  "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-16T12:15:53+00:00",
+  "excerpt": "Kansas man fighting Airbnb faces sanctions over his AI use."
+ },
+ {
+  "id": "b2d345bc783b",
+  "title": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-renforcer-ses-infrastructures-de-calcul-en-france",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T11:30:32+00:00",
+  "excerpt": "Mistral AI obtient un financement bancaire de 229 M€ pour développer ses capacités de calcul aux Ulis, en Essonne. L’État apporte une garantie de 114,5 M€ via Bpifrance Assurance Export."
+ },
+ {
+  "id": "8b8303f582df",
+  "title": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+  "url": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T11:26:17+00:00",
+  "excerpt": "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial Analysis retrouve le progrès sur ses propres tests, avec 41 points contre 32, et classe le modèle derrière Kimi K3.1 Pro et loin des meilleurs modèles fermés."
+ },
+ {
+  "id": "20e619974e35",
+  "title": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T10:48:59+00:00",
+  "excerpt": "Cet organisme pourrait imposer des audits de sécurité et suspendre les travaux des entreprises qui ne respecteraient pas les exigences fixées. Une proposition qui soulève aussi des questions de concurrence et de financement."
+ },
+ {
+  "id": "e4b7ea3fd3e8",
+  "title": "Nvidia suspend ses ventes de puces IA en Chine… sans y être forcé par les États-Unis",
+  "url": "https://www.01net.com/actualites/nvidia-suspend-ses-ventes-de-puces-ia-en-chine-sans-y-etre-force-par-les-etats-unis.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T10:00:13+00:00",
+  "excerpt": "Nvidia aurait déclaré à ses clients chinois qu'elle ne livrerait plus plusieurs de ses puces d'IA jusqu'à nouvel ordre ; des modèles qu'elle peut pourtant vendre avec l'approbation des autorités américaines."
+ },
+ {
+  "id": "632d4e33185d",
+  "title": "Google fait évoluer la création musicale par IA avec son modèle Lyria 4",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/google-fait-evoluer-la-creation-musicale-par-ia-avec-son-modele-lyria-4",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-16T09:51:07+00:00",
+  "excerpt": "Google fait évoluer son modèle de génération musicale avec Lyria 4, une IA capable de construire une composition complète à partir d'une courte séquence audio. Au-delà de la création, le groupe mise sur des fonctions d'édition avancées pour permettre de modifier un morceau sans devoir le générer à nouveau."
+ },
+ {
   "id": "750c6ee50277",
   "title": "« Des catastrophes majeures » à cause de l’IA : un prix Nobel redoute l’effondrement des banques",
   "url": "https://www.01net.com/actualites/des-catastrophes-majeures-a-cause-de-lia-un-prix-nobel-redoute-leffondrement-des-banques.html",
@@ -25,6 +322,33 @@
   "source_type": "Presse",
   "published": "2026-12-16T03:42:00+00:00",
   "excerpt": "Muse app will be available only on iOS in India at launch"
+ },
+ {
+  "id": "bab42aca1526",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-16T00:00:00+00:00",
+  "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+ },
+ {
+  "id": "4c652b419848",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-16T00:00:00+00:00",
+  "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+ },
+ {
+  "id": "f258e33b5eb5",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-16T00:00:00+00:00",
+  "excerpt": ""
  },
  {
   "id": "003613e8777d",
@@ -1188,6 +1512,15 @@
   "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…"
  },
  {
+  "id": "91d0dd82b0c3",
+  "title": "AI shopping is glitchy, messy, and maybe great for business",
+  "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-11T17:44:06+00:00",
+  "excerpt": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]"
+ },
+ {
   "id": "9142f0950fbe",
   "title": "10 years: From a landmark paper to one million AI eye screenings",
   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
@@ -2068,266 +2401,5 @@
   "source_type": "Presse",
   "published": "2026-12-09T19:00:00+00:00",
   "excerpt": "Anthropic is also releasing a curated page of public artifacts."
- },
- {
-  "id": "f7dad23ebb3d",
-  "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-  "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-09T18:20:18+00:00",
-  "excerpt": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]"
- },
- {
-  "id": "550e879ddd76",
-  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-  "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-09T18:00:00+00:00",
-  "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
- },
- {
-  "id": "78515a54a9d5",
-  "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-  "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T17:50:19+00:00",
-  "excerpt": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
- },
- {
-  "id": "6567bd8cced0",
-  "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-  "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T17:47:47+00:00",
-  "excerpt": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
- },
- {
-  "id": "3db4b79d8fba",
-  "title": "The transition to post-quantum cryptography is urgent but confusing",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-09T17:34:17+00:00",
-  "excerpt": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some […]"
- },
- {
-  "id": "ea9365aaf40a",
-  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-  "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-09T17:04:49+00:00",
-  "excerpt": ""
- },
- {
-  "id": "3c6f4e392762",
-  "title": "We’re co-designing an AI research assistant for policymakers.",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-09T17:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "ad7824c4b950",
-  "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-  "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T17:00:00+00:00",
-  "excerpt": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
- },
- {
-  "id": "8422e0c93fad",
-  "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-  "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T16:30:00+00:00",
-  "excerpt": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
- },
- {
-  "id": "cb517d005a38",
-  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-  "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-09T16:00:00+00:00",
-  "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
- },
- {
-  "id": "dce2acad49b2",
-  "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-  "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T15:25:26+00:00",
-  "excerpt": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
- },
- {
-  "id": "b098f669c844",
-  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-  "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-09T14:54:05+00:00",
-  "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…"
- },
- {
-  "id": "1d57f0c6bde2",
-  "title": "The Verge’s 2026 in review",
-  "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-09T14:38:11+00:00",
-  "excerpt": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]"
- },
- {
-  "id": "b3f11b2dc030",
-  "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-  "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T14:30:00+00:00",
-  "excerpt": "Google has launched its own breed of cute little AI helpers."
- },
- {
-  "id": "d724972858ae",
-  "title": "Why are we taking AI executives seriously?",
-  "url": "https://news.ycombinator.com/item?id=50822944",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-09T14:23:33+00:00",
-  "excerpt": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually believe they want the government to regulate them? No, you knuckleheads: they want regulat Edit: I just realized this cut off my copy and paste. Oops. This is what I get for posting from bed before c"
- },
- {
-  "id": "967ee173229c",
-  "title": "Fraud prevention as a catalyst for growth",
-  "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-09T14:22:13+00:00",
-  "excerpt": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…"
- },
- {
-  "id": "7cac01454032",
-  "title": "Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données",
-  "url": "https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-09T14:05:00+00:00",
-  "excerpt": "D'après le volet français de la deuxième enquête Ipsos pour Deezer, paru le 17 novembre et diffusé en France le 8 décembre, 88 % des Français veulent un signalement systématique de la musique entièrement générée par IA ; en 2025, 80 % des répondants des huit pays le demandaient déjà. Les 57 % de nouveaux abonnés qui ont au moins un morceau entièrement généré dans leurs playlists viennent des données internes de Deezer, qui vend sa détection sous licence, et non d'Ipsos. Le volume publié reste à près de 90 000 morceaux par jour depuis juin. Deezer, Spotify et YouTube trient chacun avec leurs propres outils. Depuis le 2 décembre, l'AI Act impose à tous les générateurs proposés dans l'Union de "
- },
- {
-  "id": "7f03a6474c58",
-  "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-  "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T14:00:00+00:00",
-  "excerpt": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
- },
- {
-  "id": "1b6983f0b3fd",
-  "title": "Accenture et HEC Paris s’allient pour former les futurs managers de l’IA",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/accenture-et-hec-paris-s-allient-pour-former-les-futurs-managers-de-l-ia",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-09T13:16:07+00:00",
-  "excerpt": "Accenture renforce son partenariat avec HEC Paris autour d’une chaire d’enseignement consacrée à l’IA. D’une durée de trois ans, cette collaboration vise à rapprocher les compétences académiques des besoins opérationnels des entreprises, notamment en matière de transformation des organisations."
- },
- {
-  "id": "a9a4264e79f6",
-  "title": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
-  "url": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-09T12:45:00+00:00",
-  "excerpt": "Meta a ouvert Muse, son agent d'IA, aux majeurs de l'Union européenne le 7 décembre 2026, en citant dix partenaires français, dont Carrefour, Fnac, Cdiscount et leboncoin, et un paiement par Link (Stripe) ou PayPal après accord de l'utilisateur. Sur les sites que protège DataDome, son trafic venu de navigateurs configurés en français a été multiplié par 4,6 en France le jour même, sans base absolue publiée. Un sondage We Are Social et Kantar mené en septembre trouve 25 % de Français prêts à confier à une IA tout ou partie de leurs décisions d'achat, 47 % chez les 18-24 ans ; la question porte sur la décision, que Muse laisse à l'utilisateur avant de payer. L'agent achète en passant par les p"
- },
- {
-  "id": "3654c022a042",
-  "title": "Nano Banana 3 : Google affine la retouche d'images par IA avec les calques",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/nano-banana-3-google-affine-la-retouche-d-images-par-ia-avec-les-calques",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-09T12:08:35+00:00",
-  "excerpt": "Google enrichit son modèle de génération d'images par intelligence artificielle avec des fonctions d'édition ciblée, de décomposition des visuels en calques et d'export de fichiers SVG contenant du texte modifiable. Accessible via API, Nano Banana 3 entend faciliter l'intégration de la production graphique dans les applications et les processus métiers des entreprises."
- },
- {
-  "id": "8040a17154ac",
-  "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-  "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T12:00:00+00:00",
-  "excerpt": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]"
- },
- {
-  "id": "671cb8a0ec57",
-  "title": "ChatGPTforce branche le CRM Salesforce sur la régie publicitaire d'OpenAI",
-  "url": "https://www.actuia.com/actualite/chatgptforce-branche-le-crm-salesforce-sur-la-regie-publicitaire-dopenai/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-09T11:30:49+00:00",
-  "excerpt": "Annoncé le 2 décembre, ChatGPTforce permet dès maintenant d'envoyer à OpenAI, depuis Data 360, les achats en ligne et hors ligne des clients d'une entreprise pour ses publicités dans ChatGPT ; les audiences tirées du CRM viendront plus tard. Les conditions publicitaires d'OpenAI font de la régie un responsable de traitement indépendant de ces données, pour des finalités larges, et laissent à l'annonceur l'information des personnes, les consentements, les demandes d'accès et l'indemnisation en cas de réclamation. Le CEPD présente pourtant la responsabilité conjointe comme la norme du ciblage par listes sur les réseaux sociaux. OpenAI ne propose pas encore de publicités personnalisées en Europ"
- },
- {
-  "id": "ad7c3252dc9c",
-  "title": "Cloudflare et Nebius associent leurs infrastructures pour sécuriser l'IA en production",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-et-nebius-associent-leurs-infrastructures-pour-securiser-l-ia-en-production",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-09T11:30:23+00:00",
-  "excerpt": "L'accord prévoit d'intégrer les services de sécurité et de gestion du trafic de Cloudflare directement dans la plateforme cloud dédiée à l'IA de Nebius. L'objectif est de simplifier l'exploitation des applications tout en améliorant leur disponibilité et leur protection."
- },
- {
-  "id": "6de4709edc95",
-  "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-09T11:21:14+00:00",
-  "excerpt": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]"
- },
- {
-  "id": "d2c0be7ed9ac",
-  "title": "IA au travail : la BCE souligne les limites des gains de productivité",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-09T10:50:17+00:00",
-  "excerpt": "Selon une étude publiée le 9 décembre par la Banque centrale européenne, 56 % des actifs utilisant l'intelligence artificielle au travail déclarent accroître leur production, tandis que 47 % constatent une amélioration de sa qualité. Le temps consacré à la vérification des résultats et les difficultés d'intégration dans les processus métiers limitent toutefois les bénéfices de la technologie."
- },
- {
-  "id": "1c52a1ffe2a0",
-  "title": "Avec Chopper, Mollie affine la détection des fraudes aux paiements",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-chopper-mollie-affine-la-detection-des-fraudes-aux-paiements",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-09T09:30:01+00:00",
-  "excerpt": "Le spécialiste européen des paiements Mollie a développé, avec Nvidia, un modèle d'intelligence artificielle capable d'analyser les transactions à l'échelle des marchands plutôt que des seuls acheteurs. Baptisé Chopper, ce Transformer de 6,2 millions de paramètres améliorerait de 27 % la détection des fraudes à la carte, sans augmentation des faux positifs. Son déploiement sur l'infrastructure européenne du prestataire est en préparation."
- },
- {
-  "id": "02baeb8e2313",
-  "title": "La Maison de l’IA de La Défense dévoile ses six premières startups lauréates",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/la-maison-de-l-ia-de-la-defense-devoile-ses-six-premieres-startups-laureates",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-09T09:23:20+00:00",
-  "excerpt": "À l’issue de son Startup Challenge lancé à VivaTech en juin 2026, la Maison de l’IA de La Défense a sélectionné six jeunes pousses parmi près de 200 candidatures. Elles bénéficieront de six mois d’adhésion offerts à ce futur lieu dédié à l’IA opérationnelle."
- },
- {
-  "id": "e76431827bf2",
-  "title": "How much water and electricity does AI use?",
-  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-09T09:00:00+00:00",
-  "excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
  }
 ]
