@@ -6135,5 +6135,49 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-17T00:53:19.892240+00:00"
+ },
+ "1602d01abd2f": {
+  "id": "1602d01abd2f",
+  "titre": "Le cofondateur de Higgsfield détaille la croissance de sa start-up de vidéo par IA",
+  "resume": "Le cofondateur de Higgsfield, start-up qui génère des vidéos par IA, explique les ressorts de sa croissance rapide et sa stratégie pour garder l'avance sur ses concurrents.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T07:06:50.471962+00:00"
+ },
+ "624cc6e8f081": {
+  "id": "624cc6e8f081",
+  "titre": "Meta permet à son agent Muse de générer des images et des vidéos",
+  "resume": "Les utilisateurs de Muse, l'agent IA de Meta, peuvent désormais créer des images et des vidéos et les partager dans les différentes applications du groupe.",
+  "pourquoi": "Les fils d'actualité de Facebook, Instagram et des autres applications de Meta risquent de recevoir davantage de contenus générés par IA.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T07:06:50.471962+00:00"
+ },
+ "7ae2946bb0aa": {
+  "id": "7ae2946bb0aa",
+  "titre": "Un homme de 80 ans crée avec Claude un site de dialogue entre penseurs",
+  "resume": "Ancien tailleur et pratiquant zen depuis six décennies, un octogénaire non programmeur a conçu sur iPad, en quelques mois et avec l'aide de Claude, un site où l'on pose une question à jusqu'à dix « voix » parmi 79 (le Bouddha, Jésus, Marc Aurèle, Hannah Arendt, une infirmière en soins palliatifs…). Les voix répondent ensemble, se répondent entre elles, et l'outil peut résumer leurs points d'accord et de désaccord.",
+  "pourquoi": "Des personnes sans compétence en programmation peuvent désormais créer seules une application complète en dialoguant avec un assistant IA.",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T07:06:50.471962+00:00"
+ },
+ "85e46afb51ef": {
+  "id": "85e46afb51ef",
+  "titre": "Un chauffe-eau à 799 dollars par mois chauffe l'eau avec deux cartes graphiques",
+  "resume": "Un chauffe-eau proposé à 799 dollars par mois utilise la chaleur dégagée par deux cartes graphiques RTX 4090, qui font tourner des calculs d'IA, pour chauffer l'eau de la douche.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T07:06:50.471962+00:00"
  }
 }
