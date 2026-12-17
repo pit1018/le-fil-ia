@@ -6179,5 +6179,148 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-17T07:06:50.471962+00:00"
+ },
+ "82b4cc9627bf": {
+  "id": "82b4cc9627bf",
+  "titre": "Des experts expliquent en quoi les modèles ouverts diffèrent du logiciel libre",
+  "resume": "Des experts expliquent pourquoi les modèles d'IA dits ouverts, dont le fonctionnement interne est partagé publiquement, ne fonctionnent pas tout à fait comme les logiciels open source.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:51.103311+00:00"
+ },
+ "5219b61aedca": {
+  "id": "5219b61aedca",
+  "titre": "Replit rachète Cline, éditeur d'un agent de programmation open source",
+  "resume": "Replit a annoncé le rachat de Cline, qui édite un agent de programmation open source utilisé par les développeurs. L'opération doit renforcer l'offre de Replit auprès des entreprises, notamment pour exécuter des agents IA sur leurs propres serveurs.",
+  "pourquoi": "Les entreprises qui refusent d'envoyer leur code dans le cloud pourront faire tourner les agents de Replit sur leurs propres infrastructures.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:51.103311+00:00"
+ },
+ "f553914be534": {
+  "id": "f553914be534",
+  "titre": "Le français arrive en tête du débit d'information dans une étude sur 17 langues",
+  "resume": "Une étude portant sur 17 langues classe le français premier pour le débit d'information. En entreprise, l'utilité d'un assistant vocal dépend des nuances qu'il conserve dans la langue de travail des salariés.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:51.103311+00:00"
+ },
+ "bad47089d6b9": {
+  "id": "bad47089d6b9",
+  "titre": "Oracle regroupe ses achats de cloud et d'IA dans un même contrat",
+  "resume": "Oracle étend ses Cloud Universal Credits, un dispositif contractuel qui couvre ses services cloud, ses bases de données et ses applications intégrant de l'IA. Les entreprises peuvent ainsi répartir un même budget entre ces services.",
+  "pourquoi": "Les clients d'Oracle pourront financer leurs projets d'IA sans signer de contrat séparé.",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:51.103311+00:00"
+ },
+ "075396dd9aef": {
+  "id": "075396dd9aef",
+  "titre": "Meta lance deux modèles pour générer et retoucher images et vidéos",
+  "resume": "Meta lance Muse Video 2 et Muse Image 2, accessibles par API, c'est-à-dire intégrables dans d'autres logiciels. Ils produisent notamment des vidéos sonorisées de 30 secondes et automatisent certaines étapes de la production audiovisuelle. Meta prévoit de les intégrer à ses outils publicitaires.",
+  "pourquoi": "Les annonceurs sur les plateformes de Meta pourront produire des vidéos publicitaires générées par IA.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:51.103311+00:00"
+ },
+ "ae85e8ca46ca": {
+  "id": "ae85e8ca46ca",
+  "titre": "MIT Technology Review résume en dix graphiques l'année 2026 de l'IA",
+  "resume": "En 2026, l'IA a servi à lancer des cyberattaques massives, à résoudre des problèmes mathématiques difficiles et à s'améliorer elle-même. Le pouvoir reste concentré dans quelques pays et entreprises, et la Chine rattrape rapidement son retard.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:51.103311+00:00"
+ },
+ "7dc388aebc81": {
+  "id": "7dc388aebc81",
+  "titre": "Databricks lève 4 milliards de dollars et vaut 236 milliards",
+  "resume": "Databricks lève 4 milliards de dollars pour une valorisation de 236 milliards. L'argent doit accélérer Genie, son agent autonome pour les entreprises, et Unity Ontology, une couche qui décrit les processus métier pour que les agents IA les comprennent.",
+  "pourquoi": "Databricks se donne les moyens de concurrencer les grands éditeurs sur les agents IA en entreprise.",
+  "categorie": "Business",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:51.103311+00:00"
+ },
+ "f5f7537b5723": {
+  "id": "f5f7537b5723",
+  "titre": "Google Cloud publie un guide pour déployer des agents vocaux et vidéo",
+  "resume": "Google Cloud publie une architecture de référence, basée sur Gemini 3.8 Live, pour mettre en production des agents vocaux et vidéo en temps réel. Elle traite du délai de réponse, de la coordination des composants, de la sécurité et des coûts.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:51.103311+00:00"
+ },
+ "32738bcf0043": {
+  "id": "32738bcf0043",
+  "titre": "Voltalis teste des centres d'IA qui ralentissent quand le réseau électrique sature",
+  "resume": "Voltalis a simulé, avec la plateforme DSX de NVIDIA, un système qui ralentit les processeurs d'un centre de données d'IA selon l'état du réseau et des marchés de l'électricité. Une réforme européenne de 2024 prévoit d'accorder un raccordement plus rapide aux centres qui offrent cette flexibilité. Les premiers essais en conditions réelles sont prévus au premier semestre 2027.",
+  "pourquoi": "Les opérateurs de centres d'IA pourraient obtenir plus vite leur raccordement électrique en acceptant de ralentir aux heures de pointe.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:51.103311+00:00"
+ },
+ "eda246144d72": {
+  "id": "eda246144d72",
+  "titre": "Microsoft ajoute Mistral Large 4 à Copilot et ouvre Grok à plus d'entreprises",
+  "resume": "Mistral Large 4 rejoint Copilot Cowork, et Grok devient accessible à davantage d'entreprises dans la suite de productivité de Microsoft. Les deux fournisseurs suivent des règles différentes sur le traitement et la localisation des données.",
+  "pourquoi": "Les entreprises clientes de Copilot doivent vérifier où leurs données sont traitées selon le modèle choisi.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:51.103311+00:00"
+ },
+ "1876396764c2": {
+  "id": "1876396764c2",
+  "titre": "Google DeepMind présente Gemini Titanium, un modèle d'IA dédié à la cybersécurité",
+  "resume": "Google DeepMind dévoile Gemini Titanium, un modèle conçu pour la cybersécurité. Il sait découvrir des failles inconnues, générer des correctifs et automatiser des tests d'intrusion (attaques simulées pour éprouver un système). En raison de ses capacités offensives, son accès est réservé à un cercle restreint d'organisations.",
+  "pourquoi": "Les équipes de sécurité des organisations retenues pourront détecter et corriger des failles plus vite, mais le grand public et la plupart des entreprises n'y auront pas accès.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:57.303822+00:00"
+ },
+ "3bf7f4bcfffb": {
+  "id": "3bf7f4bcfffb",
+  "titre": "La marque de matcha PerfectTed utilise les outils d'OpenAI pour automatiser son travail",
+  "resume": "OpenAI présente PerfectTed, une marque de matcha qui utilise ChatGPT, Codex et l'API d'OpenAI pour automatiser des tâches et accompagner sa croissance à l'international.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:57.303822+00:00"
+ },
+ "beea060f0914": {
+  "id": "beea060f0914",
+  "titre": "Des banques américaines refusent d'assumer les erreurs des agents IA de leurs clients",
+  "resume": "Citibank, Bank of America et JPMorgan Chase ont prévenu leurs clients : s'ils confient l'accès à leur compte à un agent IA (un logiciel qui agit seul pour l'utilisateur), la banque ne sera pas responsable. Ces établissements ajoutent des clauses spécifiques à leurs conditions d'utilisation.",
+  "pourquoi": "Un client qui laisse un agent IA effectuer des opérations bancaires risque de supporter seul les pertes en cas d'erreur.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T14:16:57.303822+00:00"
  }
 }
