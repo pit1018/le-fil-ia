@@ -1,12 +1,75 @@
 [
  {
-  "id": "29f276b729dc",
-  "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
-  "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-  "source": "Ars Technica",
+  "id": "5d5f694a8826",
+  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+  "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+  "source": "TechCrunch",
   "source_type": "Presse",
-  "published": "2026-12-16T18:47:34+00:00",
-  "excerpt": "US tech firms found Russian recruiters using their AI and social media tools."
+  "published": "2026-12-17T00:21:58+00:00",
+  "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
+ },
+ {
+  "id": "89b84e528391",
+  "title": "datasette-enrichments 0.7a0",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-16T22:37:40+00:00",
+  "excerpt": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core. Enrichments also now integrate with Datasette Agent . You can ask your agent to help modify a table and, if there's an appropriate enrichment, it will pre-populate the form for you so you can hit \"Enrich data\" to apply the transformation yourself. See today's ad"
+ },
+ {
+  "id": "bdb9f3aa8db7",
+  "title": "xkcd 3338: Internet Friends",
+  "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-16T22:17:40+00:00",
+  "excerpt": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms"
+ },
+ {
+  "id": "d475ccd61a36",
+  "title": "Google launches Titanium, its first dedicated frontier cyber model",
+  "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-16T22:01:11+00:00",
+  "excerpt": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
+ },
+ {
+  "id": "1ba6720a6c94",
+  "title": "Building planetary resilience against disease outbreaks",
+  "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+  "source": "Google Research",
+  "source_type": "Labo",
+  "published": "2026-12-16T21:50:44+00:00",
+  "excerpt": "Earth AI"
+ },
+ {
+  "id": "c958c4d0f87e",
+  "title": "State AGs say they don’t need new laws to rein in frontier AI",
+  "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-16T20:48:54+00:00",
+  "excerpt": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+ },
+ {
+  "id": "9762098f81f1",
+  "title": "The unfolding Jensen Huang scandal: a timeline",
+  "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-16T20:40:00+00:00",
+  "excerpt": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+ },
+ {
+  "id": "24e793dbe03a",
+  "title": "Muse arrives on Meta AI glasses in the US",
+  "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-16T20:38:07+00:00",
+  "excerpt": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
  },
  {
   "id": "2d5e1291902f",
@@ -14,8 +77,44 @@
   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
   "source": "The Verge",
   "source_type": "Presse",
-  "published": "2026-12-16T18:20:59+00:00",
+  "published": "2026-12-16T20:13:54+00:00",
   "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]"
+ },
+ {
+  "id": "1b0d3f6ab7d7",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "source": "Google DeepMind",
+  "source_type": "Labo",
+  "published": "2026-12-16T20:03:38+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "c819d0ec6775",
+  "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+  "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-16T19:13:34+00:00",
+  "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+ },
+ {
+  "id": "29f276b729dc",
+  "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+  "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-16T18:47:34+00:00",
+  "excerpt": "US tech firms found Russian recruiters using their AI and social media tools."
+ },
+ {
+  "id": "b58f395e0bf1",
+  "title": "OpenAI thinks AI agents need to get simpler",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-16T18:36:51+00:00",
+  "excerpt": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]"
  },
  {
   "id": "ea7daf6e72e1",
@@ -72,13 +171,22 @@
   "excerpt": "L’État français et l’Assurance Maladie préparent un assistant IA gratuit et souverain dédié à la santé, dont le déploiement débutera au printemps 2027. Il permettra de répondre à des questions d’ordre médical, sans toutefois poser de diagnostic ni recommander de traitement."
  },
  {
-  "id": "b58f395e0bf1",
-  "title": "OpenAI thinks AI agents need to get simpler",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-16T16:34:02+00:00",
-  "excerpt": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]"
+  "id": "a86a87e2bac1",
+  "title": "AI undermines decades of research on effective problem solving",
+  "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-16T16:23:17+00:00",
+  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 361 # Comments: 160"
+ },
+ {
+  "id": "bc9e82c2ed0c",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "url": "https://www.allstate.com/serviceupdate",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-16T16:22:03+00:00",
+  "excerpt": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 413 # Comments: 314"
  },
  {
   "id": "486cd75f8f63",
@@ -97,6 +205,15 @@
   "source_type": "Labo",
   "published": "2026-12-16T16:00:00+00:00",
   "excerpt": ""
+ },
+ {
+  "id": "418de61b1f0c",
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-16T15:54:59+00:00",
+  "excerpt": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 553 # Comments: 222"
  },
  {
   "id": "09e0afba4943",
@@ -270,6 +387,15 @@
   "excerpt": "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial Analysis retrouve le progrès sur ses propres tests, avec 41 points contre 32, et classe le modèle derrière Kimi K3.1 Pro et loin des meilleurs modèles fermés."
  },
  {
+  "id": "7f51f50a057e",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-16T11:02:32+00:00",
+  "excerpt": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 559 # Comments: 336"
+ },
+ {
   "id": "20e619974e35",
   "title": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
   "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
@@ -321,7 +447,16 @@
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-16T03:42:00+00:00",
-  "excerpt": "Muse app will be available only on iOS in India at launch"
+  "excerpt": "The Muse app will be available only on iOS in India at launch."
+ },
+ {
+  "id": "8d286c5d2a39",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-16T03:26:39+00:00",
+  "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 500 # Comments: 288"
  },
  {
   "id": "bab42aca1526",
@@ -414,6 +549,15 @@
   "excerpt": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette"
  },
  {
+  "id": "44f12bb84cfa",
+  "title": "AI was cheap until we couldn't work without it",
+  "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-15T21:57:34+00:00",
+  "excerpt": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 384 # Comments: 436"
+ },
+ {
   "id": "43f118581d7a",
   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
@@ -428,7 +572,7 @@
   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
   "source": "Google Research",
   "source_type": "Labo",
-  "published": "2026-12-15T20:59:02+00:00",
+  "published": "2026-12-15T20:59:00+00:00",
   "excerpt": "Algorithms & Theory"
  },
  {
@@ -936,6 +1080,15 @@
   "excerpt": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]"
  },
  {
+  "id": "d56d88630d63",
+  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+  "url": "https://twitter.com/paulg/status/2132515722815316160",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-14T18:25:33+00:00",
+  "excerpt": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 335 # Comments: 584"
+ },
+ {
   "id": "568ba423a4c2",
   "title": "Apple is delaying Siri Recap and Live Rewind",
   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
@@ -1069,6 +1222,15 @@
   "source_type": "Presse",
   "published": "2026-12-14T15:05:50+00:00",
   "excerpt": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]"
+ },
+ {
+  "id": "b0864f3f4110",
+  "title": "Ask HN: How do you deal with AI anxiety?",
+  "url": "https://news.ycombinator.com/item?id=50890747",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-14T14:50:12+00:00",
+  "excerpt": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better. It feels awful since I feel like there's nothing I can do about it. White collar jobs? Done. Blue collar and supposedly other \"safe\" ones? Overcrowded soon, apocalypse too since white collars won't be able to pay them and ultimately automated. I absolutely hate to be stuck"
  },
  {
   "id": "9aa38cb079e4",
@@ -1248,7 +1410,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-14T01:37:28+00:00",
-  "excerpt": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 227 # Comments: 225"
+  "excerpt": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 586 # Comments: 814"
  },
  {
   "id": "9c6dcac455d4",
@@ -1320,7 +1482,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-13T19:06:06+00:00",
-  "excerpt": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 378 # Comments: 248"
+  "excerpt": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 452 # Comments: 296"
  },
  {
   "id": "392619e752cb",
@@ -1374,7 +1536,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-12T21:18:38+00:00",
-  "excerpt": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 495 # Comments: 174"
+  "excerpt": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 704 # Comments: 269"
  },
  {
   "id": "1092c7a737a3",
@@ -1428,7 +1590,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-12T06:09:21+00:00",
-  "excerpt": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 769 # Comments: 216"
+  "excerpt": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 789 # Comments: 220"
  },
  {
   "id": "cc07113791c6",
@@ -1581,7 +1743,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-11T15:57:15+00:00",
-  "excerpt": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 367 # Comments: 154"
+  "excerpt": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 376 # Comments: 161"
  },
  {
   "id": "650a8d19d1a5",
@@ -1725,7 +1887,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-11T08:57:01+00:00",
-  "excerpt": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 1000 # Comments: 183"
+  "excerpt": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 1011 # Comments: 185"
  },
  {
   "id": "5c7aa8b15a46",
@@ -1752,7 +1914,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-11T06:19:26+00:00",
-  "excerpt": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 246 # Comments: 166"
+  "excerpt": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 247 # Comments: 169"
  },
  {
   "id": "f41254cd83eb",
@@ -2230,176 +2392,5 @@
   "source_type": "Presse",
   "published": "2026-12-10T02:00:00+00:00",
   "excerpt": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
- },
- {
-  "id": "1a0feb354722",
-  "title": "Nvidia just issued a slew of new warnings about problems with its business",
-  "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-10T00:38:14+00:00",
-  "excerpt": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
- },
- {
-  "id": "349bca1a08cc",
-  "title": "Phonon TTS now speaks 15 languages",
-  "url": "https://huggingface.co/blog/phonon-15-languages",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-10T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "f213d469e569",
-  "title": "Accelerating Color’s beta development with open models",
-  "url": "https://huggingface.co/blog/color-speech",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-10T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "3b535143f8aa",
-  "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-  "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-10T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "117679e4d112",
-  "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-  "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-09T23:56:27+00:00",
-  "excerpt": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been installed. Here's the command I ran on my Mac to start Datasette with the necessary plugins (and th"
- },
- {
-  "id": "ec8b3cc9d965",
-  "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-09T23:19:04+00:00",
-  "excerpt": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]"
- },
- {
-  "id": "3db18b265686",
-  "title": "datasette-llama-server-mac 1.1.1a0",
-  "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-09T22:58:54+00:00",
-  "excerpt": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datasette server that runs the bundled llama-server binary and provides a UI for installing and running local models. Tags: llama-cpp , datasette , uv"
- },
- {
-  "id": "799ed3b92b4c",
-  "title": "datasette-llama-server 0.1a0",
-  "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-09T22:49:53+00:00",
-  "excerpt": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: There's a full demo of the plugin in the latest Datasette Advent calendar video . Tags: datasette-agen"
- },
- {
-  "id": "ede7fc8631d5",
-  "title": "Try your Google AI Ultra plan in eligible coding agents",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-09T22:30:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "a0d5e8bba767",
-  "title": "Former product chief at X launches trust infrastructure startup called Foil",
-  "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T22:26:39+00:00",
-  "excerpt": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
- },
- {
-  "id": "0a521836f987",
-  "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-  "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T22:19:32+00:00",
-  "excerpt": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
- },
- {
-  "id": "151246065bbc",
-  "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-  "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T21:48:56+00:00",
-  "excerpt": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
- },
- {
-  "id": "950960376221",
-  "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-  "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T21:17:22+00:00",
-  "excerpt": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
- },
- {
-  "id": "e5726087fcaa",
-  "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-  "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-09T21:15:28+00:00",
-  "excerpt": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
- },
- {
-  "id": "a4efc965a737",
-  "title": "How much water and electricity does AI use?",
-  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-09T21:02:22+00:00",
-  "excerpt": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 265 # Comments: 283"
- },
- {
-  "id": "c8daf44ca4b7",
-  "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-  "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T20:53:13+00:00",
-  "excerpt": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
- },
- {
-  "id": "35de322c1006",
-  "title": "AI’s Jevons paradox may be losing steam",
-  "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T20:04:30+00:00",
-  "excerpt": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
- },
- {
-  "id": "4fd2cc89ad01",
-  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-  "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-09T19:14:53+00:00",
-  "excerpt": ""
- },
- {
-  "id": "827b8056b75b",
-  "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-  "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-09T19:00:00+00:00",
-  "excerpt": "Anthropic is also releasing a curated page of public artifacts."
  }
 ]

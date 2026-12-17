@@ -5937,5 +5937,203 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-16T18:52:45.748200+00:00"
+ },
+ "5d5f694a8826": {
+  "id": "5d5f694a8826",
+  "titre": "D'anciens chercheurs accusent OpenAI et Anthropic d'avoir assoupli leurs règles de sécurité",
+  "resume": "D'anciens chercheurs d'OpenAI et d'Anthropic affirment, dans des déclarations sous serment, que les deux entreprises ont assoupli leurs standards de sécurité pour rester compétitives. Ils mettent en cause la pression commerciale, les intérêts financiers des salariés et la concurrence.",
+  "pourquoi": "Ces témoignages sous serment fragilisent l'argument selon lequel les laboratoires d'IA peuvent contrôler seuls la sécurité de leurs modèles.",
+  "categorie": "Société",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:06.608516+00:00"
+ },
+ "89b84e528391": {
+  "id": "89b84e528391",
+  "titre": "Datasette Enrichments s'adapte à la nouvelle interface et à Datasette Agent",
+  "resume": "La version 0.7a0 du plugin Datasette Enrichments, qui applique une action à chaque ligne d'un tableau (géocodage par exemple), passe dans une fenêtre dédiée. L'assistant Datasette Agent peut désormais préremplir une transformation, que l'utilisateur valide lui-même.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:06.608516+00:00"
+ },
+ "bdb9f3aa8db7": {
+  "id": "bdb9f3aa8db7",
+  "titre": "Le webcomic xkcd publie une longue planche sur les amitiés en ligne",
+  "resume": "La planche 3338 de xkcd, « Internet Friends », revient sur l'histoire des amitiés nouées sur internet.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:06.608516+00:00"
+ },
+ "d475ccd61a36": {
+  "id": "d475ccd61a36",
+  "titre": "Google lance Titanium, un modèle d'IA dédié à la cybersécurité",
+  "resume": "Google présente Titanium, son premier modèle de pointe consacré à la cybersécurité. Selon l'entreprise, il a aidé des chercheurs à découvrir des failles « zero-day », c'est-à-dire inconnues jusque-là, dans des systèmes critiques.",
+  "pourquoi": "Les équipes de sécurité disposent d'un outil pour repérer des failles plus tôt, mais le même type de capacité peut servir aux attaquants.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:06.608516+00:00"
+ },
+ "1ba6720a6c94": {
+  "id": "1ba6720a6c94",
+  "titre": "Google Research applique son programme Earth AI à la prévention des épidémies",
+  "resume": "Google Research présente des travaux menés dans le cadre d'Earth AI pour mieux anticiper les épidémies.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:06.608516+00:00"
+ },
+ "c958c4d0f87e": {
+  "id": "c958c4d0f87e",
+  "titre": "Quatre procureurs d'États américains s'attaquent à l'IA de pointe avec les lois existantes",
+  "resume": "Quatre procureurs généraux d'États américains invoquent la négligence, le trouble à l'ordre public et d'autres lois anciennes pour stopper des développements d'IA jugés dangereux. Ils n'attendent pas de nouvelle loi sur la sécurité de l'IA.",
+  "pourquoi": "Les développeurs de modèles avancés peuvent être poursuivis aux États-Unis dès maintenant, sans loi spécifique à l'IA.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:06.608516+00:00"
+ },
+ "9762098f81f1": {
+  "id": "9762098f81f1",
+  "titre": "Jensen Huang, patron de Nvidia, démissionne puis retrouve son poste",
+  "resume": "TechCrunch retrace les événements qui ont suivi la démission puis la réintégration de Jensen Huang, cofondateur et PDG de Nvidia.",
+  "pourquoi": "Nvidia fournit l'essentiel des puces utilisées pour entraîner les IA : une crise à sa tête concerne tout le secteur.",
+  "categorie": "Business",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:06.608516+00:00"
+ },
+ "24e793dbe03a": {
+  "id": "24e793dbe03a",
+  "titre": "Meta déploie Muse sur ses lunettes connectées aux États-Unis",
+  "resume": "Les porteurs de lunettes Meta AI aux États-Unis peuvent utiliser Muse pour accéder à des applications connectées, poursuivre une conversation d'un appareil à l'autre et choisir leur propre mot d'activation.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:06.608516+00:00"
+ },
+ "1b0d3f6ab7d7": {
+  "id": "1b0d3f6ab7d7",
+  "titre": "Google DeepMind présente Gemini Live 1 et Gemini Live Duplex 1 pour la conversation vocale",
+  "resume": "Google DeepMind annonce deux modèles, Gemini Live 1 et Gemini Live Duplex 1, conçus pour des conversations plus naturelles.",
+  "pourquoi": "",
+  "categorie": "Modèles",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:06.608516+00:00"
+ },
+ "c819d0ec6775": {
+  "id": "c819d0ec6775",
+  "titre": "Cyera lève 1 milliard de dollars pour surveiller les agents d'IA",
+  "resume": "La start-up de cybersécurité Cyera lève 1 milliard de dollars et atteint une valorisation de 20 milliards. Son logiciel permet aux entreprises de surveiller et d'approuver les actions de leurs agents d'IA, des programmes qui agissent de façon autonome.",
+  "pourquoi": "Les investisseurs misent sur le fait que les entreprises paieront pour encadrer les agents d'IA à mesure qu'elles les déploient.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:06.608516+00:00"
+ },
+ "a86a87e2bac1": {
+  "id": "a86a87e2bac1",
+  "titre": "Fast.ai estime que l'IA fragilise des décennies de recherche sur la résolution de problèmes",
+  "resume": "Un billet publié sur le blog de fast.ai affirme que l'usage de l'IA remet en cause ce que la recherche a établi sur la manière efficace de résoudre des problèmes.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:19.892240+00:00"
+ },
+ "bc9e82c2ed0c": {
+  "id": "bc9e82c2ed0c",
+  "titre": "L'assureur Allstate dit subir des attaques quasi continues menées avec des outils d'IA",
+  "resume": "L'assureur américain Allstate a publié une note de service indiquant être visé presque sans interruption par des attaques utilisant des outils d'IA.",
+  "pourquoi": "Les clients d'Allstate peuvent rencontrer des perturbations sur ses services en ligne.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:19.892240+00:00"
+ },
+ "418de61b1f0c": {
+  "id": "418de61b1f0c",
+  "titre": "Google paiera 1 milliard de dollars et laissera les écoles refuser son « AI Mode »",
+  "resume": "Google a conclu un accord avec la FTC, l'autorité américaine de la concurrence et de la protection des consommateurs. Il versera 1 milliard de dollars et permettra aux écoles de désactiver AI Mode, son mode de recherche fondé sur l'IA.",
+  "pourquoi": "Les établissements scolaires pourront choisir de ne pas exposer leurs élèves aux réponses générées par l'IA dans la recherche Google.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:19.892240+00:00"
+ },
+ "7f51f50a057e": {
+  "id": "7f51f50a057e",
+  "titre": "Les IA de radiologie échouent sur 81 à 93 % des comptes rendus complets de scanner",
+  "resume": "Une analyse de RadAIBench montre que des IA de radiologie aux bons scores échouent sur 81 à 93 % des comptes rendus complets de scanner (CT). Le texte revient sur la prédiction, faite il y a dix ans, selon laquelle il fallait cesser de former des radiologues.",
+  "pourquoi": "Les hôpitaux qui envisagent d'automatiser la lecture des scanners disposent d'un résultat chiffré sur les limites de ces outils.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:19.892240+00:00"
+ },
+ "8d286c5d2a39": {
+  "id": "8d286c5d2a39",
+  "titre": "Krebs on Security : les outils d'attaque à l'IA exploitent les vieux systèmes mal entretenus",
+  "resume": "Le site Krebs on Security explique que les outils d'attaque dopés à l'IA font payer aux entreprises leur dette technique, c'est-à-dire les logiciels anciens ou mal maintenus qu'elles n'ont pas mis à jour.",
+  "pourquoi": "Les entreprises qui repoussent la modernisation de leurs systèmes s'exposent davantage aux attaques automatisées.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:19.892240+00:00"
+ },
+ "44f12bb84cfa": {
+  "id": "44f12bb84cfa",
+  "titre": "Un article décrit la hausse du coût de l'IA une fois les équipes devenues dépendantes",
+  "resume": "Le site The Pricer soutient que l'IA était bon marché jusqu'à ce que les utilisateurs ne puissent plus travailler sans elle.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:19.892240+00:00"
+ },
+ "d56d88630d63": {
+  "id": "d56d88630d63",
+  "titre": "Paul Graham prédit que l'IA va passer au crible les articles de sciences humaines",
+  "resume": "L'investisseur Paul Graham a écrit sur X qu'il faut attendre que l'IA se penche sur les publications en sciences humaines et sociales.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:19.892240+00:00"
+ },
+ "b0864f3f4110": {
+  "id": "b0864f3f4110",
+  "titre": "Un internaute de Hacker News demande comment gérer l'anxiété liée à l'IA",
+  "resume": "Sur Hacker News, un utilisateur décrit son épuisement entre le soupçon d'un battage artificiel autour de l'IA et la peur d'une disparition massive des emplois, de bureau comme manuels.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T00:53:19.892240+00:00"
  }
 }
