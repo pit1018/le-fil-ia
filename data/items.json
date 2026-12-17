@@ -1,5 +1,68 @@
 [
  {
+  "id": "59f1bf3e6f68",
+  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-17T22:51:03+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "29a6b13e2c00",
+  "title": "UK mountains in the Grand Canyon",
+  "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-17T22:32:19+00:00",
+  "excerpt": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai"
+ },
+ {
+  "id": "7557cda06207",
+  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+  "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T22:16:36+00:00",
+  "excerpt": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+ },
+ {
+  "id": "b5db69034a8d",
+  "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+  "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-17T21:45:45+00:00",
+  "excerpt": "OpenAI canceled plans to unveil the gadget this year."
+ },
+ {
+  "id": "6ee19beacb8e",
+  "title": "Mercor acknowledges customers paused projects after security incident",
+  "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T20:58:38+00:00",
+  "excerpt": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+ },
+ {
+  "id": "1671aa9739a9",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T20:52:29+00:00",
+  "excerpt": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+ },
+ {
+  "id": "25955f319181",
+  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T19:55:41+00:00",
+  "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+ },
+ {
   "id": "4dbfecb42e16",
   "title": "Small pipes could be a big business—if Autofac can automate it",
   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
@@ -340,6 +403,15 @@
   "source_type": "Presse",
   "published": "2026-12-17T01:09:22+00:00",
   "excerpt": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+ },
+ {
+  "id": "79d5b69d558f",
+  "title": "datasette-enrichments-re2 0.2a0",
+  "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-17T01:02:01+00:00",
+  "excerpt": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite . Tags: regular-expressions , enrichments , pyodide , datasette , datasette-lite"
  },
  {
   "id": "5d5f694a8826",
@@ -2374,77 +2446,5 @@
   "source_type": "Labo",
   "published": "2026-12-11T00:00:00+00:00",
   "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
- },
- {
-  "id": "2e75e39e5d59",
-  "title": "Meta’s Muse Charm is a little too cute",
-  "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-10T22:08:20+00:00",
-  "excerpt": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]"
- },
- {
-  "id": "fdcb2aed703a",
-  "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-  "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-10T21:59:56+00:00",
-  "excerpt": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]"
- },
- {
-  "id": "2428f0133924",
-  "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-  "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-10T21:28:16+00:00",
-  "excerpt": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]"
- },
- {
-  "id": "7c0c07d53168",
-  "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-  "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-10T21:20:03+00:00",
-  "excerpt": "The embattled Nvidia CEO testified in Congress for the third time this month."
- },
- {
-  "id": "8163b3f10519",
-  "title": "Google engineer resigns over ‘reckless pace of AI development’",
-  "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-10T21:14:59+00:00",
-  "excerpt": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
- },
- {
-  "id": "57140e198949",
-  "title": "WSP-Harness aide une IA à corriger un autre modèle en réécrivant directement ses poids",
-  "url": "https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-10T20:16:33+00:00",
-  "excerpt": "La programmation dans l'espace des poids, décrite par le MIT CSAIL le 2 novembre, consiste à faire corriger un modèle par un agent d'IA qui réécrit directement quelques-uns de ses poids, sans réentraînement. Plusieurs équipes l'ont reprise depuis : une étude systématique, un rapport de Keyvan.ai, un optimiseur pour DSPy et un benchmark. Le 10 décembre, Jonathan Pacifico (Cellenza) a publié WSP-Harness, un harnais open source qui donne à l'agent des outils d'inspection et un cadre de mesure strict. Avec le même GPT-6 Astra, Qwen3.5-0.8B atteint 35,7 %, 49,6 % et 57,6 % sur MATH-500 à 10, 25 et 50 passes, contre 12,3, 14,1 et 48,1 % pour le MIT ; à modèle égal, l'outil qui montre où le réseau "
- },
- {
-  "id": "63219bbe2f8f",
-  "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-  "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-10T19:48:22+00:00",
-  "excerpt": "Panos Panay hints at smart glasses and various form factors."
- },
- {
-  "id": "d02666a7309a",
-  "title": "Google’s new Gemini transcription models are built right into the app",
-  "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-10T19:46:23+00:00",
-  "excerpt": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]"
  }
 ]

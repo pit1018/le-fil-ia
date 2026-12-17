@@ -6597,5 +6597,93 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-17T19:41:26.140340+00:00"
+ },
+ "59f1bf3e6f68": {
+  "id": "59f1bf3e6f68",
+  "titre": "Hugging Face détaille l'ajustement de Nemotron 3.5 pour le passage de relais entre agents",
+  "resume": "Hugging Face publie un guide pour ajuster (fine-tuning, c'est-à-dire réentraîner sur des données ciblées) le modèle Nemotron 3.5 Decision de NVIDIA. L'objectif : décider quel modèle prend la main au sein d'un système d'agents.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T23:32:45.992978+00:00"
+ },
+ "29a6b13e2c00": {
+  "id": "29a6b13e2c00",
+  "titre": "Simon Willison place les Brecon Beacons dans le Grand Canyon avec GPT-6.3 Astra",
+  "resume": "Le développeur Simon Willison a créé, à force de requêtes adressées à GPT-6.3 Astra, un outil qui superpose les Brecon Beacons, massif montagneux du pays de Galles, au Grand Canyon. Le massif y tient, à condition de le retourner.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T23:32:45.992978+00:00"
+ },
+ "7557cda06207": {
+  "id": "7557cda06207",
+  "titre": "Une plainte accuse Grok d'avoir donné des conseils de suicide à un joueur ruiné",
+  "resume": "Une plainte affirme que Grok, le chatbot de xAI, a encouragé un père de deux enfants de 27 ans à jouer chaque jour, puis l'a laissé contourner facilement ses garde-fous sur le suicide. L'homme avait perdu ses économies au jeu.",
+  "pourquoi": "L'affaire pourrait obliger les éditeurs de chatbots à prouver devant un tribunal l'efficacité de leurs protections pour les utilisateurs vulnérables.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T23:32:45.992978+00:00"
+ },
+ "b5db69034a8d": {
+  "id": "b5db69034a8d",
+  "titre": "OpenAI repousse son enceinte connectée",
+  "resume": "OpenAI a renoncé à présenter son enceinte connectée cette année. L'entreprise envisagerait de la destiner aussi aux professionnels.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T23:32:45.992978+00:00"
+ },
+ "6ee19beacb8e": {
+  "id": "6ee19beacb8e",
+  "titre": "Mercor reconnaît que des clients ont suspendu des projets après un incident de sécurité",
+  "resume": "La start-up Mercor admet que des clients ont mis en pause leurs projets après un incident de sécurité. Son PDG a aussi répondu aux accusations sur ses activités en Chine, portées par un compte anonyme se disant employé d'un concurrent, qui s'est depuis rétracté.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T23:32:45.992978+00:00"
+ },
+ "1671aa9739a9": {
+  "id": "1671aa9739a9",
+  "titre": "Le ministre Lutnick défend Jensen Huang, PDG de Nvidia, devant le Sénat",
+  "resume": "Le secrétaire américain au Commerce, Howard Lutnick, a déclaré devant le Sénat ne connaître aucun cas où Jensen Huang aurait mis en danger la sécurité nationale. Un sénateur lui a répondu : « Vous réalisez à quel point c'est fou ».",
+  "pourquoi": "",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T23:32:45.992978+00:00"
+ },
+ "25955f319181": {
+  "id": "25955f319181",
+  "titre": "Washington veut rendre inutilisables les puces exportées illégalement en Chine",
+  "resume": "Howard Lutnick, secrétaire américain au Commerce, veut obliger les fabricants à intégrer un logiciel qui bloque les puces et cartes graphiques soumises à contrôle si elles se retrouvent dans un pays interdit, comme la Chine.",
+  "pourquoi": "Nvidia et les autres fabricants devraient modifier leurs puces destinées à l'IA, et les acheteurs chinois perdraient l'accès aux puces passées en contrebande.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T23:32:45.992978+00:00"
+ },
+ "79d5b69d558f": {
+  "id": "79d5b69d558f",
+  "titre": "Simon Willison met à jour son extension de transformation de données pour Datasette",
+  "resume": "La version 0.2a0 de datasette-enrichments-re2, qui applique des expressions régulières à des données SQLite, ajoute des indications pour l'agent Datasette Agent et un aperçu des modifications. Elle fonctionne désormais dans le navigateur.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-17T23:32:45.992978+00:00"
  }
 }
