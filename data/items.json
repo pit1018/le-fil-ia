@@ -1,5 +1,221 @@
 [
  {
+  "id": "4dbfecb42e16",
+  "title": "Small pipes could be a big business—if Autofac can automate it",
+  "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T19:30:32+00:00",
+  "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]"
+ },
+ {
+  "id": "826ff95d406e",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-17T19:24:18+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "d2aa08076f3d",
+  "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+  "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-17T19:18:22+00:00",
+  "excerpt": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+ },
+ {
+  "id": "0fefa541990c",
+  "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+  "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-17T19:13:08+00:00",
+  "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]"
+ },
+ {
+  "id": "314173d4f39d",
+  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-17T18:53:08+00:00",
+  "excerpt": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]"
+ },
+ {
+  "id": "bd3f7bc849b7",
+  "title": "You can use Claude to dictate text in other apps and websites now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-17T18:38:15+00:00",
+  "excerpt": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]"
+ },
+ {
+  "id": "76c0668f7fa6",
+  "title": "Mistral takes aim at China’s open AI dominance with two new models",
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T18:29:37+00:00",
+  "excerpt": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+ },
+ {
+  "id": "c202a2d7eca8",
+  "title": "Lovable now lets you vibe-code native iOS and Android apps",
+  "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T18:09:35+00:00",
+  "excerpt": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+ },
+ {
+  "id": "c8730a398a65",
+  "title": "Meta’s Muse wants to be the voice of your app",
+  "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T18:00:31+00:00",
+  "excerpt": "The same model powering Muse's voice interactions is now available to developers."
+ },
+ {
+  "id": "c2548b031d4f",
+  "title": "Claude will now let you trigger tasks and write emails by voice",
+  "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T18:00:08+00:00",
+  "excerpt": "Claude can also now live translate a conversation with another person"
+ },
+ {
+  "id": "f4110be563fa",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-17T17:52:43+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "20d7738e2d90",
+  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T17:42:57+00:00",
+  "excerpt": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+ },
+ {
+  "id": "baf7193e75c1",
+  "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+  "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+  "source": "NVIDIA",
+  "source_type": "Labo",
+  "published": "2026-12-17T17:00:35+00:00",
+  "excerpt": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+ },
+ {
+  "id": "7379159793ef",
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-17T17:00:00+00:00",
+  "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+ },
+ {
+  "id": "68b223ca4c39",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-17T17:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "839530fbda48",
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-17T17:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "fbd471c91c49",
+  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+  "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T17:00:00+00:00",
+  "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+ },
+ {
+  "id": "7079d2d84f04",
+  "title": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-17T15:43:58+00:00",
+  "excerpt": "L'éditeur canadien Cohere dévoile North Code, une plateforme de développement logiciel reposant sur des agents IA. Destinée aux grandes entreprises, elle mise sur la maîtrise des données, le choix des modèles et la gouvernance des usages pour faciliter le déploiement du codage assisté par IA dans les environnements sensibles."
+ },
+ {
+  "id": "5537250a4071",
+  "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+  "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T15:21:16+00:00",
+  "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+ },
+ {
+  "id": "837108cf9ff0",
+  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-17T14:30:22+00:00",
+  "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
+ },
+ {
+  "id": "c75fb8c72253",
+  "title": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-17T14:29:58+00:00",
+  "excerpt": "Perplexity présente Hydra 1 Flash, un modèle à poids ouverts de 321 milliards de paramètres destiné aux tâches de recherche sur le web. L'éditeur veut faciliter le développement d'agents capables de répartir les recherches, de croiser les informations et de produire des réponses à partir de plusieurs sources."
+ },
+ {
+  "id": "9536f9f14d79",
+  "title": "What artists taught us about creative tools in 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-17T14:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "8a66299cf143",
+  "title": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-17T13:51:55+00:00",
+  "excerpt": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir et de contrôler différents équipements depuis une interface commune, avec des mécanismes de sécurité propres à chaque appareil."
+ },
+ {
+  "id": "ec20de4376ee",
+  "title": "Mistral 5. Nano and Flash",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-17T12:00:06+00:00",
+  "excerpt": ""
+ },
+ {
   "id": "82b4cc9627bf",
   "title": "Open models had a moment this year: Here's what you need to know about them.",
   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
@@ -142,6 +358,24 @@
   "source_type": "Labo",
   "published": "2026-12-17T00:00:00+00:00",
   "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+ },
+ {
+  "id": "2521eacaea28",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-17T00:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "824bc9422260",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-17T00:00:00+00:00",
+  "excerpt": ""
  },
  {
   "id": "7ae2946bb0aa",
@@ -2212,185 +2446,5 @@
   "source_type": "Presse",
   "published": "2026-12-10T19:46:23+00:00",
   "excerpt": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]"
- },
- {
-  "id": "d144f5d457de",
-  "title": "The Open Data Behind Nemotron Models",
-  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-10T19:15:09+00:00",
-  "excerpt": ""
- },
- {
-  "id": "19f07b3c74b5",
-  "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-  "url": "https://twitter.com/superalesha/status/2130956967006908910",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-10T18:59:11+00:00",
-  "excerpt": "Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 218 # Comments: 198"
- },
- {
-  "id": "b4e87c7f7e28",
-  "title": "Gemini in Chrome can now automatically apply saved AI skills",
-  "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-10T18:49:39+00:00",
-  "excerpt": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
- },
- {
-  "id": "85003d960b91",
-  "title": "I wore Google’s trendy new AI glasses for a week",
-  "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-10T18:28:22+00:00",
-  "excerpt": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]"
- },
- {
-  "id": "59b6da046898",
-  "title": "Cryptography for normies",
-  "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-10T17:39:02+00:00",
-  "excerpt": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]"
- },
- {
-  "id": "b2be9dc685c4",
-  "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-  "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-10T17:25:57+00:00",
-  "excerpt": "Google's model upgrade promises faster and better answers in Gemini Notebook."
- },
- {
-  "id": "1bfd07aab824",
-  "title": "Accurate, robust transcription for real-world audio",
-  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-  "source": "Google DeepMind",
-  "source_type": "Labo",
-  "published": "2026-12-10T17:06:40+00:00",
-  "excerpt": ""
- },
- {
-  "id": "baf7193e75c1",
-  "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-  "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-10T17:00:35+00:00",
-  "excerpt": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
- },
- {
-  "id": "d6611e3edd57",
-  "title": "New updates to SynthID Detector",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-10T17:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "6f49eb95de11",
-  "title": "Playground is expanding to more countries and languages around the world.",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-10T17:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "e3583bb0345f",
-  "title": "Search Live adds new visual responses for your voice conversations.",
-  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-10T17:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "b8e631073d92",
-  "title": "Instinct brings its AI agent to Google Messages with RCS support",
-  "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-10T16:39:55+00:00",
-  "excerpt": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
- },
- {
-  "id": "3f30a6934e72",
-  "title": "Our work with the Farm Bureau to support U.S. farmers",
-  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-10T16:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "d484fb054af4",
-  "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-  "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-10T16:00:00+00:00",
-  "excerpt": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
- },
- {
-  "id": "f85277cb2d32",
-  "title": "Meet the man who designed Anthropic’s wild corporate structure",
-  "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-10T15:22:40+00:00",
-  "excerpt": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]"
- },
- {
-  "id": "631b2c99e876",
-  "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-  "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-10T15:20:13+00:00",
-  "excerpt": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
- },
- {
-  "id": "cf110853a2fa",
-  "title": "Training the next Olmo with Google Cloud TPUs",
-  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-10T15:05:52+00:00",
-  "excerpt": ""
- },
- {
-  "id": "6038bf24f14a",
-  "title": "Investing in San Francisco",
-  "url": "https://openai.com/index/investing-in-san-francisco-housing",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-10T15:00:00+00:00",
-  "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
- },
- {
-  "id": "e988c2266d7e",
-  "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-  "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-10T14:58:02+00:00",
-  "excerpt": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
- },
- {
-  "id": "bd77706e2d6b",
-  "title": "Datacenters IA : le MIT mesure une pollution 19 fois supérieure aux niveaux attendus",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-10T14:41:46+00:00",
-  "excerpt": "À partir d'observations satellitaires, des chercheurs du MIT ont estimé les émissions d'oxydes d'azote de la centrale à gaz alimentant Colossus 2, le datacenter IA de SpaceXAI. Les rejets atteignent en moyenne 870 kg par heure, soit 19 fois le niveau attendu pour des turbines équipées des dispositifs antipollution prévus. Une étude qui met en lumière les conséquences environnementales de la production électrique dédiée aux infrastructures d'intelligence artificielle."
  }
 ]
