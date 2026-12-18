@@ -6839,5 +6839,159 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-18T11:11:57.605054+00:00"
+ },
+ "25d3b2a5540e": {
+  "id": "25d3b2a5540e",
+  "titre": "ChatGPT Dots arrive sur l'Apple Watch",
+  "resume": "L'agent personnel de ChatGPT, Dots, arrive sur l'Apple Watch deux semaines après son lancement en France. Il permet d'envoyer des messages, de passer des appels vocaux et de piloter lumières, alarmes et contacts d'une simple phrase.",
+  "pourquoi": "Les utilisateurs d'iPhone disposent d'un agent capable d'agir sur leur téléphone avant la version agent de Siri, toujours attendue.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:42.412109+00:00"
+ },
+ "3dd47775a6a5": {
+  "id": "3dd47775a6a5",
+  "titre": "Paradox Interactive impose l'IA générative à ses salariés",
+  "resume": "L'éditeur de jeux vidéo Paradox Interactive oblige ses employés à utiliser l'IA générative et prévient que tout refus pourrait avoir des conséquences. Critiqué, il a reconnu un vocabulaire « inutilement agressif » mais maintient la mesure.",
+  "pourquoi": "Les salariés de l'éditeur ne peuvent plus refuser l'IA générative dans leur travail sans s'exposer à des sanctions.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:42.412109+00:00"
+ },
+ "4d8bcf20ed7b": {
+  "id": "4d8bcf20ed7b",
+  "titre": "Anthropic offre jusqu'à 100 millions de dollars pour tester les hypothèses biologiques de Claude",
+  "resume": "Anthropic lance un programme doté de 100 millions de dollars au plus pour financer des scientifiques. Ils devront vérifier des conjectures en biologie formulées par Claude.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:42.412109+00:00"
+ },
+ "b14cd55ce923": {
+  "id": "b14cd55ce923",
+  "titre": "Google Research présente Model Specializer pour prototyper vite des modèles",
+  "resume": "Google Research présente Model Specializer, un outil de prototypage rapide en IA, appliqué à la santé et aux biosciences.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:42.412109+00:00"
+ },
+ "a733323c217d": {
+  "id": "a733323c217d",
+  "titre": "Google remplace Gemini 4 Hydrogen par Gemini Helium",
+  "resume": "Google lance Gemini Helium, qui remplace Gemini 4 Hydrogen, sorti un mois plus tôt. Le nouveau modèle fait mieux que son prédécesseur tout en consommant moins de tokens, les unités de texte facturées par l'IA.",
+  "pourquoi": "Les entreprises qui paient Gemini à l'usage obtiennent de meilleurs résultats pour moins de tokens consommés.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:42.412109+00:00"
+ },
+ "2eef5e54d0f9": {
+  "id": "2eef5e54d0f9",
+  "titre": "ChatGPT ajoute la conversation vidéo en direct",
+  "resume": "OpenAI ajoute la vidéo en direct à ChatGPT. Les utilisateurs filment leur environnement avec la caméra du téléphone et obtiennent des réponses fondées sur ce qu'ils montrent.",
+  "pourquoi": "Un utilisateur peut faire identifier un objet ou expliquer une situation en filmant, sans avoir à la décrire par écrit.",
+  "categorie": "Outils",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:42.412109+00:00"
+ },
+ "2d01740fb775": {
+  "id": "2d01740fb775",
+  "titre": "Anthropic cherche des scientifiques pour vérifier les découvertes de Claude en biologie",
+  "resume": "Anthropic affirme que ses agents Claude ont produit « des dizaines de milliers » de découvertes potentielles en biologie. L'entreprise propose jusqu'à 100 millions de dollars de subventions aux chercheurs qui les testeront en laboratoire.",
+  "pourquoi": "Les laboratoires de biologie peuvent obtenir des financements en testant des hypothèses produites par une IA.",
+  "categorie": "Recherche",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:42.412109+00:00"
+ },
+ "0b7bfc73e34f": {
+  "id": "0b7bfc73e34f",
+  "titre": "Meta prépare une version de son assistant IA pour les grandes entreprises",
+  "resume": "Meta prévoit de lancer Muse for Enterprise, une version de son assistant IA pour les grandes entreprises, au premier semestre 2027. Le groupe envisage de passer par des cabinets de conseil et d'intégration comme Accenture, Deloitte et IBM pour le déployer.",
+  "pourquoi": "Les grandes entreprises auront une offre de plus face à celles d'OpenAI, Google et Microsoft, vendue par leurs prestataires habituels.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:42.412109+00:00"
+ },
+ "84ba892d4c0c": {
+  "id": "84ba892d4c0c",
+  "titre": "Anthropic ajoute la dictée vocale à l'application Claude pour ordinateur",
+  "resume": "Anthropic a lancé le 17 décembre « Quick write », une fonction en bêta de l'application Claude pour ordinateur. Elle permet de dicter du texte dans presque n'importe quelle application ou site web, sur Mac, Windows et Linux.",
+  "pourquoi": "Les utilisateurs de Claude peuvent dicter dans leurs logiciels habituels sans installer d'outil de dictée séparé.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:42.412109+00:00"
+ },
+ "d7ed07e784d4": {
+  "id": "d7ed07e784d4",
+  "titre": "Un billet de blog critique la fiabilité des benchmarks d'IA",
+  "resume": "Un billet publié sur hamel.dev met en cause les benchmarks, ces tests standardisés qui servent à classer les modèles d'IA. Il a suscité de nombreuses discussions sur Hacker News.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:42.412109+00:00"
+ },
+ "d7e1ba763c15": {
+  "id": "d7e1ba763c15",
+  "titre": "OpenAI explique comment fonctionne l'« Intelligent UI » de ChatGPT",
+  "resume": "OpenAI détaille la construction de l'Intelligent UI, qui permet à ChatGPT d'afficher des interfaces dans ses réponses. Le système repose sur un nouveau format de réponse, un compilateur côté serveur, un moteur côté application et des modules d'affichage propres à chaque plateforme.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:49.763882+00:00"
+ },
+ "3aeade938fba": {
+  "id": "3aeade938fba",
+  "titre": "OpenAI lance GPT-Live-1.2, qui voit et parle en même temps en vidéo",
+  "resume": "OpenAI présente GPT-Live-1.2, un modèle qui gère la vidéo en « full-duplex » : il regarde ce que l'utilisateur partage tout en l'écoutant et en lui répondant en temps réel. Il est disponible dans ChatGPT et via l'API d'OpenAI.",
+  "pourquoi": "Les développeurs peuvent intégrer à leurs applications un assistant capable de commenter une vidéo en direct pendant la conversation.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:49.763882+00:00"
+ },
+ "73dd2a7b8870": {
+  "id": "73dd2a7b8870",
+  "titre": "OpenAI ajoute un module marketing à ChatGPT",
+  "resume": "OpenAI lance un plugin Marketing pour ChatGPT. Il transforme des études clients en briefs de campagne, et produit des e-mails conformes à la marque, des publicités et des vidéos.",
+  "pourquoi": "Les petites équipes marketing peuvent produire des contenus de campagne sans passer par une agence.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:49.763882+00:00"
+ },
+ "2bce7c1a0227": {
+  "id": "2bce7c1a0227",
+  "titre": "Hugging Face publie un adaptateur LoRA pour le code agentique avec Qwen4",
+  "resume": "Un billet sur Hugging Face présente un adaptateur LoRA unique pour les modèles Qwen4, destiné à la programmation par agents à tous les niveaux de raisonnement. Un adaptateur LoRA est un petit module ajouté à un modèle pour le spécialiser à moindre coût.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T17:39:49.763882+00:00"
  }
 }
