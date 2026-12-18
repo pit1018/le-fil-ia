@@ -1,5 +1,59 @@
 [
  {
+  "id": "e86c773126ef",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "source": "Hugging Face",
+  "source_type": "Labo",
+  "published": "2026-12-18T05:00:13+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "51ece29d8d93",
+  "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-18T02:01:55+00:00",
+  "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]"
+ },
+ {
+  "id": "1fd9096066a5",
+  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-18T01:32:25+00:00",
+  "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+ },
+ {
+  "id": "7496165dde4f",
+  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+  "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-18T01:02:00+00:00",
+  "excerpt": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+ },
+ {
+  "id": "314173d4f39d",
+  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-18T00:37:57+00:00",
+  "excerpt": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]"
+ },
+ {
+  "id": "5e6e4b492d3a",
+  "title": "Quoting Gilad Edelman",
+  "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-18T00:27:27+00:00",
+  "excerpt": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily r"
+ },
+ {
   "id": "59f1bf3e6f68",
   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -25,6 +79,15 @@
   "source_type": "Presse",
   "published": "2026-12-17T22:16:36+00:00",
   "excerpt": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+ },
+ {
+  "id": "cdc41b42f54c",
+  "title": "Congress found a guy they’re madder at than Jensen Huang",
+  "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-17T21:56:23+00:00",
+  "excerpt": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]"
  },
  {
   "id": "b5db69034a8d",
@@ -97,15 +160,6 @@
   "source_type": "Presse",
   "published": "2026-12-17T19:13:08+00:00",
   "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]"
- },
- {
-  "id": "314173d4f39d",
-  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-17T18:53:08+00:00",
-  "excerpt": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]"
  },
  {
   "id": "bd3f7bc849b7",
@@ -2374,77 +2428,5 @@
   "source_type": "Communauté",
   "published": "2026-12-11T06:19:26+00:00",
   "excerpt": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 247 # Comments: 169"
- },
- {
-  "id": "f41254cd83eb",
-  "title": "Is your son an open source AI hacker?",
-  "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-11T05:00:21+00:00",
-  "excerpt": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1161 # Comments: 203"
- },
- {
-  "id": "eccf946fc529",
-  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-  "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-11T02:39:54+00:00",
-  "excerpt": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 980 # Comments: 508"
- },
- {
-  "id": "34b91454b0bc",
-  "title": "The minimalist phones are starting to figure it out",
-  "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-11T01:02:05+00:00",
-  "excerpt": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]"
- },
- {
-  "id": "55e4423f9010",
-  "title": "Nvidia’s stock gives back its Huang bump entirely",
-  "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-11T00:55:42+00:00",
-  "excerpt": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
- },
- {
-  "id": "315b1944e606",
-  "title": "Artex: AI autonomous penetration testing system",
-  "url": "https://github.com/BaaRai/ARTEX",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-11T00:31:36+00:00",
-  "excerpt": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 212 # Comments: 79"
- },
- {
-  "id": "51f2b3cffcab",
-  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-  "url": "https://huggingface.co/blog/training-swarms-part-2",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-11T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "347d71f1c41d",
-  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-  "url": "https://huggingface.co/blog/hf-s3ream",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-11T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "e9e709dd7903",
-  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-11T00:00:00+00:00",
-  "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
  }
 ]

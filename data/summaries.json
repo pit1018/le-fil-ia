@@ -6685,5 +6685,71 @@
   "pertinent": false,
   "model": "claude-opus-5-5",
   "at": "2026-12-17T23:32:45.992978+00:00"
+ },
+ "e86c773126ef": {
+  "id": "e86c773126ef",
+  "titre": "Nvidia détaille la transcription de l'arabe avec Nemotron 3.5 Transcribe",
+  "resume": "Un billet publié sur Hugging Face montre que la langue de la consigne donnée au modèle de transcription vocale Nemotron 3.5 Transcribe de Nvidia influe sur ses résultats en arabe.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T05:05:02.424265+00:00"
+ },
+ "51ece29d8d93": {
+  "id": "51ece29d8d93",
+  "titre": "Entergy veut sept centrales au gaz pour le centre de données de Meta en Louisiane",
+  "resume": "Pour alimenter le centre de données d'IA que Meta prévoit en zone rurale de Louisiane, le fournisseur d'électricité Entergy veut construire sept centrales au gaz. La commission des services publics de Louisiane a approuvé le projet d'Entergy. Le dossier sert de test à la nouvelle loi du Congrès sur les permis de construire.",
+  "pourquoi": "Les habitants voisins risquent de payer une électricité plus chère si Entergy répercute le coût des nouvelles centrales sur les factures.",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T05:05:02.424265+00:00"
+ },
+ "1fd9096066a5": {
+  "id": "1fd9096066a5",
+  "titre": "Thinking Machines ouvre son modèle d'IA en temps réel en accès limité",
+  "resume": "Thinking Machines, la start-up de Mira Murati, lance en préversion limitée son modèle d'IA capable de répondre en temps réel. L'entreprise l'avait présenté environ sept mois plus tôt, après une année difficile.",
+  "pourquoi": "",
+  "categorie": "Modèles",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T05:05:02.424265+00:00"
+ },
+ "7496165dde4f": {
+  "id": "7496165dde4f",
+  "titre": "Les start-up indiennes de deep tech peinent à trouver des investisseurs",
+  "resume": "En 2026, le nombre de start-up indiennes de deep tech (technologies issues de la recherche scientifique) ayant obtenu un premier financement a baissé de 53 %. La start-up Copperhead illustre ces difficultés de levée de fonds.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T05:05:02.424265+00:00"
+ },
+ "5e6e4b492d3a": {
+  "id": "5e6e4b492d3a",
+  "titre": "Gilad Edelman dénonce les textes écrits par ChatGPT dans les revues littéraires",
+  "resume": "Le journaliste Gilad Edelman estime que les auteurs qui soumettent des textes générés par ChatGPT privent d'audience les écrivains qui écrivent eux-mêmes. Selon lui, les lecteurs et les éditeurs y perdent aussi, car la confiance dans la sélection des revues et maisons d'édition pourrait ne pas revenir.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T05:05:02.424265+00:00"
+ },
+ "cdc41b42f54c": {
+  "id": "cdc41b42f54c",
+  "titre": "Des sénateurs américains critiquent Howard Lutnick sur la contrebande de puces Nvidia",
+  "resume": "Le secrétaire au Commerce Howard Lutnick a été interrogé pendant trois heures par des sénateurs des deux partis sur la contrebande présumée de puces Nvidia avancées vers la Chine. Il a tenté de rejeter la responsabilité, sans convaincre, et plusieurs sénateurs ont mis en doute sa capacité à occuper le poste.",
+  "pourquoi": "Le contrôle des exportations de puces d'IA vers la Chine pourrait se durcir sous la pression du Congrès.",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T05:05:02.424265+00:00"
  }
 }
