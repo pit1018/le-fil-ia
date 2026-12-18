@@ -6993,5 +6993,71 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-18T17:39:49.763882+00:00"
+ },
+ "d62a01499d2c": {
+  "id": "d62a01499d2c",
+  "titre": "Wall Street prédit des revenus massifs à Anthropic, qui veut ralentir l'IA",
+  "resume": "Les analystes de Wall Street projettent des revenus de l'ordre du millier de milliards de dollars pour Anthropic. L'entreprise, des chercheurs en sécurité et des élus plaident pourtant pour limiter le rythme de développement des modèles d'IA les plus puissants.",
+  "pourquoi": "Les investisseurs d'Anthropic misent sur une croissance rapide que l'entreprise elle-même demande de freiner.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T21:52:02.707656+00:00"
+ },
+ "7ce5239169bd": {
+  "id": "7ce5239169bd",
+  "titre": "Google Research utilise Gemini pour découvrir des démonstrations mathématiques",
+  "resume": "Google Research présente des travaux où son modèle Gemini sert à trouver des démonstrations mathématiques.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T21:52:02.707656+00:00"
+ },
+ "964c096dc983": {
+  "id": "964c096dc983",
+  "titre": "L'Europe achète des drones Greyshark pour protéger ses câbles sous-marins",
+  "resume": "Des pays européens achètent des drones sous-marins Greyshark pour surveiller les câbles Internet sous-marins et cartographier les mines navales. Ces drones opèrent en essaim et communiquent par des signaux imitant ceux des dauphins pour masquer leurs échanges militaires.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T21:52:02.707656+00:00"
+ },
+ "b9578ce83e31": {
+  "id": "b9578ce83e31",
+  "titre": "Google lance Gemini Helium, un modèle conçu pour les systèmes multi-agents",
+  "resume": "Google lance Gemini Helium, un modèle destiné à l'automatisation des processus métiers et au développement logiciel. Il consomme moins de tokens (les unités de texte facturées), s'exécute plus vite et coordonne mieux les sous-agents, ces IA qui se partagent les tâches d'un même travail.",
+  "pourquoi": "Les entreprises qui déploient des agents IA peuvent en réduire le coût de fonctionnement.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T21:52:02.707656+00:00"
+ },
+ "2311d667b147": {
+  "id": "2311d667b147",
+  "titre": "Google publie son bilan 2026 de la recherche consacrée aux agents IA",
+  "resume": "Google publie sa rétrospective de l'année 2026 sur ses avancées de recherche, centrée sur les agents IA, des systèmes capables d'exécuter des tâches de façon autonome.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T21:52:02.707656+00:00"
+ },
+ "7937d54a3be5": {
+  "id": "7937d54a3be5",
+  "titre": "OpenAI mesure le contrôle humain sur la recherche menée par ses agents",
+  "resume": "OpenAI suit les décisions que prend Codex, son agent de programmation, lorsqu'il conçoit des expériences de recherche. L'entreprise mesure à quelle fréquence les chercheurs parviennent à repérer ces décisions.",
+  "pourquoi": "Cette mesure indique jusqu'où les chercheurs gardent la main quand ils délèguent une partie de leur travail à une IA.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T21:52:02.707656+00:00"
  }
 }

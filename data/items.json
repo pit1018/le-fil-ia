@@ -1,5 +1,41 @@
 [
  {
+  "id": "d62a01499d2c",
+  "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+  "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-18T20:48:26+00:00",
+  "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+ },
+ {
+  "id": "7ce5239169bd",
+  "title": "Mathematical proof discovery with Gemini",
+  "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+  "source": "Google Research",
+  "source_type": "Labo",
+  "published": "2026-12-18T19:40:00+00:00",
+  "excerpt": "Algorithms & Theory"
+ },
+ {
+  "id": "964c096dc983",
+  "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+  "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-18T17:59:32+00:00",
+  "excerpt": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines."
+ },
+ {
+  "id": "b9578ce83e31",
+  "title": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-18T17:38:02+00:00",
+  "excerpt": "Avec Gemini Helium, Google enrichit son offre de modèles d’intelligence artificielle destinés à l’automatisation des processus métiers et au développement logiciel. Le fournisseur mise sur une consommation réduite de tokens, une exécution plus rapide et une meilleure coordination des sous-agents pour améliorer la rentabilité des déploiements d’IA agentique."
+ },
+ {
   "id": "25d3b2a5540e",
   "title": "ChatGPT Dots débarque déjà sur l’Apple Watch, deux semaines après son arrivée en France",
   "url": "https://www.01net.com/actualites/deux-semaines-arrivee-france-chatgpt-met-deja-agent-dots-apple-watch.html",
@@ -54,6 +90,15 @@
   "excerpt": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
  },
  {
+  "id": "2311d667b147",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-18T16:00:00+00:00",
+  "excerpt": ""
+ },
+ {
   "id": "2d01740fb775",
   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
@@ -81,6 +126,15 @@
   "excerpt": "Anthropic a lancé ce 17 décembre « Quick write », une fonction en bêta de l'application Claude pour ordinateur. Elle permet de dicter du texte dans presque n'importe quelle application ou site web, sur Mac, Windows et Linux."
  },
  {
+  "id": "7937d54a3be5",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-18T11:30:00+00:00",
+  "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+ },
+ {
   "id": "de368da0f7e5",
   "title": "Claude a formulé des dizaines de milliers d’hypothèses biologiques : Anthropic paie jusqu’à 100 millions de dollars pour les vérifier",
   "url": "https://www.01net.com/actualites/claude-formule-dizaines-milliers-hypotheses-biologiques-anthropic-paie-jusqua-100-millions-dollars-pour-les-verifier.html",
@@ -105,7 +159,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-18T08:44:07+00:00",
-  "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 333 # Comments: 139"
+  "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 428 # Comments: 165"
  },
  {
   "id": "b9e85e767f2d",
@@ -276,7 +330,7 @@
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-17T22:16:36+00:00",
-  "excerpt": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+  "excerpt": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
  },
  {
   "id": "cdc41b42f54c",
@@ -312,7 +366,7 @@
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-17T20:52:29+00:00",
-  "excerpt": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+  "excerpt": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
  },
  {
   "id": "25955f319181",
@@ -321,16 +375,16 @@
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-17T19:55:41+00:00",
-  "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+  "excerpt": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
  },
  {
   "id": "4dbfecb42e16",
-  "title": "Small pipes could be a big business—if Autofac can automate it",
+  "title": "Small pipes could be a big business — if Autofac can automate it",
   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-17T19:30:32+00:00",
-  "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]"
+  "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]"
  },
  {
   "id": "826ff95d406e",
@@ -370,7 +424,7 @@
  },
  {
   "id": "76c0668f7fa6",
-  "title": "Mistral takes aim at China’s open AI dominance with two new models",
+  "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
   "source": "TechCrunch",
   "source_type": "Presse",
@@ -888,7 +942,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T16:24:50+00:00",
-  "excerpt": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 221 # Comments: 228"
+  "excerpt": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 222 # Comments: 230"
  },
  {
   "id": "a86a87e2bac1",
@@ -897,7 +951,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T16:23:17+00:00",
-  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 625 # Comments: 272"
+  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 629 # Comments: 272"
  },
  {
   "id": "bc9e82c2ed0c",
@@ -906,7 +960,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T16:22:03+00:00",
-  "excerpt": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 554 # Comments: 408"
+  "excerpt": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 555 # Comments: 408"
  },
  {
   "id": "486cd75f8f63",
@@ -1167,7 +1221,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T03:26:39+00:00",
-  "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 522 # Comments: 298"
+  "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 523 # Comments: 298"
  },
  {
   "id": "bab42aca1526",
@@ -1266,7 +1320,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-15T21:57:34+00:00",
-  "excerpt": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 407 # Comments: 463"
+  "excerpt": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 410 # Comments: 463"
  },
  {
   "id": "43f118581d7a",
@@ -1797,7 +1851,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-14T18:25:33+00:00",
-  "excerpt": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 337 # Comments: 594"
+  "excerpt": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 338 # Comments: 594"
  },
  {
   "id": "568ba423a4c2",
@@ -2121,7 +2175,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-14T01:37:28+00:00",
-  "excerpt": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 588 # Comments: 817"
+  "excerpt": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 588 # Comments: 818"
  },
  {
   "id": "9c6dcac455d4",
@@ -2338,59 +2392,5 @@
   "source_type": "Communauté",
   "published": "2026-12-11T22:30:41+00:00",
   "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6"
- },
- {
-  "id": "176d910dd271",
-  "title": "datasette-graphql 3.2a0",
-  "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-11T21:16:05+00:00",
-  "excerpt": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql"
- },
- {
-  "id": "b981da76d36a",
-  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-11T21:05:42+00:00",
-  "excerpt": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]"
- },
- {
-  "id": "258b5fbced17",
-  "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-  "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-11T20:57:05+00:00",
-  "excerpt": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
- },
- {
-  "id": "a0beaac744c1",
-  "title": "Introducing GPT‑6.3 Astra",
-  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-11T19:00:00+00:00",
-  "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
- },
- {
-  "id": "b6eb3b962eac",
-  "title": "Why dim software factories are the way forward",
-  "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-11T18:23:07+00:00",
-  "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…"
- },
- {
-  "id": "91d0dd82b0c3",
-  "title": "AI shopping is glitchy, messy, and maybe great for business",
-  "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-11T17:44:06+00:00",
-  "excerpt": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]"
  }
 ]
