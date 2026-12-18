@@ -6751,5 +6751,93 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-18T05:05:02.424265+00:00"
+ },
+ "de368da0f7e5": {
+  "id": "de368da0f7e5",
+  "titre": "Anthropic finance jusqu'à 100 millions de dollars pour tester les hypothèses de Claude",
+  "resume": "En deux mois, des agents IA fondés sur Claude ont produit des dizaines de milliers d'hypothèses en biologie. Anthropic consacre jusqu'à 100 millions de dollars à rémunérer des chercheurs qui les vérifieront en laboratoire.",
+  "pourquoi": "Des laboratoires de biologie peuvent obtenir des financements pour tester des pistes proposées par une IA.",
+  "categorie": "Recherche",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T11:11:57.605054+00:00"
+ },
+ "279eb04081b7": {
+  "id": "279eb04081b7",
+  "titre": "Anthropic ajoute la dictée et la traduction orale à Claude",
+  "resume": "Claude permet désormais de dicter du texte directement dans les applications, de traduire à l'oral dans 50 langues et d'exécuter des tâches complexes à la voix. Les offres Team et Enterprise n'ont pas encore accès à certaines de ces fonctions.",
+  "pourquoi": "Les entreprises abonnées aux offres Team et Enterprise devront attendre pour une partie des nouveautés.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T11:11:57.605054+00:00"
+ },
+ "b9e85e767f2d": {
+  "id": "b9e85e767f2d",
+  "titre": "Salesforce développe des agents IA qui améliorent ses propres modèles",
+  "resume": "Salesforce automatise une partie de sa recherche en IA avec des agents. L'éditeur présente aussi A2X Guard, un outil qui sécurise les échanges entre agents, et teste avec SharkNinja une assistance vocale et vidéo en temps réel.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T11:11:57.605054+00:00"
+ },
+ "27eb20a1df94": {
+  "id": "27eb20a1df94",
+  "titre": "Trois grandes entreprises sur quatre subissent des coûts d'agents IA imprévus",
+  "resume": "Selon une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des directeurs financiers de grandes entreprises ont constaté des coûts imprévus liés aux agents d'IA. Seules 17 % des entreprises savent arrêter automatiquement un agent qui dépasse sa limite. Celles qui mesurent le coût par transaction ou par processus sont 75 % à juger les retours conformes à leurs attentes, contre 45 % pour les autres.",
+  "pourquoi": "Les directions financières qui déploient des agents ont intérêt à fixer des plafonds de dépense et à suivre le coût par processus.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T11:11:57.605054+00:00"
+ },
+ "9431d2feeaf1": {
+  "id": "9431d2feeaf1",
+  "titre": "Le premier appareil d'OpenAI et Jony Ive serait repoussé à 2027",
+  "resume": "Selon The Information, l'appareil conçu par OpenAI et le designer Jony Ive ne sera pas présenté avant mars ou avril 2027, en raison de difficultés d'approvisionnement.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T11:11:57.605054+00:00"
+ },
+ "ac89ba1fdb34": {
+  "id": "ac89ba1fdb34",
+  "titre": "Mistral AI lance Mistral 5 Nano et Flash, conçus avec Nvidia",
+  "resume": "Mistral AI a présenté le 17 décembre ses deux premiers modèles de cinquième génération, développés avec Nvidia et publiés en poids ouverts, c'est-à-dire téléchargeables et utilisables librement. Nano tourne sur une seule carte graphique ; Flash coûte deux fois moins cher que Mistral Large 4 pour une tâche de programmation.",
+  "pourquoi": "Les entreprises peuvent faire tourner un modèle français sur leur propre matériel à moindre coût, y compris pour la cyberdéfense.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T11:11:57.605054+00:00"
+ },
+ "d9b1f9b0879d": {
+  "id": "d9b1f9b0879d",
+  "titre": "Hang Xu estime que l'IA fera des designers des « déconstructeurs »",
+  "resume": "Pour Hang Xu, les outils de design par IA produisent d'emblée des produits larges et complexes : le designer choisira quelles fonctions retirer plutôt que lesquelles construire.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T11:11:57.605054+00:00"
+ },
+ "f85ea63c6775": {
+  "id": "f85ea63c6775",
+  "titre": "Simon Willison met à jour son extension pour utiliser OpenAI via Codex",
+  "resume": "L'extension llm-openai-via-codex, pour l'outil en ligne de commande LLM, redevient compatible avec ses dernières versions. Elle utilise la session Codex ou ChatGPT existante, et facture l'usage sur l'abonnement en cours.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-18T11:11:57.605054+00:00"
  }
 }
