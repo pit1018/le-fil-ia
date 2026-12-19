@@ -1,5 +1,59 @@
 [
  {
+  "id": "2cdcfbd5f187",
+  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+  "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-18T23:43:27+00:00",
+  "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+ },
+ {
+  "id": "2fe628f83eba",
+  "title": "ChatGPT’s Skydive voice control is now on Windows",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-18T23:04:08+00:00",
+  "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]"
+ },
+ {
+  "id": "d2f963af8d6b",
+  "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-18T22:37:33+00:00",
+  "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]"
+ },
+ {
+  "id": "0c9d9d2aa4c8",
+  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-18T22:19:44+00:00",
+  "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+ },
+ {
+  "id": "7adb1b2fe86a",
+  "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+  "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+  "source": "Google Research",
+  "source_type": "Labo",
+  "published": "2026-12-18T22:05:00+00:00",
+  "excerpt": "Machine Intelligence"
+ },
+ {
+  "id": "153fb1ae792c",
+  "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+  "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-18T21:59:31+00:00",
+  "excerpt": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
+ },
+ {
   "id": "d62a01499d2c",
   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
@@ -306,6 +360,33 @@
   "excerpt": ""
  },
  {
+  "id": "82e2ef08ecd1",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-18T00:00:00+00:00",
+  "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+ },
+ {
+  "id": "d0c14dbf5a76",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-18T00:00:00+00:00",
+  "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+ },
+ {
+  "id": "d89c0cd582d7",
+  "title": "From better models to faster inference with Etched",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-18T00:00:00+00:00",
+  "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+ },
+ {
   "id": "59f1bf3e6f68",
   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -456,7 +537,7 @@
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-17T18:00:08+00:00",
-  "excerpt": "Claude can also now live translate a conversation with another person"
+  "excerpt": "Claude can also now live translate a conversation with another person."
  },
  {
   "id": "f4110be563fa",
@@ -2356,41 +2437,5 @@
   "source_type": "Communauté",
   "published": "2026-12-12T06:09:21+00:00",
   "excerpt": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 790 # Comments: 220"
- },
- {
-  "id": "cc07113791c6",
-  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-  "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-12T00:11:21+00:00",
-  "excerpt": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
- },
- {
-  "id": "9d66665f419c",
-  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-11T23:52:35+00:00",
-  "excerpt": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datasette , datasette-agent"
- },
- {
-  "id": "1c8aad50fffc",
-  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-11T23:13:05+00:00",
-  "excerpt": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]"
- },
- {
-  "id": "cdb713280ca9",
-  "title": "GPT-6.3 Astra",
-  "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-11T22:30:41+00:00",
-  "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6"
  }
 ]
