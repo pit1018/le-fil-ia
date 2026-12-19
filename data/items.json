@@ -1,5 +1,41 @@
 [
  {
+  "id": "bbc5bb7a87e2",
+  "title": "Quoting Maciej Cegłowski",
+  "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-19T21:53:24+00:00",
+  "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms"
+ },
+ {
+  "id": "ec58ed4a7e9c",
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-19T20:43:28+00:00",
+  "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+ },
+ {
+  "id": "a064e7997338",
+  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+  "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-19T20:05:57+00:00",
+  "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\""
+ },
+ {
+  "id": "628588c4c4ef",
+  "title": "Our favorite Installer things of 2026",
+  "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-19T18:42:05+00:00",
+  "excerpt": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]"
+ },
+ {
   "id": "62ac0a4ffafc",
   "title": "The year AI got better, and the backlash got worse",
   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -7,6 +43,15 @@
   "source_type": "Presse",
   "published": "2026-12-19T05:56:32+00:00",
   "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
+ },
+ {
+  "id": "1e81f7a864f1",
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-19T01:45:19+00:00",
+  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 725 # Comments: 744"
  },
  {
   "id": "e6d959b1ae83",
@@ -79,15 +124,6 @@
   "source_type": "Presse",
   "published": "2026-12-18T20:48:26+00:00",
   "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
- },
- {
-  "id": "628588c4c4ef",
-  "title": "Our favorite Installer things of 2026",
-  "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-18T19:59:49+00:00",
-  "excerpt": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]"
  },
  {
   "id": "7ce5239169bd",
@@ -235,12 +271,12 @@
  },
  {
   "id": "d7ed07e784d4",
-  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "title": "Lies, damned lies, and AI benchmarks",
   "url": "https://hamel.dev/blog/posts/benchmarks/",
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-18T08:44:07+00:00",
-  "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 428 # Comments: 165"
+  "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 543 # Comments: 189"
  },
  {
   "id": "b9e85e767f2d",
@@ -1050,7 +1086,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T16:24:50+00:00",
-  "excerpt": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 222 # Comments: 230"
+  "excerpt": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 222 # Comments: 232"
  },
  {
   "id": "a86a87e2bac1",
@@ -1059,7 +1095,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T16:23:17+00:00",
-  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 629 # Comments: 272"
+  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 629 # Comments: 271"
  },
  {
   "id": "bc9e82c2ed0c",
@@ -1068,7 +1104,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T16:22:03+00:00",
-  "excerpt": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 555 # Comments: 408"
+  "excerpt": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 556 # Comments: 408"
  },
  {
   "id": "486cd75f8f63",
@@ -1095,7 +1131,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T15:54:59+00:00",
-  "excerpt": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 624 # Comments: 264"
+  "excerpt": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 626 # Comments: 264"
  },
  {
   "id": "09e0afba4943",
@@ -1266,7 +1302,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T11:02:32+00:00",
-  "excerpt": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 577 # Comments: 349"
+  "excerpt": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 577 # Comments: 350"
  },
  {
   "id": "20e619974e35",
@@ -1329,7 +1365,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T03:26:39+00:00",
-  "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 523 # Comments: 298"
+  "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 524 # Comments: 298"
  },
  {
   "id": "bab42aca1526",
@@ -1428,7 +1464,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-15T21:57:34+00:00",
-  "excerpt": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 410 # Comments: 463"
+  "excerpt": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 411 # Comments: 465"
  },
  {
   "id": "43f118581d7a",
@@ -1959,7 +1995,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-14T18:25:33+00:00",
-  "excerpt": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 338 # Comments: 594"
+  "excerpt": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 339 # Comments: 597"
  },
  {
   "id": "568ba423a4c2",
@@ -2401,32 +2437,5 @@
   "source_type": "Communauté",
   "published": "2026-12-12T23:35:39+00:00",
   "excerpt": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just"
- },
- {
-  "id": "421169943485",
-  "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-  "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-12T21:18:38+00:00",
-  "excerpt": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 705 # Comments: 269"
- },
- {
-  "id": "1092c7a737a3",
-  "title": "Google may have paused its work with data-labeling startup Mercor",
-  "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-12T20:50:56+00:00",
-  "excerpt": "The news is ostensibly unrelated to accusations about Mercor's business in China."
- },
- {
-  "id": "1221b6ac4231",
-  "title": "Researchers derailed AI cyberattacks with video games",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-12T19:13:34+00:00",
-  "excerpt": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]"
  }
 ]

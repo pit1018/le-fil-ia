@@ -7191,5 +7191,49 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-19T18:17:06.286815+00:00"
+ },
+ "bbc5bb7a87e2": {
+  "id": "bbc5bb7a87e2",
+  "titre": "Maciej Cegłowski décrit un fossé entre codeurs et littéraires face à l'IA",
+  "resume": "Dans ses notes sur un sommet consacré à l'IA, l'essayiste Maciej Cegłowski observe une fracture nette entre deux groupes. Ceux qui codent ou traitent des données avec des assistants IA la jugent transformatrice, tandis que les chercheurs en sciences humaines et sociales y voient surtout une machine surestimée, bâtie sur des violations massives du droit d'auteur. Selon lui, le dialogue entre les deux camps est difficile.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-19T22:00:24.804242+00:00"
+ },
+ "ec58ed4a7e9c": {
+  "id": "ec58ed4a7e9c",
+  "titre": "Un lanceur d'alerte de la FAA critique le déploiement d'une IA chez les aiguilleurs du ciel",
+  "resume": "Un contrôleur aérien de la Federal Aviation Administration, l'autorité américaine de l'aviation civile, dénonce l'« intégration précipitée » d'un outil d'IA appelé SMART. Selon lui, ses collègues sont « désorientés et frustrés ».",
+  "pourquoi": "Le témoignage expose la FAA à des questions sur la sécurité de son outil d'IA dans le contrôle aérien.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-19T22:00:24.804242+00:00"
+ },
+ "a064e7997338": {
+  "id": "a064e7997338",
+  "titre": "Anthropic restreint l'accès de ses modèles à la recherche en IA",
+  "resume": "Anthropic durcit les règles d'usage de ses modèles pour la recherche en IA et reconnaît que cette décision sera impopulaire. L'entreprise invoque la sécurité, mais certains y voient un moyen de freiner ses concurrents.",
+  "pourquoi": "Les chercheurs et entreprises qui utilisent Claude pour développer leurs propres systèmes d'IA pourraient voir leur accès limité.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-19T22:00:24.804242+00:00"
+ },
+ "1e81f7a864f1": {
+  "id": "1e81f7a864f1",
+  "titre": "Anthropic étend ses garde-fous sur l'usage de ses modèles pour la recherche en IA",
+  "resume": "Anthropic annonce de nouvelles restrictions sur l'utilisation de ses modèles dans la recherche en IA. L'annonce a suscité plus de 700 commentaires sur Hacker News.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-19T22:00:24.804242+00:00"
  }
 }
