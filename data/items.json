@@ -2419,23 +2419,5 @@
   "source_type": "Presse",
   "published": "2026-12-12T17:27:55+00:00",
   "excerpt": "OpenAI reportedly missed most of its revenue targets in November."
- },
- {
-  "id": "301308459997",
-  "title": "Fini les appels pénibles : ChatGPT pourrait bientôt téléphoner à votre place",
-  "url": "https://www.01net.com/actualites/fini-les-appels-penibles-chatgpt-pourrait-bientot-telephoner-a-votre-place.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-12T06:11:54+00:00",
-  "excerpt": "OpenAI teste une nouvelle fonctionnalité permettant à ChatGPT Dot de passer des appels téléphoniques à la place de l'utilisateur. Une capacité qui pourrait notamment servir à prendre des rendez-vous ou à vérifier la disponibilité d’un produit en magasin."
- },
- {
-  "id": "d59d804c32f9",
-  "title": "Search smuggling: AI rigs its research to prove its point",
-  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-12T06:09:21+00:00",
-  "excerpt": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 790 # Comments: 220"
  }
 ]
