@@ -1,5 +1,14 @@
 [
  {
+  "id": "62ac0a4ffafc",
+  "title": "The year AI got better, and the backlash got worse",
+  "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-19T05:56:32+00:00",
+  "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
+ },
+ {
   "id": "e6d959b1ae83",
   "title": "Of course AI can’t make GTA VI",
   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -2419,23 +2428,5 @@
   "source_type": "Presse",
   "published": "2026-12-12T19:13:34+00:00",
   "excerpt": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]"
- },
- {
-  "id": "2f46df91b6db",
-  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-  "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-12T18:00:00+00:00",
-  "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
- },
- {
-  "id": "77edadc1211c",
-  "title": "OpenAI reportedly sees major revenue slowdown",
-  "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-12T17:27:55+00:00",
-  "excerpt": "OpenAI reportedly missed most of its revenue targets in November."
  }
 ]

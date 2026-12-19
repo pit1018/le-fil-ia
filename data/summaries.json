@@ -7180,5 +7180,16 @@
   "pertinent": false,
   "model": "claude-opus-5-5",
   "at": "2026-12-19T14:02:03.554226+00:00"
+ },
+ "62ac0a4ffafc": {
+  "id": "62ac0a4ffafc",
+  "titre": "The Verge dresse le bilan d'une année d'IA plus performante et plus contestée",
+  "resume": "The Verge consacre son bilan de fin d'année à l'IA, avec sa journaliste Hayden Field, qui répond aux questions des lecteurs. Selon le média, l'année a vu le passage des chatbots aux agents, des assistants capables d'exécuter des tâches de façon autonome, et des modèles nettement plus performants, tandis que l'hostilité du public augmentait.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-19T18:17:06.286815+00:00"
  }
 }
