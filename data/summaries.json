@@ -7158,5 +7158,27 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-19T01:11:38.595329+00:00"
+ },
+ "e6d959b1ae83": {
+  "id": "e6d959b1ae83",
+  "titre": "The Verge oppose GTA VI, conçu par des humains, aux limites de l'IA",
+  "resume": "Dans une tribune, The Verge présente Grand Theft Auto VI comme l'œuvre culturelle majeure de l'année, notable surtout parce qu'elle a été faite par des humains. Le jeu a réalisé le plus gros lancement de l'histoire du jeu vidéo aux États-Unis, avec des détails conçus à la main qu'une IA ne saurait produire selon l'auteur.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-19T14:02:03.554226+00:00"
+ },
+ "628588c4c4ef": {
+  "id": "628588c4c4ef",
+  "titre": "The Verge publie sa sélection de fin d'année dans la lettre Installer",
+  "resume": "La lettre Installer de The Verge publie ses coups de cœur de 2026, avec des lectures sur Mira Murati et les ordinateurs dédiés à l'IA parmi d'autres sujets.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-19T14:02:03.554226+00:00"
  }
 }
