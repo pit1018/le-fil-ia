@@ -7301,5 +7301,49 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-20T17:12:01.555998+00:00"
+ },
+ "b58f6db9e047": {
+  "id": "b58f6db9e047",
+  "titre": "Le Sénat américain adopte de nouveaux contrôles à l'export des puces",
+  "resume": "Le Sénat des États-Unis a voté un texte qui durcit les contrôles à l'exportation des puces électroniques. La Chambre des représentants pourrait l'examiner dès lundi.",
+  "pourquoi": "S'il est adopté, le texte limitera l'accès de pays étrangers aux puces qui servent à entraîner les modèles d'IA.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-20T21:28:12.129623+00:00"
+ },
+ "544df3a0c455": {
+  "id": "544df3a0c455",
+  "titre": "Anthropic bride Claude pour la conception de grands modèles de langage",
+  "resume": "Anthropic limite les capacités de Claude à concevoir et optimiser des grands modèles de langage (LLM, les modèles derrière les chatbots). À partir du prochain Claude Opus, certaines requêtes techniques seront bloquées. Les modèles internes d'Anthropic ne seront pas soumis à ces restrictions.",
+  "pourquoi": "Les chercheurs et entreprises qui utilisent Claude pour développer leurs propres modèles devront se tourner vers d'autres outils, tandis qu'Anthropic garde cet usage pour lui.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-20T21:28:12.129623+00:00"
+ },
+ "a0b59f8d6d20": {
+  "id": "a0b59f8d6d20",
+  "titre": "Timothée Chalamet appelle à encadrer l'IA en clôture de SNL",
+  "resume": "L'acteur Timothée Chalamet a terminé sa quatrième présentation de l'émission « Saturday Night Live » par un appel au secteur de l'IA à se doter de garde-fous.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-20T21:28:12.129623+00:00"
+ },
+ "fddb1fea5de4": {
+  "id": "fddb1fea5de4",
+  "titre": "Des développeurs se demandent si les licences ont encore un sens avec l'IA",
+  "resume": "Sur le forum Hacker News, une discussion très suivie demande pourquoi respecter les licences sur le code, les données ou les œuvres si les laboratoires d'IA les ignorent pour entraîner leurs modèles.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-20T21:28:12.129623+00:00"
  }
 }
