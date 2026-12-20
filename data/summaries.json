@@ -7290,5 +7290,16 @@
   "pertinent": false,
   "model": "claude-opus-5-5",
   "at": "2026-12-20T12:00:51.747092+00:00"
+ },
+ "727ee636288c": {
+  "id": "727ee636288c",
+  "titre": "Martin Casado, d'a16z, construit un monde persistant inspiré de Westworld",
+  "resume": "Martin Casado, associé du fonds d'investissement a16z, développe un monde virtuel persistant inspiré de la série Westworld. Il a aussi confié sa maison à Grokbot, un agent d'IA, qu'il laisse aménager un logement façon « Weird Science ».",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-20T17:12:01.555998+00:00"
  }
 }

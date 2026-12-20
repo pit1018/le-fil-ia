@@ -1,5 +1,14 @@
 [
  {
+  "id": "727ee636288c",
+  "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+  "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-20T16:10:00+00:00",
+  "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+ },
+ {
   "id": "c42d35410246",
   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -2437,32 +2446,5 @@
   "source_type": "Communauté",
   "published": "2026-12-13T19:06:06+00:00",
   "excerpt": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 452 # Comments: 297"
- },
- {
-  "id": "392619e752cb",
-  "title": "There’s more to the AI viking slop that’s circulating the internet",
-  "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-13T16:00:00+00:00",
-  "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
- },
- {
-  "id": "81c6dac764a0",
-  "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-  "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-13T16:00:00+00:00",
-  "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
- },
- {
-  "id": "4d64bf9561c2",
-  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-  "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-13T15:00:00+00:00",
-  "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
  }
 ]
