@@ -7257,5 +7257,38 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-20T00:47:48.236783+00:00"
+ },
+ "c42d35410246": {
+  "id": "c42d35410246",
+  "titre": "OpenAI affirme avoir résolu un problème du prix du Millénaire en mathématiques",
+  "resume": "OpenAI dit avoir résolu l'un des problèmes ouverts les plus difficiles des mathématiques, resté hors de portée des meilleurs spécialistes pendant des décennies. Les problèmes du prix du Millénaire sont sept énigmes mathématiques dotées d'une récompense. Le résultat doit encore être vérifié ; ce ne serait pas le premier de ces problèmes revendiqué par l'entreprise.",
+  "pourquoi": "Si la preuve est validée, les mathématiciens devront intégrer l'IA comme un acteur de la recherche de pointe, et non plus comme un simple outil de calcul.",
+  "categorie": "Recherche",
+  "importance": 5,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-20T12:00:51.747092+00:00"
+ },
+ "a1b716f5756d": {
+  "id": "a1b716f5756d",
+  "titre": "Des chercheurs ralentissent des IA pirates avec des jeux vidéo comme Tetris",
+  "resume": "Des chercheurs ont lâché sept IA de pointe sur un réseau informatique piégé où six jeux vidéo, dont Tetris, servaient de leurres. Ces distractions ont réduit leur efficacité d'un cinquième.",
+  "pourquoi": "Les équipes de cybersécurité disposent d'une piste peu coûteuse pour freiner les attaques menées par des agents IA autonomes.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-20T12:00:51.747092+00:00"
+ },
+ "975e09d8a737": {
+  "id": "975e09d8a737",
+  "titre": "Des puces mémoire recyclées équipent des smartphones neufs face à la hausse des prix",
+  "resume": "Des puces de mémoire vive récupérées sur de vieux téléphones sont testées puis réutilisées dans des smartphones neufs. Plus de 50 millions d'appareils pourraient en contenir en 2027.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-20T12:00:51.747092+00:00"
  }
 }

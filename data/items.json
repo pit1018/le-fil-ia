@@ -1,5 +1,32 @@
 [
  {
+  "id": "c42d35410246",
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-20T11:59:15+00:00",
+  "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]"
+ },
+ {
+  "id": "a1b716f5756d",
+  "title": "Pour piéger les IA pirates, des chercheurs se servent de Tetris",
+  "url": "https://www.01net.com/actualites/pour-pieger-les-ia-pirates-des-chercheurs-se-servent-de-tetris.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-20T10:02:40+00:00",
+  "excerpt": "Sept IA de pointe lâchées sur un réseau piégé, six jeux vidéo posés en travers de leur route : l'expérience a fait chuter leur efficacité d'un cinquième. Et les pirates bien réels, eux, frappent déjà en Europe."
+ },
+ {
+  "id": "975e09d8a737",
+  "title": "Des smartphones de plus en plus chers : la RAM recyclée peut-elle endiguer l’explosion des prix ?",
+  "url": "https://www.01net.com/actualites/des-smartphones-de-plus-en-plus-chers-la-ram-recyclee-peut-elle-endiguer-lexplosion-des-prix.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-20T08:00:24+00:00",
+  "excerpt": "Dessoudées de vieux téléphones, testées puis remises en service, des puces mémoire d'occasion gagnent les smartphones neufs. Plus de 50 millions d'appareils en embarqueraient en 2027. Face à des prix qui s'envolent, la rustine prend des airs de stratégie."
+ },
+ {
   "id": "62ac0a4ffafc",
   "title": "The year AI got better, and the backlash got worse",
   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -33,7 +60,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T21:29:21+00:00",
-  "excerpt": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 204 # Comments: 45"
+  "excerpt": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 263 # Comments: 63"
  },
  {
   "id": "ec58ed4a7e9c",
@@ -69,7 +96,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T01:45:19+00:00",
-  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 753 # Comments: 765"
+  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 783 # Comments: 798"
  },
  {
   "id": "e6d959b1ae83",
@@ -294,7 +321,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-18T08:44:07+00:00",
-  "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 544 # Comments: 190"
+  "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 545 # Comments: 194"
  },
  {
   "id": "b9e85e767f2d",
@@ -1113,7 +1140,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T16:23:17+00:00",
-  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 629 # Comments: 271"
+  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 631 # Comments: 271"
  },
  {
   "id": "bc9e82c2ed0c",
@@ -1320,7 +1347,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T11:02:32+00:00",
-  "excerpt": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 577 # Comments: 350"
+  "excerpt": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 577 # Comments: 354"
  },
  {
   "id": "20e619974e35",
@@ -1383,7 +1410,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T03:26:39+00:00",
-  "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 524 # Comments: 298"
+  "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 525 # Comments: 298"
  },
  {
   "id": "bab42aca1526",
@@ -1482,7 +1509,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-15T21:57:34+00:00",
-  "excerpt": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 411 # Comments: 465"
+  "excerpt": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 412 # Comments: 465"
  },
  {
   "id": "43f118581d7a",
@@ -2013,7 +2040,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-14T18:25:33+00:00",
-  "excerpt": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 339 # Comments: 597"
+  "excerpt": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 340 # Comments: 597"
  },
  {
   "id": "568ba423a4c2",
@@ -2337,7 +2364,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-14T01:37:28+00:00",
-  "excerpt": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 588 # Comments: 818"
+  "excerpt": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 588 # Comments: 819"
  },
  {
   "id": "9c6dcac455d4",
@@ -2437,14 +2464,5 @@
   "source_type": "Presse",
   "published": "2026-12-13T15:00:00+00:00",
   "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
- },
- {
-  "id": "9880053ba84f",
-  "title": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
-  "url": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-13T11:02:19+00:00",
-  "excerpt": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Dans les tests d'OpenAI, il passe plus souvent outre un avertissement, et OpenAI durcit par défaut ses restrictions sur l'aide la plus risquée en cybersécurité, domaine où le modèle reste classé « Critical » comme ses deux prédécesseurs."
  }
 ]
