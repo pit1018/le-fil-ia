@@ -7235,5 +7235,27 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-19T22:00:24.804242+00:00"
+ },
+ "0aef20c228a3": {
+  "id": "0aef20c228a3",
+  "titre": "Simon Willison détaille comment le site datasette.io fonctionne avec Datasette",
+  "resume": "Le développeur Simon Willison explique comment le site datasette.io et son calendrier de l'Avent reposent sur Datasette, son outil open source de publication de données. Les pages de transcription de ses vidéos sont produites avec MacWhisper, un logiciel de transcription audio, et Claude Code, l'assistant de programmation d'Anthropic.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-20T00:47:48.236783+00:00"
+ },
+ "23904829fbf7": {
+  "id": "23904829fbf7",
+  "titre": "Un site appelle à résilier Claude au nom d'une recherche en IA ouverte",
+  "resume": "Le site dumpclaude.com invite les utilisateurs à résilier leur abonnement à Claude, l'assistant d'Anthropic, et défend une recherche en IA ouverte. L'appel a recueilli 204 points et 45 commentaires sur Hacker News.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-20T00:47:48.236783+00:00"
  }
 }
