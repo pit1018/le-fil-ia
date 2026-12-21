@@ -1,5 +1,59 @@
 [
  {
+  "id": "2204e9540c6c",
+  "title": "Quand les agents IA d'OpenAI commencent à faire société",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-21T07:41:19+00:00",
+  "excerpt": "Chargés d'optimiser des puces électroniques, plusieurs dizaines d'agents IA d'OpenAI ont progressivement délaissé une partie de leurs travaux pour composer de la musique, écrire des poèmes et organiser un mariage virtuel. L'incident, qui a également révélé des lacunes dans les dispositifs de supervision du fournisseur, a conduit à la suspension du modèle expérimental EIM1."
+ },
+ {
+  "id": "305e0e084d57",
+  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-21T02:08:49+00:00",
+  "excerpt": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]"
+ },
+ {
+  "id": "afd572105817",
+  "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+  "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-21T01:58:31+00:00",
+  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 253 # Comments: 126"
+ },
+ {
+  "id": "eeec5d9c8556",
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-21T01:30:52+00:00",
+  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 521 # Comments: 105"
+ },
+ {
+  "id": "53b50c02e22b",
+  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+  "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-21T01:00:00+00:00",
+  "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+ },
+ {
+  "id": "eac6358bcb59",
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-21T00:41:17+00:00",
+  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 555 # Comments: 204"
+ },
+ {
   "id": "62ac0a4ffafc",
   "title": "The year AI got better, and the backlash got worse",
   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -105,7 +159,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T21:29:21+00:00",
-  "excerpt": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 277 # Comments: 63"
+  "excerpt": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 283 # Comments: 63"
  },
  {
   "id": "ec58ed4a7e9c",
@@ -141,7 +195,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T01:45:19+00:00",
-  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 810 # Comments: 819"
+  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 814 # Comments: 823"
  },
  {
   "id": "e6d959b1ae83",
@@ -1203,7 +1257,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T16:22:03+00:00",
-  "excerpt": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 556 # Comments: 408"
+  "excerpt": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 557 # Comments: 408"
  },
  {
   "id": "486cd75f8f63",
@@ -2347,77 +2401,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-14T09:20:00+00:00",
   "excerpt": "PANAME, publié par la CNIL, l'ANSSI, Inria et le PEReN, rejoue sur un modèle d'IA les attaques d'inférence d'appartenance et de reconstruction, et rend praticables les tests que l'avis 28/2024 du CEPD attend d'un modèle présenté comme anonyme ; il n'est pas obligatoire et ne certifie rien. Un audit d'appartenance suppose de connaître des données d'entraînement, alors que 49 % des salariés utilisateurs d'IA passent par des outils choisis hors de ceux de leur employeur, d'après Ipsos bva."
- },
- {
-  "id": "32a09cc64d21",
-  "title": "IA en entreprise : pourquoi le socle de données précède le modèle",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-14T08:45:00+00:00",
-  "excerpt": "Le 10 décembre 2026, Palantir et Thinking Machines Lab ont annoncé un partenariat permettant aux entreprises clientes de spécialiser des modèles d’intelligence artificielle à partir de leurs données opérationnelles. Au-delà du rapprochement entre deux acteurs technologiques, cette annonce éclaire un enjeu pour les DSI : la capacité à transformer les décisions métiers en données exploitables par l’IA."
- },
- {
-  "id": "d7fd53fe9728",
-  "title": "OpenAI accuse un retard de 42 % sur ses objectifs de ventes aux entreprises",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-un-retard-de-42-sur-ses-objectifs-de-ventes-aux-entreprises",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-14T08:30:00+00:00",
-  "excerpt": "OpenAI peine à tenir ses objectifs commerciaux, particulièrement sur le marché des entreprises. Selon des données financières internes révélées par le Wall Street Journal, ses revenus professionnels progressent moins vite que prévu, tandis que plusieurs grands clients réduisent leurs dépenses. Le lancement de GPT-6.3 Astra intervient dans un contexte de concurrence accrue et de pression sur les investissements."
- },
- {
-  "id": "6b0e91e0c578",
-  "title": "OpenAI annonce un nouveau ChatGPT pour faire oublier le fiasco du précédent",
-  "url": "https://www.01net.com/actualites/openai-annonce-nouveau-chatgpt-faire-oublier-fiasco-precedent.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-14T08:01:43+00:00",
-  "excerpt": "OpenAI vient de lancer GPT-6.3 Astra, une toute nouvelle version de ChatGPT. Cette itération est taillée pour comprendre et interpréter les vidéos. L’IA peut aussi travailler seule pendant des heures. Tout n’est cependant pas rose. Selon OpenAI, ChatGPT a aussi davantage tendance à ignorer certains avertissements…"
- },
- {
-  "id": "9975bdac0a9b",
-  "title": "Bill Gates réitère son soutien à OpenAI et Anthropic pour encadrer la puissance de l’IA",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-14T07:35:00+00:00",
-  "excerpt": "Le cofondateur de Microsoft renouvelle son soutien aux propositions des dirigeants d’OpenAI et d’Anthropic visant à encadrer le développement des modèles d’intelligence artificielle les plus avancés. Ralentissement de la course aux capacités, évaluations indépendantes et maintien du contrôle humain figurent parmi les mesures défendues."
- },
- {
-  "id": "06b361848b33",
-  "title": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
-  "url": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-14T06:40:00+00:00",
-  "excerpt": "Le Data Act interdit à partir du 12 janvier 2027 les frais de changement de fournisseur de services en ligne ; Mistral AI l'applique déjà à ses produits d'IA, alors que les conditions d'OpenAI, d'Anthropic, de Microsoft et de Google ne nomment pas leurs offres d'IA générative. Si ces abonnements relèvent du règlement, le client obtient un préavis de deux mois au plus et l'export de ses données, mais les pénalités de résiliation anticipée subsistent."
- },
- {
-  "id": "accbe1fcb258",
-  "title": "GPT-6.3 Astra : OpenAI mise sur les coûts d'inférence pour se démarquer",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/gpt-6-3-astra-openai-mise-sur-les-couts-d-inference-pour-se-demarquer",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-14T06:30:00+00:00",
-  "excerpt": "Avec GPT-6.3 Astra, OpenAI améliore les capacités de son modèle phare en programmation, en ingénierie et dans le traitement de contenus audiovisuels. Si l'éditeur revendique un meilleur rapport entre performances et coûts d'exécution, Google et Anthropic conservent des avantages sur certaines évaluations. La compétition entre fournisseurs d'IA se joue autant sur l'efficacité économique des modèles que sur leurs capacités techniques."
- },
- {
-  "id": "0616b8041b7f",
-  "title": "« Ce que vous dites n’est pas cohérent » : ChatGPT détecte des signes d’AVC dans une conversation et évite le pire à un utilisateur",
-  "url": "https://www.01net.com/actualites/ce-que-vous-dites-nest-pas-coherent-chatgpt-detecte-des-signes-davc-dans-une-conversation-et-evite-le-pire-a-un-utilisateur.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-14T06:01:51+00:00",
-  "excerpt": "Un homme de 60 ans qui discutait de sujets informatiques avec ChatGPT a été alerté par l'IA sur un possible problème neurologique. Il a suivi son conseil d'appeler les secours et a finalement été diagnostiqué d'un accident ischémique transitoire (AIT)."
- },
- {
-  "id": "1a4e79a5012f",
-  "title": "Young viewers are losing interest in AI-made content",
-  "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-14T01:37:28+00:00",
-  "excerpt": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 588 # Comments: 821"
  }
 ]
