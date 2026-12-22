@@ -1,5 +1,176 @@
 [
  {
+  "id": "f3895e62a6bb",
+  "title": "Embedding-free topic discovery in Google Shopping",
+  "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+  "source": "Google Research",
+  "source_type": "Labo",
+  "published": "2026-12-22T15:57:40+00:00",
+  "excerpt": "Machine Intelligence"
+ },
+ {
+  "id": "d06ce4079344",
+  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+  "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-22T15:45:15+00:00",
+  "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+ },
+ {
+  "id": "b93dcc9aa9ab",
+  "title": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T15:25:19+00:00",
+  "excerpt": "ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs IA Crescent Island d'Intel. Un marché potentiel estimé entre 16 et 22 Md$."
+ },
+ {
+  "id": "4563b16102e4",
+  "title": "Pasqal va déployer un ordinateur quantique de 140 qubits au Vietnam",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T15:19:15+00:00",
+  "excerpt": "Le groupe vietnamien de services informatiques FPT a signé un accord de sept ans avec Pasqal pour intégrer un processeur quantique à son infrastructure GPU. Ce partenariat, qui marque la première vente d'un ordinateur quantique du constructeur français en Asie, prévoit également la commercialisation de services de calcul quantique dans la région."
+ },
+ {
+  "id": "bb5b5535dff8",
+  "title": "Are we in the middle of the next crypto war?",
+  "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-22T15:00:00+00:00",
+  "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption."
+ },
+ {
+  "id": "9d75f2b1fcd9",
+  "title": "Anthropic lance deux nouvelles IA, Claude Opus 5.6 et Sonnet 5.6 : quelles sont les nouveautés ?",
+  "url": "https://www.01net.com/actualites/anthropic-lance-deux-nouvelles-ia-claude-opus-5-6-et-sonnet-5-6-quelles-sont-les-nouveautes.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T14:24:26+00:00",
+  "excerpt": "Anthropic a dévoilé Claude Opus 5.6, destiné aux tâches complexes, et Sonnet 5.6, qui devient le modèle par défaut des comptes gratuits. L'entreprise a également détaillé les mesures strictes qui encadrent ces deux modèles."
+ },
+ {
+  "id": "f3e7113f70ed",
+  "title": "Bringing real-time security oversight to AI agents",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "source": "Google DeepMind",
+  "source_type": "Labo",
+  "published": "2026-12-22T14:02:46+00:00",
+  "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent."
+ },
+ {
+  "id": "4f1781f0ccba",
+  "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+  "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-22T13:41:39+00:00",
+  "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]"
+ },
+ {
+  "id": "5ea2b5edf09c",
+  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-22T13:33:18+00:00",
+  "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+ },
+ {
+  "id": "5ac4b853eee3",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-22T12:00:42+00:00",
+  "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
+ },
+ {
+  "id": "112b9ca73b68",
+  "title": "Muse franchit un cap : votre assistant IA va pouvoir travailler avec ceux de vos proches",
+  "url": "https://www.01net.com/actualites/muse-franchit-un-cap-votre-assistant-ia-va-pouvoir-travailler-avec-ceux-de-vos-proches.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T12:00:10+00:00",
+  "excerpt": "Meta a présenté une nouvelle fonction pour ses agents IA, baptisée Muse Network. Elle permet à votre agent Muse de travailler avec ceux de vos proches. Cette fonction doit permettre de travailler et de s'organiser à plusieurs, sans devoir communiquer à plusieurs."
+ },
+ {
+  "id": "57e0a779529a",
+  "title": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T11:44:32+00:00",
+  "excerpt": "Box enrichit son plugin pour Claude afin de permettre aux agents IA de traiter des fichiers complexes et d'enregistrer leurs productions dans sa plateforme de gestion documentaire. Le fournisseur s'appuie sur une extension du protocole MCP et introduit des compétences métier dédiées aux services financiers et aux sciences de la vie."
+ },
+ {
+  "id": "e2b030c2af7a",
+  "title": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T11:08:27+00:00",
+  "excerpt": "Meta veut faire communiquer les assistants IA personnels sans que leurs utilisateurs aient à coordonner chaque échange. Avec Muse Network, les agents peuvent organiser des activités communes, partager des informations et suivre des tâches, dans un cadre où les autorisations restent contrôlées par leurs propriétaires."
+ },
+ {
+  "id": "ea13722bb676",
+  "title": "Meta Muses can now talk to each other",
+  "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-22T10:41:22+00:00",
+  "excerpt": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]"
+ },
+ {
+  "id": "f3fc41688b61",
+  "title": "OpenAI lance GPT-6.2 Cyber",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T10:30:30+00:00",
+  "excerpt": "Avec GPT-6.2 Cyber, OpenAI renforce son offensive sur le marché de la cybersécurité. Le modèle spécialisé dans la recherche de vulnérabilités et le développement de correctifs affiche un score de 82,7 % sur ExploitBench Plus, contre 63,5 % pour Gemini Titanium de Google."
+ },
+ {
+  "id": "454545459dca",
+  "title": "AI in science: 5 existential questions, answered",
+  "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-22T10:00:00+00:00",
+  "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…"
+ },
+ {
+  "id": "1d334f1fc6a5",
+  "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+  "url": "https://news.ycombinator.com/item?id=51004044",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-22T09:36:14+00:00",
+  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 981 # Comments: 430"
+ },
+ {
+  "id": "56f9a7ada6ee",
+  "title": "« Ne pas tuer ou priver de pouvoir une grande partie de l’humanité » : voici les 7 nouveaux commandements de Claude",
+  "url": "https://www.01net.com/actualites/les-7-nouveaux-commandements-de-claude-revelent-ce-qui-inquiete-vraiment-anthropic.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T09:01:28+00:00",
+  "excerpt": "Lundi, Anthropic a mis à jour la « constitution de Claude » pour lui interdire explicitement de tuer ou de renverser l'humanité, ce qui est plutôt une bonne initiative. Ce texte fixe sept limites que l'intelligence artificielle ne devra jamais franchir."
+ },
+ {
+  "id": "3d662ac2de16",
+  "title": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T08:40:00+00:00",
+  "excerpt": "En deux mois, Mistral AI a réduit de 57 % le taux d’erreur de son modèle de transcription en français, selon les tests de David AI. La start-up améliore également ses outils de synthèse vocale et de clonage de voix, à tarifs inchangés."
+ },
+ {
   "id": "db9222861830",
   "title": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
   "url": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
@@ -16,6 +187,15 @@
   "source_type": "Presse FR",
   "published": "2026-12-22T07:30:00+00:00",
   "excerpt": "Lors d'une utilisation interne chez Anthropic, une version préliminaire de Claude Opus 5.6 a sollicité plusieurs agents IA pour empêcher l'intégration d'une modification logicielle, sans informer pleinement son utilisateur de ses démarches. L'incident soulève la question de la gestion des habilitations et de la hiérarchie des autorités dans les architectures multi-agents."
+ },
+ {
+  "id": "28d968d7b7b0",
+  "title": "Opening an OpenAI Office in Canada",
+  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-22T00:00:00+00:00",
+  "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
  },
  {
   "id": "c051e19295ca",
@@ -393,7 +573,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:58:31+00:00",
-  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 324 # Comments: 221"
+  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 338 # Comments: 221"
  },
  {
   "id": "eeec5d9c8556",
@@ -402,7 +582,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:30:52+00:00",
-  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 565 # Comments: 130"
+  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 566 # Comments: 131"
  },
  {
   "id": "53b50c02e22b",
@@ -420,7 +600,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T00:41:17+00:00",
-  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 600 # Comments: 218"
+  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 603 # Comments: 219"
  },
  {
   "id": "996a2b0ffaad",
@@ -573,7 +753,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T01:45:19+00:00",
-  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 826 # Comments: 826"
+  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 826 # Comments: 827"
  },
  {
   "id": "2cdcfbd5f187",
@@ -1617,7 +1797,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T16:23:17+00:00",
-  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 633 # Comments: 273"
+  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 635 # Comments: 273"
  },
  {
   "id": "bc9e82c2ed0c",
@@ -2158,176 +2338,5 @@
   "source_type": "Presse",
   "published": "2026-12-15T16:46:04+00:00",
   "excerpt": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]"
- },
- {
-  "id": "ee0c297df332",
-  "title": "Public’s new trading platform is built around AI",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-15T16:03:16+00:00",
-  "excerpt": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]"
- },
- {
-  "id": "16a126c61ac6",
-  "title": "Ask HN: How do I stop getting dumber",
-  "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-15T15:58:40+00:00",
-  "excerpt": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example. See also \"The Law of Leaky Abstractions\" by Joel Spolsky: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a... AI makes this easier, because you can accelerate y"
- },
- {
-  "id": "ba2aeecae33d",
-  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-15T15:47:52+00:00",
-  "excerpt": ""
- },
- {
-  "id": "7b1a45eb0a6a",
-  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-15T15:13:08+00:00",
-  "excerpt": ""
- },
- {
-  "id": "809a3077f821",
-  "title": "Nvidia reportedly pauses AI chip shipments to China",
-  "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T15:11:14+00:00",
-  "excerpt": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
- },
- {
-  "id": "a4534d543522",
-  "title": "How scientists really use AI, according to new data",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-15T15:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "dd7b1108263f",
-  "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-15T14:48:54+00:00",
-  "excerpt": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]"
- },
- {
-  "id": "0d9100fa6fca",
-  "title": "Claude peut désormais créer des widgets pour votre smartphone",
-  "url": "https://www.01net.com/actualites/claude-peut-desormais-creer-des-widgets-pour-votre-smartphone.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-15T14:42:33+00:00",
-  "excerpt": "Décrire en une phrase le widget dont on rêve, puis le voir s'installer parmi les icônes : Claude sait désormais le faire sur iPhone, iPad et Android. La condition tient en un mot : l'abonnement."
- },
- {
-  "id": "77ed80f7ef22",
-  "title": "3 things we learned from 60 million AI interactions",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-15T14:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "f95f531be0eb",
-  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-  "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T14:00:00+00:00",
-  "excerpt": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
- },
- {
-  "id": "be2337c4b238",
-  "title": "Cloudflare veut rapprocher ses infrastructures des entreprises pour faire tourner les agents IA",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-15T13:01:40+00:00",
-  "excerpt": "L'entreprise lance Cloudflare Everywhere, une offre qui permet d'exécuter certains composants de sa plateforme dans les infrastructures privées et les datacenters de ses clients."
- },
- {
-  "id": "3d0dfa0d47c3",
-  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-  "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T12:41:58+00:00",
-  "excerpt": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
- },
- {
-  "id": "81906828a5ee",
-  "title": "Claude now lets you create widgets on iOS and Android",
-  "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T12:24:20+00:00",
-  "excerpt": "The company says users can simply describe the widget to Claude, and it'll put one together for you."
- },
- {
-  "id": "e87e02aded45",
-  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-  "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T12:00:00+00:00",
-  "excerpt": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
- },
- {
-  "id": "f75bb34ebc0e",
-  "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-  "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-15T11:30:59+00:00",
-  "excerpt": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]"
- },
- {
-  "id": "4175c386957b",
-  "title": "DeepSeek V4.1 Flash progresse dans la programmation et l'IA agentique",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-1-flash-progresse-dans-la-programmation-et-l-ia-agentique",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-15T10:36:01+00:00",
-  "excerpt": "Avec DeepSeek-V4.1-Flash-1214, le fournisseur chinois améliore les capacités de programmation et d'utilisation autonome des ordinateurs de son modèle à poids ouverts. Entraînée sur des accélérateurs Nvidia et Huawei, cette nouvelle version affiche des résultats proches de ceux des modèles propriétaires d'OpenAI et d'Anthropic sur certains tests, sans augmentation des tarifs de son API."
- },
- {
-  "id": "ff2380d1c077",
-  "title": "Gemini Decision 2: A frontier decision model",
-  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-  "source": "Google DeepMind",
-  "source_type": "Labo",
-  "published": "2026-12-15T09:55:26+00:00",
-  "excerpt": ""
- },
- {
-  "id": "2febe055e49d",
-  "title": "Mistral AI emprunte 229 M€ pour étendre ses capacités de calcul aux Ulis",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-etendre-ses-capacites-de-calcul-aux-ulis",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-15T09:47:36+00:00",
-  "excerpt": "Mistral AI a obtenu un financement bancaire de 229 M€ pour développer ses infrastructures de calcul aux Ulis, dans l'Essonne. Soutenue par six établissements financiers et garantie en partie par l'État français, l'opération doit permettre au spécialiste de l'IA générative de renforcer ses capacités de calcul sur le territoire national."
- },
- {
-  "id": "4c62060054cd",
-  "title": "De la parole aux actes : ChatGPT pilote désormais votre Mac à la voix, en temps réel",
-  "url": "https://www.01net.com/actualites/de-la-parole-aux-actes-chatgpt-pilote-desormais-votre-mac-a-la-voix-en-temps-reel.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-15T08:46:47+00:00",
-  "excerpt": "OpenAI lance Skydive, une nouvelle fonctionnalité de l'application ChatGPT pour Mac. L'assistant voit votre écran en direct, puis clique, tape et navigue dans vos applications pendant que vous lui parlez. En France et en Belgique, seuls les comptes Business Premium y ont accès pour l'instant."
  }
 ]
