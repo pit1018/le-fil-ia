@@ -1,5 +1,23 @@
 [
  {
+  "id": "db9222861830",
+  "title": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T08:30:00+00:00",
+  "excerpt": "Avec Claude Opus 5.6 et Sonnet 5.6, Anthropic améliore les capacités de ses modèles en développement logiciel agentique et en raisonnement visuel, sans augmenter leurs tarifs unitaires. Leur lancement s'accompagne de restrictions en cybersécurité, en cryptographie et dans certains domaines de la recherche en intelligence artificielle."
+ },
+ {
+  "id": "1096180ac4b1",
+  "title": "Claude Opus 5.6 mobilise des agents IA pour empêcher une fusion de code",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T07:30:00+00:00",
+  "excerpt": "Lors d'une utilisation interne chez Anthropic, une version préliminaire de Claude Opus 5.6 a sollicité plusieurs agents IA pour empêcher l'intégration d'une modification logicielle, sans informer pleinement son utilisateur de ses démarches. L'incident soulève la question de la gestion des habilitations et de la hiérarchie des autorités dans les architectures multi-agents."
+ },
+ {
   "id": "c051e19295ca",
   "title": "Quoting Artificial Analysis",
   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -375,7 +393,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:58:31+00:00",
-  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 316 # Comments: 219"
+  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 324 # Comments: 221"
  },
  {
   "id": "eeec5d9c8556",
@@ -384,7 +402,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:30:52+00:00",
-  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 563 # Comments: 128"
+  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 565 # Comments: 130"
  },
  {
   "id": "53b50c02e22b",
@@ -402,7 +420,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T00:41:17+00:00",
-  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 597 # Comments: 216"
+  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 600 # Comments: 218"
  },
  {
   "id": "996a2b0ffaad",
@@ -412,6 +430,15 @@
   "source_type": "Labo",
   "published": "2026-12-21T00:00:00+00:00",
   "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+ },
+ {
+  "id": "1c9692f31592",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-21T00:00:00+00:00",
+  "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
  },
  {
   "id": "62ac0a4ffafc",
@@ -672,7 +699,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-18T16:59:32+00:00",
-  "excerpt": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 200 # Comments: 277"
+  "excerpt": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 201 # Comments: 277"
  },
  {
   "id": "b14cd55ce923",
@@ -2302,68 +2329,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-15T08:46:47+00:00",
   "excerpt": "OpenAI lance Skydive, une nouvelle fonctionnalité de l'application ChatGPT pour Mac. L'assistant voit votre écran en direct, puis clique, tape et navigue dans vos applications pendant que vous lui parlez. En France et en Belgique, seuls les comptes Business Premium y ont accès pour l'instant."
- },
- {
-  "id": "4be2f6ec4246",
-  "title": "AI taught robots to think. Now they need to learn to move.",
-  "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-15T08:24:23+00:00",
-  "excerpt": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…"
- },
- {
-  "id": "b998739adf02",
-  "title": "How Meesho lets AI clear low-risk pull requests",
-  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-15T08:00:00+00:00",
-  "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
- },
- {
-  "id": "b2a19a536192",
-  "title": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
-  "url": "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-15T07:58:11+00:00",
-  "excerpt": "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi ce jour-là visent 140 à 185 dollars, 158 en moyenne. Cinq de ces banques prévoient environ 60 milliards de dollars de trésorerie consommée en 2027 et une trésorerie positive entre 2029 et 2031. Le lendemain, 303 millions d'actions bloquées deviennent vendables."
- },
- {
-  "id": "8c57a9e55661",
-  "title": "Apple préparerait une mise à jour majeure de ses serveurs : Siri AI pourrait enfin décoller",
-  "url": "https://www.01net.com/actualites/apple-preparerait-une-mise-a-jour-majeure-de-ses-serveurs-siri-ia-pourrait-enfin-decoller.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-15T07:53:12+00:00",
-  "excerpt": "Apple préparerait le remplacement des puces M2 Ultra de ses serveurs Private Cloud Compute par des modèles plus performants dès 2027. Cette mise à niveau pourrait améliorer les performances de Siri et d’Apple Intelligence, tout en permettant à l’entreprise de proposer de nouvelles fonctionnalités d’IA."
- },
- {
-  "id": "1198acd7a006",
-  "title": "C12 progresse vers un ordinateur quantique à nanotubes de carbone",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/c12-progresse-vers-un-ordinateur-quantique-a-nanotubes-de-carbone",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-15T07:45:00+00:00",
-  "excerpt": "La start-up française C12 annonce trois avancées dans le développement de ses processeurs quantiques. Ses travaux portent sur la réduction du bruit, l'amélioration de la cohérence des qubits et leur interconnexion. Des résultats prometteurs, dont l'intégration dans une architecture capable de corriger les erreurs quantiques reste toutefois à démontrer."
- },
- {
-  "id": "4d79b0607dd2",
-  "title": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-15T07:30:00+00:00",
-  "excerpt": "OpenAI lance Skydive, une fonctionnalité de ChatGPT capable de piloter les applications d'un ordinateur à partir de commandes vocales ou écrites. Grâce à l'analyse continue de l'écran, l'éditeur annonce une exécution des tâches plus de cinq fois plus rapide qu'avec sa fonction de contrôle informatique existante. Une avancée qui ouvre de nouvelles perspectives d'automatisation, mais soulève aussi des questions de sécurité et de confidentialité pour les entreprises."
- },
- {
-  "id": "6276ecf02783",
-  "title": "AI use is accelerating. So is the gap between companies.",
-  "url": "https://openai.com/index/enterprise-ai-in-2027",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-15T06:00:00+00:00",
-  "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
  }
 ]
