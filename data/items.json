@@ -1,5 +1,122 @@
 [
  {
+  "id": "c051e19295ca",
+  "title": "Quoting Artificial Analysis",
+  "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-21T23:59:32+00:00",
+  "excerpt": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms"
+ },
+ {
+  "id": "8afd950883a7",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-21T23:47:39+00:00",
+  "excerpt": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multiplie"
+ },
+ {
+  "id": "73718ec6f837",
+  "title": "Nvidia scandal propels Congress to crack down on chip exports",
+  "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-21T23:05:26+00:00",
+  "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]"
+ },
+ {
+  "id": "70e02b673f88",
+  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+  "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-21T21:55:48+00:00",
+  "excerpt": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+ },
+ {
+  "id": "937f66906ced",
+  "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+  "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-21T21:44:38+00:00",
+  "excerpt": "Developers are turning free data export into shareable cards."
+ },
+ {
+  "id": "3dba3987313e",
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-21T21:35:40+00:00",
+  "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+ },
+ {
+  "id": "9dc6c01753d5",
+  "title": "When AI can outthink us, what still makes humans special?",
+  "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-21T21:08:03+00:00",
+  "excerpt": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
+ },
+ {
+  "id": "60c0e7ed2f24",
+  "title": "Anthropic debuts new models with controversial restrictions on AI research",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-21T20:35:21+00:00",
+  "excerpt": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]"
+ },
+ {
+  "id": "e2064b9c76cf",
+  "title": "Robots build solar farms as US solar power growth faces labor shortage",
+  "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-21T20:29:59+00:00",
+  "excerpt": "One robot can install 600 solar panels per day in tandem with a human coworker."
+ },
+ {
+  "id": "b0e7b232a28f",
+  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+  "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-21T20:14:47+00:00",
+  "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+ },
+ {
+  "id": "c42d35410246",
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-21T19:51:07+00:00",
+  "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]"
+ },
+ {
+  "id": "03f0f5320e88",
+  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-21T19:30:00+00:00",
+  "excerpt": "Pricing will remain the same for both models."
+ },
+ {
+  "id": "5d589a2e6ed1",
+  "title": "Why biologists sense an AI reckoning ahead",
+  "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-21T19:26:41+00:00",
+  "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…"
+ },
+ {
   "id": "26f65af84593",
   "title": "Another AI employee leaves Google over frontier pacing concerns",
   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
@@ -46,21 +163,30 @@
  },
  {
   "id": "24f7cebdd11c",
-  "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+  "title": "Earendil releases Pi Roam, an open source agentic operating system",
   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-21T17:00:00+00:00",
-  "excerpt": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system."
+  "excerpt": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
  },
  {
   "id": "9ba978cd7e71",
-  "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+  "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-21T16:42:11+00:00",
   "excerpt": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+ },
+ {
+  "id": "7bf8937b38a7",
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-21T16:00:00+00:00",
+  "excerpt": ""
  },
  {
   "id": "23b276cf510c",
@@ -114,7 +240,7 @@
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-21T14:52:36+00:00",
-  "excerpt": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
+  "excerpt": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
  },
  {
   "id": "78d6f1260323",
@@ -127,7 +253,7 @@
  },
  {
   "id": "e83611b2fea1",
-  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
   "source": "TechCrunch",
   "source_type": "Presse",
@@ -142,15 +268,6 @@
   "source_type": "Labo",
   "published": "2026-12-21T14:00:00+00:00",
   "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
- },
- {
-  "id": "c42d35410246",
-  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-21T13:40:01+00:00",
-  "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]"
  },
  {
   "id": "305e0e084d57",
@@ -258,7 +375,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:58:31+00:00",
-  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 306 # Comments: 210"
+  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 316 # Comments: 219"
  },
  {
   "id": "eeec5d9c8556",
@@ -267,7 +384,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:30:52+00:00",
-  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 557 # Comments: 127"
+  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 563 # Comments: 128"
  },
  {
   "id": "53b50c02e22b",
@@ -285,7 +402,16 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T00:41:17+00:00",
-  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 588 # Comments: 217"
+  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 597 # Comments: 216"
+ },
+ {
+  "id": "996a2b0ffaad",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-21T00:00:00+00:00",
+  "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
  },
  {
   "id": "62ac0a4ffafc",
@@ -384,7 +510,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T21:29:21+00:00",
-  "excerpt": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 288 # Comments: 64"
+  "excerpt": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 289 # Comments: 65"
  },
  {
   "id": "ec58ed4a7e9c",
@@ -420,7 +546,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T01:45:19+00:00",
-  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 821 # Comments: 824"
+  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 826 # Comments: 826"
  },
  {
   "id": "2cdcfbd5f187",
@@ -546,7 +672,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-18T16:59:32+00:00",
-  "excerpt": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 200 # Comments: 275"
+  "excerpt": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 200 # Comments: 277"
  },
  {
   "id": "b14cd55ce923",
@@ -1464,7 +1590,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-16T16:23:17+00:00",
-  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 631 # Comments: 273"
+  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 633 # Comments: 273"
  },
  {
   "id": "bc9e82c2ed0c",
@@ -2239,113 +2365,5 @@
   "source_type": "Labo",
   "published": "2026-12-15T06:00:00+00:00",
   "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
- },
- {
-  "id": "aa83af113eb3",
-  "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-  "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T00:46:47+00:00",
-  "excerpt": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
- },
- {
-  "id": "a914997cff1f",
-  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-  "url": "https://huggingface.co/blog/phonon-small",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-15T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "1c1029e3ac6a",
-  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-  "url": "https://huggingface.co/blog/diffusersjs",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-15T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "028845f08757",
-  "title": "Quoting Sarah Drasner",
-  "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-14T23:01:10+00:00",
-  "excerpt": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly"
- },
- {
-  "id": "6d941193a2c2",
-  "title": "sqlite-utils 4.4",
-  "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-14T22:41:58+00:00",
-  "excerpt": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes"
- },
- {
-  "id": "91f25bb73689",
-  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-  "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-14T21:49:44+00:00",
-  "excerpt": ""
- },
- {
-  "id": "c4d283eb6713",
-  "title": "AI fan films have none of their low-budget predecessors’ human charm",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-14T20:44:15+00:00",
-  "excerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]"
- },
- {
-  "id": "84ba1eb00f30",
-  "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-  "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-14T20:41:52+00:00",
-  "excerpt": "Perplexity's pivot to enterprise AI is working."
- },
- {
-  "id": "596894ac2d3e",
-  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-  "url": "https://openai.com/index/norad-tracks-santa-2026",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-14T20:00:00+00:00",
-  "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
- },
- {
-  "id": "dd0a1ccf9ed9",
-  "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-  "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-14T19:38:11+00:00",
-  "excerpt": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
- },
- {
-  "id": "a88f38f77d6d",
-  "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-14T19:34:24+00:00",
-  "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]"
- },
- {
-  "id": "91f91bd975c7",
-  "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-  "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-14T19:32:28+00:00",
-  "excerpt": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
  }
 ]

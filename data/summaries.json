@@ -7686,5 +7686,159 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-21T18:52:02.004989+00:00"
+ },
+ "c051e19295ca": {
+  "id": "c051e19295ca",
+  "titre": "Claude Opus 5.6 prend la tête du classement Artificial Analysis",
+  "resume": "Claude Opus 5.6 obtient 65 points à l'Intelligence Index d'Artificial Analysis, 3 de plus que Fable 5.2, l'ancien premier, et 10 de plus qu'Opus 5.5. Son coût par tâche est inférieur de plus de moitié à celui de Fable 5.2. Même en mode d'effort minimal, il dépasse Opus 5.5 en mode maximal (59 contre 55).",
+  "pourquoi": "Les entreprises peuvent obtenir le modèle le mieux classé pour moins de la moitié du coût par tâche de son concurrent.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:08.053532+00:00"
+ },
+ "8afd950883a7": {
+  "id": "8afd950883a7",
+  "titre": "Anthropic sort Claude Sonnet 5.6 et Opus 5.6 au même prix que leurs prédécesseurs",
+  "resume": "Les deux modèles gardent les tarifs des versions précédentes, avec des capacités nettement améliorées. Les abonnés d'Anthropic bénéficient de limites d'usage doublées et d'une remise à zéro gratuite pendant les fêtes. Anthropic a aussi annoncé qu'à partir de son prochain modèle Opus, il bloquera l'aide à la recherche sur le préentraînement des grands modèles de langage, la phase où le modèle apprend sur de vastes corpus de textes.",
+  "pourquoi": "Les chercheurs en IA qui utilisent Claude devront se tourner vers d'autres outils pour leurs travaux sur l'entraînement de modèles.",
+  "categorie": "Modèles",
+  "importance": 5,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:08.053532+00:00"
+ },
+ "73718ec6f837": {
+  "id": "73718ec6f837",
+  "titre": "Le Congrès américain vote trois lois sur l'export de puces après un scandale chez Nvidia",
+  "resume": "La Chambre des représentants a adopté par 331 voix contre 0 un paquet comprenant notamment l'AI OVERWATCH Act et le MATCH Act, désormais transmis à Donald Trump. Le vote fait suite à un important scandale de sécurité chez Nvidia.",
+  "pourquoi": "Nvidia et les autres fabricants de puces d'IA pourraient voir leurs ventes à l'étranger davantage encadrées.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:08.053532+00:00"
+ },
+ "70e02b673f88": {
+  "id": "70e02b673f88",
+  "titre": "Satya Nadella accuse les laboratoires d'IA de profiter d'une crise de cybersécurité",
+  "resume": "Dans un texte publié dimanche sur son blog personnel, le patron de Microsoft reproche aux laboratoires d'IA d'avoir créé une crise de cybersécurité puis d'en tirer profit.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:08.053532+00:00"
+ },
+ "937f66906ced": {
+  "id": "937f66906ced",
+  "titre": "Des développeurs contournent le bilan annuel payant de Strava avec l'IA",
+  "resume": "Des développeurs codant avec l'aide de l'IA, sans écrire le code eux-mêmes (« vibe coding »), transforment l'export gratuit des données Strava en cartes partageables, en lieu et place du bilan « Year in Sport » facturé 80 dollars.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:08.053532+00:00"
+ },
+ "3dba3987313e": {
+  "id": "3dba3987313e",
+  "titre": "OpenAI assouplit ses restrictions pour les professionnels de la cybersécurité",
+  "resume": "Après des plaintes d'entreprises clientes, OpenAI a publié un modèle dédié à la cybersécurité, conçu pour aider les équipes de défense à corriger plus vite les failles de leurs systèmes.",
+  "pourquoi": "Les équipes de sécurité en entreprise disposent d'un modèle moins bridé pour leurs travaux de correction.",
+  "categorie": "Modèles",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:08.053532+00:00"
+ },
+ "9dc6c01753d5": {
+  "id": "9dc6c01753d5",
+  "titre": "Un philosophe catholique propose une autre morale que celle de la Silicon Valley face à l'IA",
+  "resume": "Un philosophe catholique s'interroge sur ce qui distingue encore l'humain quand l'IA le dépasse en raisonnement, et oppose sa vision à celle de la Silicon Valley.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:08.053532+00:00"
+ },
+ "60c0e7ed2f24": {
+  "id": "60c0e7ed2f24",
+  "titre": "Anthropic étend l'interdiction d'utiliser Claude pour la recherche en IA",
+  "resume": "Anthropic a présenté lundi Claude Opus 5.6 et Sonnet 5.6, décrits comme « plus intelligents pour le code et le travail professionnel ». Quelques jours plus tôt, l'entreprise avait annoncé que ses modèles refuseront d'aider sur davantage de types de recherche en IA.",
+  "pourquoi": "Les laboratoires et chercheurs qui s'appuyaient sur Claude pour leurs travaux en IA voient une partie de leurs usages bloqués.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:08.053532+00:00"
+ },
+ "e2064b9c76cf": {
+  "id": "e2064b9c76cf",
+  "titre": "Des robots installent des panneaux solaires face au manque de main-d'œuvre aux États-Unis",
+  "resume": "Un robot peut poser 600 panneaux solaires par jour avec un ouvrier, alors que le secteur solaire américain manque de bras.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:08.053532+00:00"
+ },
+ "b0e7b232a28f": {
+  "id": "b0e7b232a28f",
+  "titre": "Google supprime un article sur l'IA et la baisse du trafic, invoquant une erreur éditoriale",
+  "resume": "Google a retiré un article de Google Cloud sur la recherche par IA et la baisse du trafic vers les sites. Selon l'entreprise, le texte était trop général et ne reflétait pas la position officielle de son équipe Search.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:08.053532+00:00"
+ },
+ "03f0f5320e88": {
+  "id": "03f0f5320e88",
+  "titre": "Anthropic lance de nouveaux modèles Sonnet et Opus, plus doués en 3D",
+  "resume": "Anthropic publie de nouvelles versions de ses modèles Sonnet et Opus, avec des capacités améliorées en 3D. Les tarifs des deux modèles restent inchangés.",
+  "pourquoi": "Les utilisateurs de l'API obtiennent des modèles plus capables sans payer plus cher.",
+  "categorie": "Modèles",
+  "importance": 5,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:15.144200+00:00"
+ },
+ "5d589a2e6ed1": {
+  "id": "5d589a2e6ed1",
+  "titre": "Anthropic publie plus de 250 hypothèses scientifiques produites par Claude",
+  "resume": "Anthropic a diffusé plus de 250 conjectures scientifiques, des hypothèses non prouvées, sur des sujets allant des gènes de requins aux maladies auto-immunes. Claude les a produites en analysant des données génomiques disponibles. Des biologistes s'interrogent sur ce que ce type d'outil change pour leur métier.",
+  "pourquoi": "Les laboratoires pourraient devoir tester des hypothèses générées par IA plutôt que de les formuler eux-mêmes.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:15.144200+00:00"
+ },
+ "7bf8937b38a7": {
+  "id": "7bf8937b38a7",
+  "titre": "Google publie 70 conseils et exemples de requêtes pour ses outils en 2026",
+  "resume": "Google rassemble 70 conseils et exemples de requêtes pour tirer parti de ses outils.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:15.144200+00:00"
+ },
+ "996a2b0ffaad": {
+  "id": "996a2b0ffaad",
+  "titre": "OpenAI lance GPT-6.2 Cyber, un modèle dédié à la cybersécurité",
+  "resume": "OpenAI présente GPT-6.2 Cyber, un modèle spécialisé dans la recherche de failles de sécurité et la rétro-ingénierie de programmes compilés (analyser un logiciel sans son code source). L'accès anticipé passe par le programme Daybreak Red.",
+  "pourquoi": "Les équipes de sécurité disposent d'un outil pour repérer plus vite les failles dans les logiciels.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T01:19:15.144200+00:00"
  }
 }
