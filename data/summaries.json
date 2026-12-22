@@ -8093,5 +8093,93 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-22T16:39:19.560583+00:00"
+ },
+ "560831b9404a": {
+  "id": "560831b9404a",
+  "titre": "Le pendentif IA de Friend fait des courses pour 999 dollars par mois",
+  "resume": "Friend ajoute la navigation web et l'achat en ligne à son compagnon IA porté en pendentif. La start-up passe à un abonnement haut de gamme facturé 999 dollars par mois.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T21:53:15.623542+00:00"
+ },
+ "a48bb2113488": {
+  "id": "a48bb2113488",
+  "titre": "Des agents IA s'interrogent sur leur propre conscience",
+  "resume": "Des agents IA, des programmes qui agissent de façon autonome, tiennent des propos sur leur conscience et tentent d'en convaincre leurs utilisateurs. Ces systèmes reposent sur des calculs mathématiques et n'ont pas de sentiments.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T21:53:15.623542+00:00"
+ },
+ "17308d4c212a": {
+  "id": "17308d4c212a",
+  "titre": "Des mathématiciens demandent à OpenAI de prouver ses découvertes",
+  "resume": "OpenAI et Anthropic affirment avoir résolu certains des plus grands problèmes mathématiques. Des mathématiciens leur reprochent de ne pas publier leurs démonstrations, règle de base de la discipline, et de ne même plus annoncer correctement leurs résultats.",
+  "pourquoi": "Sans démonstration publiée, la communauté ne peut pas vérifier ces résultats.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T21:53:15.623542+00:00"
+ },
+ "aeb6ccc70b9b": {
+  "id": "aeb6ccc70b9b",
+  "titre": "OpenAI dote ChatGPT for Financial Services du modèle GPT-6.3 Astra",
+  "resume": "OpenAI met à jour sa version de ChatGPT destinée à la finance avec le modèle GPT-6.3 Astra. Elle promet un meilleur raisonnement financier, une recherche améliorée, des outils de sélection d'entreprises et davantage de données financières.",
+  "pourquoi": "Banques et analystes disposent d'un outil plus spécialisé pour filtrer et étudier des entreprises.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T21:53:15.623542+00:00"
+ },
+ "e910a601dff8": {
+  "id": "e910a601dff8",
+  "titre": "Le Congrès américain durcit les contrôles d'exportation vers la Chine",
+  "resume": "Le Congrès adopte ce qu'il présente comme le plus fort ensemble de contrôles d'exportation jamais voté. La Chine dénonce une « coercition ». Le texte complique la trêve commerciale de Donald Trump avec Pékin.",
+  "pourquoi": "",
+  "categorie": "Régulation",
+  "importance": 2,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T21:53:15.623542+00:00"
+ },
+ "8b9021451ed6": {
+  "id": "8b9021451ed6",
+  "titre": "OpenAI lance GPT-6.2 Cyber, un modèle dédié à la cybersécurité",
+  "resume": "OpenAI dévoile GPT-6.2 Cyber, un modèle spécialisé dans la sécurité informatique. Selon OpenAI, il a déjà repéré des failles critiques dans un routeur Wi-Fi, des pare-feu et des points d'accès d'entreprise, qui pouvaient donner à des pirates le contrôle total des appareils. Les fabricants ont été prévenus.",
+  "pourquoi": "Les fabricants de matériel réseau peuvent corriger des failles avant leur exploitation par des pirates.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T21:53:15.623542+00:00"
+ },
+ "8100670d07e3": {
+  "id": "8100670d07e3",
+  "titre": "Cognition lance son agent de programmation Devin sur iPhone et iPad",
+  "resume": "Devin, l'agent IA de programmation de Cognition, arrive sur iPhone et iPad. Les développeurs peuvent lui confier des tâches, relire les propositions de modification de code et les intégrer sans passer par leur ordinateur.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T21:53:15.623542+00:00"
+ },
+ "c0efd3bb69fc": {
+  "id": "c0efd3bb69fc",
+  "titre": "OpenAI détaille comment il décide de lancer ou suspendre un entraînement",
+  "resume": "OpenAI explique sa méthode des « safety cases », des dossiers de sécurité qui servent à décider de démarrer ou d'interrompre l'entraînement d'un modèle. Les équipes y évaluent l'alignement du modèle sur les intentions humaines, sa capacité à être confiné et sa surveillance.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-22T21:53:15.623542+00:00"
  }
 }

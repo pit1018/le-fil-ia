@@ -1,5 +1,86 @@
 [
  {
+  "id": "560831b9404a",
+  "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+  "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-22T21:13:30+00:00",
+  "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+ },
+ {
+  "id": "a48bb2113488",
+  "title": "AI agents are asking questions about their consciousness",
+  "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-22T20:43:51+00:00",
+  "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+ },
+ {
+  "id": "17308d4c212a",
+  "title": "Mathematicians challenge OpenAI to show its receipts",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-22T19:54:24+00:00",
+  "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]"
+ },
+ {
+  "id": "aeb6ccc70b9b",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-22T19:00:00+00:00",
+  "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+ },
+ {
+  "id": "4f1781f0ccba",
+  "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+  "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-22T17:33:24+00:00",
+  "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]"
+ },
+ {
+  "id": "e910a601dff8",
+  "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+  "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-22T17:20:26+00:00",
+  "excerpt": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
+ },
+ {
+  "id": "8b9021451ed6",
+  "title": "La nouvelle IA d’OpenAI vient de débusquer une montagne de failles critiques",
+  "url": "https://www.01net.com/actualites/la-nouvelle-ia-dopenai-vient-de-debusquer-une-montagne-de-failles-critiques.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-22T17:04:25+00:00",
+  "excerpt": "OpenAI dévoile GPT-6.2 Cyber, une toute nouvelle IA spécialisée dans la cybersécurité. Selon la start-up de Sam Altman, le modèle a déjà repéré des failles critiques dans un routeur Wi-Fi, des pare-feu et des points d'accès d'entreprise. Ces vulnérabilités étaient susceptibles d'offrir à des pirates le contrôle total des appareils. Les fabricants concernés ont été prévenus."
+ },
+ {
+  "id": "8100670d07e3",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-22T16:41:50+00:00",
+  "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+ },
+ {
+  "id": "5ac4b853eee3",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-22T15:58:09+00:00",
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1075 # Comments: 220"
+ },
+ {
   "id": "f3895e62a6bb",
   "title": "Embedding-free topic discovery in Google Shopping",
   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
@@ -42,7 +123,7 @@
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-22T15:00:00+00:00",
-  "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption."
+  "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
  },
  {
   "id": "9d75f2b1fcd9",
@@ -63,15 +144,6 @@
   "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent."
  },
  {
-  "id": "4f1781f0ccba",
-  "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-  "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-22T13:41:39+00:00",
-  "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]"
- },
- {
   "id": "5ea2b5edf09c",
   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
@@ -81,15 +153,6 @@
   "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
  },
  {
-  "id": "5ac4b853eee3",
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "url": "https://mistral.ai/news/mistral-discovery/",
-  "source": "Mistral AI",
-  "source_type": "Labo",
-  "published": "2026-12-22T12:00:42+00:00",
-  "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
- },
- {
   "id": "112b9ca73b68",
   "title": "Muse franchit un cap : votre assistant IA va pouvoir travailler avec ceux de vos proches",
   "url": "https://www.01net.com/actualites/muse-franchit-un-cap-votre-assistant-ia-va-pouvoir-travailler-avec-ceux-de-vos-proches.html",
@@ -97,6 +160,15 @@
   "source_type": "Presse FR",
   "published": "2026-12-22T12:00:10+00:00",
   "excerpt": "Meta a présenté une nouvelle fonction pour ses agents IA, baptisée Muse Network. Elle permet à votre agent Muse de travailler avec ceux de vos proches. Cette fonction doit permettre de travailler et de s'organiser à plusieurs, sans devoir communiquer à plusieurs."
+ },
+ {
+  "id": "c0efd3bb69fc",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-22T12:00:00+00:00",
+  "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
  },
  {
   "id": "57e0a779529a",
@@ -150,7 +222,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T09:36:14+00:00",
-  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 981 # Comments: 430"
+  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1224 # Comments: 537"
  },
  {
   "id": "56f9a7ada6ee",
@@ -573,7 +645,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:58:31+00:00",
-  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 338 # Comments: 221"
+  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 342 # Comments: 222"
  },
  {
   "id": "eeec5d9c8556",
@@ -582,7 +654,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:30:52+00:00",
-  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 566 # Comments: 131"
+  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 568 # Comments: 134"
  },
  {
   "id": "53b50c02e22b",
@@ -600,7 +672,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T00:41:17+00:00",
-  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 603 # Comments: 219"
+  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 605 # Comments: 221"
  },
  {
   "id": "996a2b0ffaad",
@@ -717,7 +789,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T21:29:21+00:00",
-  "excerpt": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 289 # Comments: 65"
+  "excerpt": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 290 # Comments: 65"
  },
  {
   "id": "ec58ed4a7e9c",
@@ -753,7 +825,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T01:45:19+00:00",
-  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 826 # Comments: 827"
+  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 827 # Comments: 828"
  },
  {
   "id": "2cdcfbd5f187",
@@ -879,7 +951,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-18T16:59:32+00:00",
-  "excerpt": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 201 # Comments: 277"
+  "excerpt": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 201 # Comments: 278"
  },
  {
   "id": "b14cd55ce923",
@@ -2167,176 +2239,5 @@
   "source_type": "Communauté",
   "published": "2026-12-15T21:57:34+00:00",
   "excerpt": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 416 # Comments: 466"
- },
- {
-  "id": "43f118581d7a",
-  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-  "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T21:34:10+00:00",
-  "excerpt": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
- },
- {
-  "id": "c47799078b66",
-  "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-  "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-  "source": "Google Research",
-  "source_type": "Labo",
-  "published": "2026-12-15T20:59:00+00:00",
-  "excerpt": "Algorithms & Theory"
- },
- {
-  "id": "14dc9c220960",
-  "title": "A new kind of cyberattack is targeting coding agents",
-  "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T20:49:47+00:00",
-  "excerpt": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
- },
- {
-  "id": "4afa42db7b1f",
-  "title": "AI is getting smarter — and better at hiding what it’s up to",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-15T20:43:30+00:00",
-  "excerpt": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]"
- },
- {
-  "id": "5525b8f1937c",
-  "title": "Will a cuter robot get physical AI into homes faster?",
-  "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T20:28:45+00:00",
-  "excerpt": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
- },
- {
-  "id": "3765540da7d1",
-  "title": "Muse AI now has a Windows app",
-  "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-15T20:23:29+00:00",
-  "excerpt": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]"
- },
- {
-  "id": "98c6b87180fc",
-  "title": "AI agents are running into a busywork problem",
-  "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T19:48:51+00:00",
-  "excerpt": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
- },
- {
-  "id": "901a18ca3a60",
-  "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-  "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-15T18:49:20+00:00",
-  "excerpt": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers."
- },
- {
-  "id": "797e8d8a0662",
-  "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-15T18:17:00+00:00",
-  "excerpt": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]"
- },
- {
-  "id": "c89a305ded37",
-  "title": "Lyria 4: Evolving music generation into co-production",
-  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-  "source": "Google DeepMind",
-  "source_type": "Labo",
-  "published": "2026-12-15T18:01:30+00:00",
-  "excerpt": ""
- },
- {
-  "id": "0eed3d618a97",
-  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-15T18:00:53+00:00",
-  "excerpt": ""
- },
- {
-  "id": "a7813bcbc115",
-  "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-  "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-15T18:00:31+00:00",
-  "excerpt": "The DeepMind team believes Lyria 4 can be an element of your creative expression."
- },
- {
-  "id": "3234257a61f6",
-  "title": "The judgement bubble",
-  "url": "https://openai.com/index/the-judgement-bubble",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-15T18:00:00+00:00",
-  "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
- },
- {
-  "id": "4474ad40f155",
-  "title": "Dynamic Weird Machine Programming",
-  "url": "https://openai.com/index/dynamic-weird-machine-programming",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-15T18:00:00+00:00",
-  "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
- },
- {
-  "id": "cfa097ca476c",
-  "title": "A more helpful creative agent in Google Flow",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-15T18:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "c082269cff0e",
-  "title": "How Gemini 4 is helping scientists accelerate their research",
-  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-  "source": "Google DeepMind",
-  "source_type": "Labo",
-  "published": "2026-12-15T17:53:30+00:00",
-  "excerpt": ""
- },
- {
-  "id": "4655025a1918",
-  "title": "How Gemini 4 is helping scientists accelerate their research",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-15T17:30:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "9bb553753ded",
-  "title": "« J’ai perdu confiance » : un ingénieur de Google démissionne et alerte sur l’IA",
-  "url": "https://www.01net.com/actualites/jai-perdu-confiance-un-ingenieur-de-google-demissionne-et-alerte-sur-lia.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-15T17:00:59+00:00",
-  "excerpt": "Quatorze ans chez Google, presque tous passés sur Google Traduction, et une lettre ouverte pour solde de tout compte. Jeff Klingner accuse son ex-employeur d'avoir renié sa promesse de 2018 sur les armes autonomes."
- },
- {
-  "id": "a06404bd8c75",
-  "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-15T16:46:04+00:00",
-  "excerpt": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]"
  }
 ]
