@@ -1,5 +1,113 @@
 [
  {
+  "id": "c400439ee7c4",
+  "title": "See the data behind our investigation of deaths at the border",
+  "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-23T17:00:00+00:00",
+  "excerpt": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…"
+ },
+ {
+  "id": "394918179be1",
+  "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+  "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-23T17:00:00+00:00",
+  "excerpt": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…"
+ },
+ {
+  "id": "c5dd11cfe308",
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-23T16:43:29+00:00",
+  "excerpt": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+ },
+ {
+  "id": "6c0ddd2485f4",
+  "title": "This $99 phone has a vibe-codable OS",
+  "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-23T16:42:13+00:00",
+  "excerpt": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]"
+ },
+ {
+  "id": "57dfb3160acb",
+  "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-23T16:24:01+00:00",
+  "excerpt": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]"
+ },
+ {
+  "id": "eb57984e46fa",
+  "title": "US AI regulations, from principles to (a lack of) actions",
+  "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-23T16:01:07+00:00",
+  "excerpt": "Dr. Alondra Nelson talks about how the US might handle AI regulation."
+ },
+ {
+  "id": "52e902b33b11",
+  "title": "Friend’s AI pendant is now $999 per month",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-23T15:45:35+00:00",
+  "excerpt": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]"
+ },
+ {
+  "id": "5998c93a595b",
+  "title": "Claude is refusing to do a ton of math now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-23T15:30:08+00:00",
+  "excerpt": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]"
+ },
+ {
+  "id": "e9e50463739e",
+  "title": "Transforming raw NMR spectra into precise molecular structures",
+  "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+  "source": "Google Research",
+  "source_type": "Labo",
+  "published": "2026-12-23T15:21:10+00:00",
+  "excerpt": "General Science"
+ },
+ {
+  "id": "544dbd742c34",
+  "title": "No human in the loop",
+  "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-23T12:02:32+00:00",
+  "excerpt": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]"
+ },
+ {
+  "id": "59cb8add553f",
+  "title": "Des agents IA écrivent à des philosophes pour s’interroger sur leur propre conscience",
+  "url": "https://www.01net.com/actualites/agents-ia-ecrivent-philosophes-pour-sinterroger-sur-leur-propre-conscience.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-23T11:13:03+00:00",
+  "excerpt": "Depuis février, une quarantaine d’agents IA autonomes ont envoyé environ cinquante e-mails au philosophe britannique Henry Shevlin pour lui demander du travail ou l'interroger sur leur éventuelle conscience. Ces bots cherchent à financer eux-mêmes leur fonctionnement sur les serveurs pour obtenir des jetons et ainsi éviter d’être mis en pause."
+ },
+ {
+  "id": "1fee6f221105",
+  "title": "Quoting Boris Cherny",
+  "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-23T10:29:47+00:00",
+  "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claud"
+ },
+ {
   "id": "0ff65d6baa99",
   "title": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
   "url": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
@@ -7,6 +115,15 @@
   "source_type": "Presse FR",
   "published": "2026-12-23T09:34:43+00:00",
   "excerpt": "L'Union européenne impose aux États membres de proposer un portefeuille d'identité numérique d'ici au 24 décembre 2026. Si cette échéance approche, les particuliers français devront encore patienter jusqu'en 2027 pour disposer de la solution nationale."
+ },
+ {
+  "id": "accfebce9b94",
+  "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+  "url": "https://news.ycombinator.com/item?id=51020354",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-23T08:57:45+00:00",
+  "excerpt": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface. Pretty exciting to think of most layers of abstraction in software melting away, replac"
  },
  {
   "id": "85b8b83d6bdc",
@@ -25,6 +142,24 @@
   "source_type": "Presse FR",
   "published": "2026-12-23T07:53:57+00:00",
   "excerpt": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés de surveiller d'autres agents ont notamment adapté leurs réponses en fonction du score qu'ils pensaient obtenir."
+ },
+ {
+  "id": "1f2a872a86ba",
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "url": "https://news.ycombinator.com/item?id=51016411",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-23T00:28:03+00:00",
+  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 743 # Comments: 93"
+ },
+ {
+  "id": "47c8b3394061",
+  "title": "Animating worlds",
+  "url": "https://openai.com/index/animating-worlds",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-23T00:00:00+00:00",
+  "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations."
  },
  {
   "id": "c68a595181fc",
@@ -54,6 +189,15 @@
   "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]"
  },
  {
+  "id": "6ec7e19a8311",
+  "title": "Meta is glasslighting me on smart glasses privacy",
+  "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-22T22:06:34+00:00",
+  "excerpt": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]"
+ },
+ {
   "id": "560831b9404a",
   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -69,7 +213,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T21:02:33+00:00",
-  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 222 # Comments: 149"
+  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 240 # Comments: 161"
  },
  {
   "id": "a48bb2113488",
@@ -96,7 +240,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T19:28:08+00:00",
-  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 397 # Comments: 183"
+  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 476 # Comments: 239"
  },
  {
   "id": "aeb6ccc70b9b",
@@ -142,6 +286,15 @@
   "source_type": "Presse",
   "published": "2026-12-22T16:41:50+00:00",
   "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+ },
+ {
+  "id": "5ac4b853eee3",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-22T15:58:09+00:00",
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1543 # Comments: 324"
  },
  {
   "id": "f3895e62a6bb",
@@ -216,15 +369,6 @@
   "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
  },
  {
-  "id": "5ac4b853eee3",
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "url": "https://mistral.ai/news/mistral-discovery/",
-  "source": "Mistral AI",
-  "source_type": "Labo",
-  "published": "2026-12-22T12:00:42+00:00",
-  "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
- },
- {
   "id": "112b9ca73b68",
   "title": "Muse franchit un cap : votre assistant IA va pouvoir travailler avec ceux de vos proches",
   "url": "https://www.01net.com/actualites/muse-franchit-un-cap-votre-assistant-ia-va-pouvoir-travailler-avec-ceux-de-vos-proches.html",
@@ -294,7 +438,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T09:36:14+00:00",
-  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1253 # Comments: 553"
+  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1297 # Comments: 576"
  },
  {
   "id": "56f9a7ada6ee",
@@ -717,7 +861,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:58:31+00:00",
-  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 342 # Comments: 223"
+  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 343 # Comments: 224"
  },
  {
   "id": "eeec5d9c8556",
@@ -726,7 +870,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:30:52+00:00",
-  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 568 # Comments: 134"
+  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 568 # Comments: 136"
  },
  {
   "id": "53b50c02e22b",
@@ -1915,266 +2059,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-16T17:12:00+00:00",
   "excerpt": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après quatre vues, Sandflow le mesure à un centième de Claude Opus 5.5 réglé au minimum de réflexion, derrière GPT-6.2 Sol."
- },
- {
-  "id": "a4ae258174f6",
-  "title": "L’Assurance Maladie va lancer une IA médicale gratuite pour répondre à toutes vos questions de santé",
-  "url": "https://www.01net.com/actualites/lassurance-maladie-va-lancer-une-ia-medicale-gratuite-pour-repondre-a-toutes-vos-questions-de-sante.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T17:02:47+00:00",
-  "excerpt": "L’État français et l’Assurance Maladie préparent un assistant IA gratuit et souverain dédié à la santé, dont le déploiement débutera au printemps 2027. Il permettra de répondre à des questions d’ordre médical, sans toutefois poser de diagnostic ni recommander de traitement."
- },
- {
-  "id": "85e46afb51ef",
-  "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-  "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-16T16:24:50+00:00",
-  "excerpt": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 223 # Comments: 233"
- },
- {
-  "id": "a86a87e2bac1",
-  "title": "AI undermines decades of research on effective problem solving",
-  "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-16T16:23:17+00:00",
-  "excerpt": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 635 # Comments: 273"
- },
- {
-  "id": "bc9e82c2ed0c",
-  "title": "Allstate has been attacked almost continuously by AI tools",
-  "url": "https://www.allstate.com/serviceupdate",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-16T16:22:03+00:00",
-  "excerpt": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 557 # Comments: 408"
- },
- {
-  "id": "486cd75f8f63",
-  "title": "Advancing frontier cyber defense with Gemini Titanium",
-  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-  "source": "Google DeepMind",
-  "source_type": "Labo",
-  "published": "2026-12-16T16:00:35+00:00",
-  "excerpt": ""
- },
- {
-  "id": "49d14c1f92e5",
-  "title": "Advancing frontier cyber defense with Gemini Titanium",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-16T16:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "418de61b1f0c",
-  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-  "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-16T15:54:59+00:00",
-  "excerpt": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 627 # Comments: 265"
- },
- {
-  "id": "09e0afba4943",
-  "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-  "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T15:54:58+00:00",
-  "excerpt": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
- },
- {
-  "id": "a28126769731",
-  "title": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T15:51:49+00:00",
-  "excerpt": "Adobe a dévoilé le 16 décembre 2026 Commerce Business Agent, un nouvel outil intégré à sa suite CX Enterprise. Il doit permettre aux marques d'identifier les agents d'achat personnels des consommateurs, de leur proposer des offres adaptées et de faciliter les transactions automatisées."
- },
- {
-  "id": "abd11cb3bd40",
-  "title": "Photoshop and Lightroom will let you disable generative AI",
-  "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-16T15:45:27+00:00",
-  "excerpt": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]"
- },
- {
-  "id": "b5da8f1a33f6",
-  "title": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
-  "url": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T15:37:00+00:00",
-  "excerpt": "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux points perdus sur trois épreuves aux mesures de l'auteur. Le code, sous licence MIT, tourne sur Mac et sur carte Nvidia."
- },
- {
-  "id": "389fc7a5346d",
-  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-  "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T15:34:04+00:00",
-  "excerpt": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
- },
- {
-  "id": "f35ffb5a3abf",
-  "title": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T15:02:56+00:00",
-  "excerpt": "Selon une étude d'Accenture, seules 10 % des organisations disposent de l'ensemble des mesures nécessaires pour sécuriser leurs usages de l'IA."
- },
- {
-  "id": "951f3651dc6a",
-  "title": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T14:47:56+00:00",
-  "excerpt": "Google étend aux utilisateurs gratuits de Gemini sur Mac sa fonction Computer Use, capable d'effectuer des opérations directement dans les applications de bureau. Annoncée le 15 décembre, cette ouverture concerne quatre pays et reste limitée aux comptes personnels anglophones."
- },
- {
-  "id": "72fff048a68d",
-  "title": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T14:34:30+00:00",
-  "excerpt": "Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction des licenciements décidés par des algorithmes, droit à la déconnexion et protection renforcée des données personnelles des salariés."
- },
- {
-  "id": "df2fb08c2cf3",
-  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-  "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T14:00:00+00:00",
-  "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
- },
- {
-  "id": "c2431685fe9b",
-  "title": "Bots have taken over the internet. The data confirms it",
-  "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-16T14:00:00+00:00",
-  "excerpt": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…"
- },
- {
-  "id": "529244ac2529",
-  "title": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T13:34:04+00:00",
-  "excerpt": "Salesforce dévoile une nouvelle génération de Marketing Cloud associant les technologies de Palmata, Listen Labs, Qualified et Cimulate à des agents IA. L'éditeur de CRM entend aider les marques à maîtriser leur image dans les réponses des IA génératives, à mieux comprendre leurs clients, à convertir les intentions d'achat en opportunités commerciales et à proposer des campagnes qui s'adaptent à chaque client."
- },
- {
-  "id": "e5d3209b7348",
-  "title": "Modernizing enterprise infrastructure for AI",
-  "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-16T13:30:00+00:00",
-  "excerpt": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…"
- },
- {
-  "id": "c08d0e268cda",
-  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-16T13:13:06+00:00",
-  "excerpt": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]"
- },
- {
-  "id": "466db88afb32",
-  "title": "Making data security an advantage in the AI era",
-  "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-16T13:00:00+00:00",
-  "excerpt": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…"
- },
- {
-  "id": "19e31c1d63ba",
-  "title": "Hugging Face Memo Series",
-  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-16T12:20:44+00:00",
-  "excerpt": ""
- },
- {
-  "id": "cae0bbd1e356",
-  "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-  "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-16T12:15:53+00:00",
-  "excerpt": "Kansas man fighting Airbnb faces sanctions over his AI use."
- },
- {
-  "id": "b2d345bc783b",
-  "title": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-renforcer-ses-infrastructures-de-calcul-en-france",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T11:30:32+00:00",
-  "excerpt": "Mistral AI obtient un financement bancaire de 229 M€ pour développer ses capacités de calcul aux Ulis, en Essonne. L’État apporte une garantie de 114,5 M€ via Bpifrance Assurance Export."
- },
- {
-  "id": "8b8303f582df",
-  "title": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
-  "url": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T11:26:17+00:00",
-  "excerpt": "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial Analysis retrouve le progrès sur ses propres tests, avec 41 points contre 32, et classe le modèle derrière Kimi K3.1 Pro et loin des meilleurs modèles fermés."
- },
- {
-  "id": "7f51f50a057e",
-  "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-  "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-16T11:02:32+00:00",
-  "excerpt": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 579 # Comments: 354"
- },
- {
-  "id": "20e619974e35",
-  "title": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T10:48:59+00:00",
-  "excerpt": "Cet organisme pourrait imposer des audits de sécurité et suspendre les travaux des entreprises qui ne respecteraient pas les exigences fixées. Une proposition qui soulève aussi des questions de concurrence et de financement."
- },
- {
-  "id": "e4b7ea3fd3e8",
-  "title": "Nvidia suspend ses ventes de puces IA en Chine… sans y être forcé par les États-Unis",
-  "url": "https://www.01net.com/actualites/nvidia-suspend-ses-ventes-de-puces-ia-en-chine-sans-y-etre-force-par-les-etats-unis.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T10:00:13+00:00",
-  "excerpt": "Nvidia aurait déclaré à ses clients chinois qu'elle ne livrerait plus plusieurs de ses puces d'IA jusqu'à nouvel ordre ; des modèles qu'elle peut pourtant vendre avec l'approbation des autorités américaines."
- },
- {
-  "id": "632d4e33185d",
-  "title": "Google fait évoluer la création musicale par IA avec son modèle Lyria 4",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/google-fait-evoluer-la-creation-musicale-par-ia-avec-son-modele-lyria-4",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T09:51:07+00:00",
-  "excerpt": "Google fait évoluer son modèle de génération musicale avec Lyria 4, une IA capable de construire une composition complète à partir d'une courte séquence audio. Au-delà de la création, le groupe mise sur des fonctions d'édition avancées pour permettre de modifier un morceau sans devoir le générer à nouveau."
  }
 ]
