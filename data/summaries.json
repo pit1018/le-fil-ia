@@ -8445,5 +8445,60 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-23T17:11:58.801629+00:00"
+ },
+ "afb5de3acfc7": {
+  "id": "afb5de3acfc7",
+  "titre": "Sam Altman propose de créer une agence fédérale dédiée à la sûreté de l'IA",
+  "resume": "Le patron d'OpenAI appelle le gouvernement américain à créer une nouvelle agence fédérale chargée de la sûreté de l'IA. Sur X, il écrit que les modèles sont désormais « plus intelligents que les humains sur certains points importants ».",
+  "pourquoi": "Le dirigeant d'un des principaux laboratoires demande lui-même un régulateur fédéral, ce qui pèse sur les discussions au Congrès.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-23T22:49:51.604942+00:00"
+ },
+ "cd2da7871ea3": {
+  "id": "cd2da7871ea3",
+  "titre": "Chez Anthropic, des dizaines de milliers d'agents IA font tourner l'entreprise",
+  "resume": "Anthropic, première entreprise d'IA cotée en Bourse, fonctionne grâce à des dizaines de milliers d'agents, des programmes d'IA qui exécutent des tâches de façon autonome. D'après des employés et deux rapports de chercheurs indépendants intégrés au laboratoire, les humains peinent à suivre leur rythme.",
+  "pourquoi": "Le cas d'Anthropic montre comment une entreprise fonctionne quand l'essentiel du travail est confié à des agents, et où la supervision humaine décroche.",
+  "categorie": "Société",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-23T22:49:51.604942+00:00"
+ },
+ "a22e85875d45": {
+  "id": "a22e85875d45",
+  "titre": "Un juge britannique conseille de mieux rédiger les prompts face aux textes générés par IA",
+  "resume": "Submergé de plaintes rédigées avec l'IA, un juge britannique recommande d'écrire de meilleurs prompts, c'est-à-dire de meilleures instructions données à l'IA, et suggère par exemple d'« éviter les américanismes ». Selon lui, sans bonnes instructions, l'IA produit trop de texte, trop vite.",
+  "pourquoi": "Les justiciables qui rédigent leurs recours avec l'IA reçoivent des consignes concrètes de la part d'un tribunal.",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-23T22:49:51.604942+00:00"
+ },
+ "2dddb68f8580": {
+  "id": "2dddb68f8580",
+  "titre": "Un outil mesure l'opinion de Hacker News sur les laboratoires d'IA",
+  "resume": "Un développeur publie un outil qui suit le sentiment des commentaires du forum Hacker News envers les laboratoires d'IA et leurs modèles.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-23T22:49:51.604942+00:00"
+ },
+ "1ba380494426": {
+  "id": "1ba380494426",
+  "titre": "La pénurie de puces devrait s'aggraver en 2027, sur fond de menace de guerre commerciale",
+  "resume": "La pénurie de semi-conducteurs devrait s'aggraver en 2027, alors que Donald Trump évoque une « guerre commerciale à grande échelle ». Des restrictions chinoises sur les terres rares pourraient ralentir la production mondiale de puces.",
+  "pourquoi": "Les entreprises d'IA, grandes consommatrices de puces, risquent de payer plus cher leur matériel ou d'attendre plus longtemps.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-23T22:49:51.604942+00:00"
  }
 }

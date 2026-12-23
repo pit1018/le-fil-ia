@@ -1,5 +1,59 @@
 [
  {
+  "id": "afb5de3acfc7",
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-23T22:19:38+00:00",
+  "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+ },
+ {
+  "id": "cd2da7871ea3",
+  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-23T18:51:10+00:00",
+  "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+ },
+ {
+  "id": "a22e85875d45",
+  "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+  "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-23T18:30:32+00:00",
+  "excerpt": "Without good prompts, AI writes too many words too quickly."
+ },
+ {
+  "id": "544dbd742c34",
+  "title": "No human in the loop",
+  "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-23T18:02:00+00:00",
+  "excerpt": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]"
+ },
+ {
+  "id": "2dddb68f8580",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-23T17:46:50+00:00",
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 278 # Comments: 137"
+ },
+ {
+  "id": "1ba380494426",
+  "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+  "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-23T17:22:03+00:00",
+  "excerpt": "Feared China crackdown on rare earths could slow chip production globally."
+ },
+ {
   "id": "c400439ee7c4",
   "title": "See the data behind our investigation of deaths at the border",
   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
@@ -81,15 +135,6 @@
   "excerpt": "General Science"
  },
  {
-  "id": "544dbd742c34",
-  "title": "No human in the loop",
-  "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-23T12:02:32+00:00",
-  "excerpt": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]"
- },
- {
   "id": "59cb8add553f",
   "title": "Des agents IA écrivent à des philosophes pour s’interroger sur leur propre conscience",
   "url": "https://www.01net.com/actualites/agents-ia-ecrivent-philosophes-pour-sinterroger-sur-leur-propre-conscience.html",
@@ -150,7 +195,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T00:28:03+00:00",
-  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 743 # Comments: 93"
+  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 805 # Comments: 105"
  },
  {
   "id": "47c8b3394061",
@@ -213,7 +258,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T21:02:33+00:00",
-  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 240 # Comments: 161"
+  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 245 # Comments: 163"
  },
  {
   "id": "a48bb2113488",
@@ -240,7 +285,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T19:28:08+00:00",
-  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 476 # Comments: 239"
+  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 488 # Comments: 256"
  },
  {
   "id": "aeb6ccc70b9b",
@@ -294,7 +339,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1543 # Comments: 324"
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1561 # Comments: 327"
  },
  {
   "id": "f3895e62a6bb",
@@ -438,7 +483,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T09:36:14+00:00",
-  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1297 # Comments: 576"
+  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1307 # Comments: 577"
  },
  {
   "id": "56f9a7ada6ee",
@@ -861,7 +906,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:58:31+00:00",
-  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 343 # Comments: 224"
+  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 343 # Comments: 226"
  },
  {
   "id": "eeec5d9c8556",
@@ -870,7 +915,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:30:52+00:00",
-  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 568 # Comments: 136"
+  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 569 # Comments: 136"
  },
  {
   "id": "53b50c02e22b",
@@ -888,7 +933,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T00:41:17+00:00",
-  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 605 # Comments: 221"
+  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 606 # Comments: 221"
  },
  {
   "id": "996a2b0ffaad",
@@ -1266,7 +1311,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-18T08:44:07+00:00",
-  "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 551 # Comments: 194"
+  "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 551 # Comments: 195"
  },
  {
   "id": "b9e85e767f2d",
@@ -1890,6 +1935,15 @@
   "excerpt": ""
  },
  {
+  "id": "89b84e528391",
+  "title": "Datasette Enrichments (Datasette Advent Day 16)",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-16T23:54:15+00:00",
+  "excerpt": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent"
+ },
+ {
   "id": "7ae2946bb0aa",
   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
   "url": "https://wisdomtable.ai/",
@@ -1897,167 +1951,5 @@
   "source_type": "Communauté",
   "published": "2026-12-16T23:02:25+00:00",
   "excerpt": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and o"
- },
- {
-  "id": "89b84e528391",
-  "title": "datasette-enrichments 0.7a0",
-  "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-16T22:37:40+00:00",
-  "excerpt": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core. Enrichments also now integrate with Datasette Agent . You can ask your agent to help modify a table and, if there's an appropriate enrichment, it will pre-populate the form for you so you can hit \"Enrich data\" to apply the transformation yourself. See today's ad"
- },
- {
-  "id": "bdb9f3aa8db7",
-  "title": "xkcd 3338: Internet Friends",
-  "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-16T22:17:40+00:00",
-  "excerpt": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms"
- },
- {
-  "id": "beea060f0914",
-  "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-  "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-16T22:15:17+00:00",
-  "excerpt": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]"
- },
- {
-  "id": "d475ccd61a36",
-  "title": "Google launches Titanium, its first dedicated frontier cyber model",
-  "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T22:01:11+00:00",
-  "excerpt": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
- },
- {
-  "id": "1ba6720a6c94",
-  "title": "Building planetary resilience against disease outbreaks",
-  "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-  "source": "Google Research",
-  "source_type": "Labo",
-  "published": "2026-12-16T21:50:44+00:00",
-  "excerpt": "Earth AI"
- },
- {
-  "id": "c958c4d0f87e",
-  "title": "State AGs say they don’t need new laws to rein in frontier AI",
-  "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T20:48:54+00:00",
-  "excerpt": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
- },
- {
-  "id": "9762098f81f1",
-  "title": "The unfolding Jensen Huang scandal: a timeline",
-  "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T20:40:00+00:00",
-  "excerpt": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
- },
- {
-  "id": "24e793dbe03a",
-  "title": "Muse arrives on Meta AI glasses in the US",
-  "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T20:38:07+00:00",
-  "excerpt": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
- },
- {
-  "id": "2d5e1291902f",
-  "title": "Google scraps plan to force schools to allow AI summaries to use search",
-  "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-16T20:13:54+00:00",
-  "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]"
- },
- {
-  "id": "1b0d3f6ab7d7",
-  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-  "source": "Google DeepMind",
-  "source_type": "Labo",
-  "published": "2026-12-16T20:03:38+00:00",
-  "excerpt": ""
- },
- {
-  "id": "c819d0ec6775",
-  "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-  "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T19:13:34+00:00",
-  "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
- },
- {
-  "id": "29f276b729dc",
-  "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-  "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-16T18:47:34+00:00",
-  "excerpt": "US tech firms found Russian recruiters using their AI and social media tools."
- },
- {
-  "id": "b58f395e0bf1",
-  "title": "OpenAI thinks AI agents need to get simpler",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-16T18:36:51+00:00",
-  "excerpt": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]"
- },
- {
-  "id": "ea7daf6e72e1",
-  "title": "You can talk to Muse on Meta’s AI smart glasses now",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-16T18:00:15+00:00",
-  "excerpt": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]"
- },
- {
-  "id": "14a15c302f35",
-  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-  "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T18:00:00+00:00",
-  "excerpt": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
- },
- {
-  "id": "0b0d32334bf4",
-  "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-  "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-16T17:49:10+00:00",
-  "excerpt": "FTC gets Google to cave to parents’ demands on AI search in schools."
- },
- {
-  "id": "db43181a3d67",
-  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-  "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T17:39:53+00:00",
-  "excerpt": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
- },
- {
-  "id": "e57aa52fc5ee",
-  "title": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
-  "url": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T17:12:00+00:00",
-  "excerpt": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après quatre vues, Sandflow le mesure à un centième de Claude Opus 5.5 réglé au minimum de réflexion, derrière GPT-6.2 Sol."
  }
 ]
