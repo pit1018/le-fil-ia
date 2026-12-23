@@ -1,5 +1,32 @@
 [
  {
+  "id": "c68a595181fc",
+  "title": "datasette-export-database 0.3a3",
+  "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-22T23:57:20+00:00",
+  "excerpt": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project."
+ },
+ {
+  "id": "113e52f7f09e",
+  "title": "llm-anthropic 0.32",
+  "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-22T23:53:09+00:00",
+  "excerpt": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude"
+ },
+ {
+  "id": "21babb00ff7f",
+  "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-22T23:28:05+00:00",
+  "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]"
+ },
+ {
   "id": "560831b9404a",
   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -9,13 +36,22 @@
   "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
  },
  {
+  "id": "5d946535ff75",
+  "title": "AI is worse for the climate than previously known",
+  "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-22T21:02:33+00:00",
+  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 222 # Comments: 149"
+ },
+ {
   "id": "a48bb2113488",
   "title": "AI agents are asking questions about their consciousness",
   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
   "source": "TechCrunch",
   "source_type": "Presse",
   "published": "2026-12-22T20:43:51+00:00",
-  "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+  "excerpt": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
  },
  {
   "id": "17308d4c212a",
@@ -25,6 +61,15 @@
   "source_type": "Presse",
   "published": "2026-12-22T19:54:24+00:00",
   "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]"
+ },
+ {
+  "id": "9013f2b20586",
+  "title": "I do not consent to be governed by AI corporations",
+  "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-22T19:28:08+00:00",
+  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 397 # Comments: 183"
  },
  {
   "id": "aeb6ccc70b9b",
@@ -78,7 +123,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1075 # Comments: 220"
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1299 # Comments: 261"
  },
  {
   "id": "f3895e62a6bb",
@@ -222,7 +267,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T09:36:14+00:00",
-  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1224 # Comments: 537"
+  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1253 # Comments: 553"
  },
  {
   "id": "56f9a7ada6ee",
@@ -645,7 +690,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:58:31+00:00",
-  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 342 # Comments: 222"
+  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 342 # Comments: 223"
  },
  {
   "id": "eeec5d9c8556",
@@ -825,7 +870,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T01:45:19+00:00",
-  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 827 # Comments: 828"
+  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 827 # Comments: 829"
  },
  {
   "id": "2cdcfbd5f187",
@@ -2140,104 +2185,5 @@
   "source_type": "Communauté",
   "published": "2026-12-16T03:26:39+00:00",
   "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 525 # Comments: 298"
- },
- {
-  "id": "bab42aca1526",
-  "title": "How Deutsche Telekom turns conversation into connection",
-  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-16T00:00:00+00:00",
-  "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
- },
- {
-  "id": "4c652b419848",
-  "title": "How Brex is testing Daybreak to speed up security reviews",
-  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-16T00:00:00+00:00",
-  "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
- },
- {
-  "id": "f258e33b5eb5",
-  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-  "url": "https://huggingface.co/blog/tokenizers-v1-release",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-16T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "003613e8777d",
-  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-  "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-15T23:54:07+00:00",
-  "excerpt": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction. Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Spr"
- },
- {
-  "id": "244b9197c2f1",
-  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-  "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T23:48:41+00:00",
-  "excerpt": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
- },
- {
-  "id": "7bb051d5bf71",
-  "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-  "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-15T23:35:00+00:00",
-  "excerpt": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
- },
- {
-  "id": "940236a6ee9b",
-  "title": "Gemini’s computer use is now free on Mac",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-15T23:20:39+00:00",
-  "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]"
- },
- {
-  "id": "b69a3a9d6ad2",
-  "title": "datasette-agent-sandbox-sprites 0.1a0",
-  "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-15T22:58:14+00:00",
-  "excerpt": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing"
- },
- {
-  "id": "4c8e7aa07bec",
-  "title": "The New York Times reaches AI licensing deal with Google",
-  "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-15T22:54:44+00:00",
-  "excerpt": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]"
- },
- {
-  "id": "9c20c375d21d",
-  "title": "datasette-agent-sandbox 0.1a0",
-  "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-15T22:50:58+00:00",
-  "excerpt": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette"
- },
- {
-  "id": "44f12bb84cfa",
-  "title": "AI was cheap until we couldn't work without it",
-  "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-15T21:57:34+00:00",
-  "excerpt": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 416 # Comments: 466"
  }
 ]

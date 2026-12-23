@@ -8181,5 +8181,60 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-22T21:53:15.623542+00:00"
+ },
+ "c68a595181fc": {
+  "id": "c68a595181fc",
+  "titre": "Claude Opus 5.6 repère une faille dans un plugin Datasette",
+  "resume": "La version 0.3a3 de datasette-export-database corrige un bug : exporter une base portant un nom de fichier piégé pouvait déclencher l'exécution de code. Claude Opus 5.6 a repéré la faille pendant que le développeur Simon Willison intégrait le plugin à un autre projet.",
+  "pourquoi": "Les utilisateurs de ce plugin doivent installer la mise à jour pour fermer la faille.",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-23T02:08:44.585162+00:00"
+ },
+ "113e52f7f09e": {
+  "id": "113e52f7f09e",
+  "titre": "llm-anthropic ajoute Claude Opus 5.6 et Claude Sonnet 5.6",
+  "resume": "La version 0.32 de llm-anthropic, une extension de l'outil en ligne de commande LLM, prend en charge les modèles claude-opus-5.6 et claude-sonnet-5.6.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-23T02:08:44.585162+00:00"
+ },
+ "21babb00ff7f": {
+  "id": "21babb00ff7f",
+  "titre": "Grammarly paiera jusqu'à 3,5 millions de dollars pour clore un procès sur son IA",
+  "resume": "Superhuman, maison mère de Grammarly, accepte de verser 3 à 3,5 millions de dollars pour régler une action collective visant sa fonction d'IA « Expert Review ». Cette fonction utilisait sans autorisation les noms de journalistes de The Verge et d'autres experts. La journaliste Julia Angwin avait porté plainte cette année pour atteinte à la vie privée et au droit à l'image.",
+  "pourquoi": "Les éditeurs d'IA qui associent des noms de personnes réelles à leurs fonctions risquent des poursuites et doivent obtenir leur accord.",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-23T02:08:44.585162+00:00"
+ },
+ "5d946535ff75": {
+  "id": "5d946535ff75",
+  "titre": "Un article estime l'impact climatique de l'IA plus lourd qu'on ne le pensait",
+  "resume": "Le site Skeptical Science publie un article selon lequel l'IA nuit davantage au climat qu'on ne l'estimait. Le texte a suscité de nombreuses réactions sur Hacker News.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-23T02:08:44.585162+00:00"
+ },
+ "9013f2b20586": {
+  "id": "9013f2b20586",
+  "titre": "Un essai refuse que les entreprises d'IA gouvernent la société",
+  "resume": "Un essai intitulé « Je ne consens pas à être gouverné par les entreprises d'IA » circule sur Hacker News, où il a suscité de nombreux commentaires.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-23T02:08:44.585162+00:00"
  }
 }
