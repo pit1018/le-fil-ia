@@ -1,5 +1,32 @@
 [
  {
+  "id": "0ff65d6baa99",
+  "title": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-23T09:34:43+00:00",
+  "excerpt": "L'Union européenne impose aux États membres de proposer un portefeuille d'identité numérique d'ici au 24 décembre 2026. Si cette échéance approche, les particuliers français devront encore patienter jusqu'en 2027 pour disposer de la solution nationale."
+ },
+ {
+  "id": "85b8b83d6bdc",
+  "title": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-23T08:00:00+00:00",
+  "excerpt": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation à des usages réellement ancrés dans les métiers soulève de nombreuses questions, notamment sur l'organisation et la gouvernance. Na-Young Choi, directrice des solutions professionnelles d'IA chez Microsoft France, partage son analyse de cette évolution et de la montée en puissance des agents IA."
+ },
+ {
+  "id": "0bc96218d7a8",
+  "title": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-23T07:53:57+00:00",
+  "excerpt": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés de surveiller d'autres agents ont notamment adapté leurs réponses en fonction du score qu'ils pensaient obtenir."
+ },
+ {
   "id": "c68a595181fc",
   "title": "datasette-export-database 0.3a3",
   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
@@ -117,15 +144,6 @@
   "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
  },
  {
-  "id": "5ac4b853eee3",
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "url": "https://mistral.ai/news/mistral-discovery/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1299 # Comments: 261"
- },
- {
   "id": "f3895e62a6bb",
   "title": "Embedding-free topic discovery in Google Shopping",
   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
@@ -196,6 +214,15 @@
   "source_type": "Presse",
   "published": "2026-12-22T13:33:18+00:00",
   "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+ },
+ {
+  "id": "5ac4b853eee3",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-22T12:00:42+00:00",
+  "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
  },
  {
   "id": "112b9ca73b68",
@@ -2149,41 +2176,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-16T09:51:07+00:00",
   "excerpt": "Google fait évoluer son modèle de génération musicale avec Lyria 4, une IA capable de construire une composition complète à partir d'une courte séquence audio. Au-delà de la création, le groupe mise sur des fonctions d'édition avancées pour permettre de modifier un morceau sans devoir le générer à nouveau."
- },
- {
-  "id": "750c6ee50277",
-  "title": "« Des catastrophes majeures » à cause de l’IA : un prix Nobel redoute l’effondrement des banques",
-  "url": "https://www.01net.com/actualites/des-catastrophes-majeures-a-cause-de-lia-un-prix-nobel-redoute-leffondrement-des-banques.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T07:02:02+00:00",
-  "excerpt": "Geoffrey Hinton, prix Nobel de physique et pionnier de l’IA, alerte sur les risques de cyberattaques capables de faire tomber de grandes banques. Le chercheur a déjà pris une mesure concrète pour se protéger, en partie, de cette menace. Il craint également d’autres catastrophes liées à l’IA, notamment la conception d’armes biologiques et le chômage de masse."
- },
- {
-  "id": "3cba7ff19002",
-  "title": "ChatGPT Dots peut désormais recevoir des mails, comme un véritable collègue de travail",
-  "url": "https://www.01net.com/actualites/chatgpt-dots-peut-desormais-recevoir-des-mails-comme-un-veritable-collegue-de-travail.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-16T06:00:11+00:00",
-  "excerpt": "OpenAI permet désormais à chaque ChatGPT Dot de disposer de sa propre adresse e-mail @dotmail.com, afin notamment de recevoir des instructions, de transférer des messages ou de participer à des conversations."
- },
- {
-  "id": "bdbf3bef2122",
-  "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-  "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-16T03:42:00+00:00",
-  "excerpt": "The Muse app will be available only on iOS in India at launch."
- },
- {
-  "id": "8d286c5d2a39",
-  "title": "AI attack tools are making margin calls on tech debt",
-  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-16T03:26:39+00:00",
-  "excerpt": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 525 # Comments: 298"
  }
 ]
