@@ -1,5 +1,23 @@
 [
  {
+  "id": "61a9eafa0d27",
+  "title": "Datasette Edit (Datasette Advent Day 23)",
+  "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-23T23:55:15+00:00",
+  "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent"
+ },
+ {
+  "id": "544dbd742c34",
+  "title": "No human in the loop",
+  "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-23T23:13:56+00:00",
+  "excerpt": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]"
+ },
+ {
   "id": "afb5de3acfc7",
   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -27,22 +45,13 @@
   "excerpt": "Without good prompts, AI writes too many words too quickly."
  },
  {
-  "id": "544dbd742c34",
-  "title": "No human in the loop",
-  "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-23T18:02:00+00:00",
-  "excerpt": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]"
- },
- {
   "id": "2dddb68f8580",
   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 278 # Comments: 137"
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 362 # Comments: 174"
  },
  {
   "id": "1ba380494426",
@@ -195,7 +204,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T00:28:03+00:00",
-  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 805 # Comments: 105"
+  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 815 # Comments: 106"
  },
  {
   "id": "47c8b3394061",
@@ -205,6 +214,15 @@
   "source_type": "Labo",
   "published": "2026-12-23T00:00:00+00:00",
   "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+ },
+ {
+  "id": "11af01232ac1",
+  "title": "A Sonnet for Another Machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "source": "OpenAI",
+  "source_type": "Labo",
+  "published": "2026-12-23T00:00:00+00:00",
+  "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
  },
  {
   "id": "c68a595181fc",
@@ -258,7 +276,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T21:02:33+00:00",
-  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 245 # Comments: 163"
+  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 246 # Comments: 163"
  },
  {
   "id": "a48bb2113488",
@@ -285,7 +303,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T19:28:08+00:00",
-  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 488 # Comments: 256"
+  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 497 # Comments: 259"
  },
  {
   "id": "aeb6ccc70b9b",
@@ -339,7 +357,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1561 # Comments: 327"
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1564 # Comments: 328"
  },
  {
   "id": "f3895e62a6bb",
@@ -483,7 +501,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T09:36:14+00:00",
-  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1307 # Comments: 577"
+  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1315 # Comments: 578"
  },
  {
   "id": "56f9a7ada6ee",
@@ -1086,7 +1104,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-19T01:45:19+00:00",
-  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 827 # Comments: 829"
+  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 827 # Comments: 830"
  },
  {
   "id": "2cdcfbd5f187",
@@ -1879,77 +1897,5 @@
   "source_type": "Presse",
   "published": "2026-12-17T04:53:24+00:00",
   "excerpt": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
- },
- {
-  "id": "624cc6e8f081",
-  "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-  "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T01:09:22+00:00",
-  "excerpt": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
- },
- {
-  "id": "79d5b69d558f",
-  "title": "datasette-enrichments-re2 0.2a0",
-  "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-17T01:02:01+00:00",
-  "excerpt": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite . Tags: regular-expressions , enrichments , pyodide , datasette , datasette-lite"
- },
- {
-  "id": "5d5f694a8826",
-  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-  "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T00:21:58+00:00",
-  "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
- },
- {
-  "id": "3bf7f4bcfffb",
-  "title": "PerfectTed is making AI everyone’s advantage",
-  "url": "https://openai.com/business/customer-stories/perfectted",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-17T00:00:00+00:00",
-  "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
- },
- {
-  "id": "2521eacaea28",
-  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-17T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "824bc9422260",
-  "title": "SmolSwarm: learning to collaborate through self-distillation",
-  "url": "https://huggingface.co/blog/smolswarm",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-17T00:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "89b84e528391",
-  "title": "Datasette Enrichments (Datasette Advent Day 16)",
-  "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-16T23:54:15+00:00",
-  "excerpt": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent"
- },
- {
-  "id": "7ae2946bb0aa",
-  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-  "url": "https://wisdomtable.ai/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-16T23:02:25+00:00",
-  "excerpt": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and o"
  }
 ]
