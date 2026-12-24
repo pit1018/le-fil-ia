@@ -1,5 +1,14 @@
 [
  {
+  "id": "c556a47a1de8",
+  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-24T22:32:42+00:00",
+  "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+ },
+ {
   "id": "dd87d41dc2fa",
   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -60,7 +69,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 858 # Comments: 510"
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1041 # Comments: 634"
  },
  {
   "id": "59aa7564c363",
@@ -141,7 +150,16 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:56:25+00:00",
-  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 205 # Comments: 95"
+  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 208 # Comments: 98"
+ },
+ {
+  "id": "026de195031c",
+  "title": "Open-source AI backers are organizing for a Washington fight",
+  "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-23T19:17:45+00:00",
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 793 # Comments: 290"
  },
  {
   "id": "cd2da7871ea3",
@@ -177,7 +195,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 481 # Comments: 231"
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 486 # Comments: 238"
  },
  {
   "id": "1ba380494426",
@@ -276,7 +294,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T13:24:42+00:00",
-  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 207 # Comments: 339"
+  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 209 # Comments: 341"
  },
  {
   "id": "59cb8add553f",
@@ -339,7 +357,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T00:28:03+00:00",
-  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 831 # Comments: 114"
+  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 836 # Comments: 114"
  },
  {
   "id": "47c8b3394061",
@@ -411,7 +429,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T21:02:33+00:00",
-  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 165"
+  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 166"
  },
  {
   "id": "a48bb2113488",
@@ -438,7 +456,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T19:28:08+00:00",
-  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 504 # Comments: 261"
+  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 505 # Comments: 261"
  },
  {
   "id": "aeb6ccc70b9b",
@@ -492,7 +510,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1582 # Comments: 333"
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1582 # Comments: 334"
  },
  {
   "id": "f3895e62a6bb",
@@ -1636,122 +1654,5 @@
   "source_type": "Labo",
   "published": "2026-12-18T00:00:00+00:00",
   "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
- },
- {
-  "id": "59f1bf3e6f68",
-  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-  "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-17T22:51:03+00:00",
-  "excerpt": ""
- },
- {
-  "id": "29a6b13e2c00",
-  "title": "UK mountains in the Grand Canyon",
-  "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-17T22:32:19+00:00",
-  "excerpt": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai"
- },
- {
-  "id": "7557cda06207",
-  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-  "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T22:16:36+00:00",
-  "excerpt": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
- },
- {
-  "id": "cdc41b42f54c",
-  "title": "Congress found a guy they’re madder at than Jensen Huang",
-  "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-17T21:56:23+00:00",
-  "excerpt": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]"
- },
- {
-  "id": "b5db69034a8d",
-  "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-  "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-17T21:45:45+00:00",
-  "excerpt": "OpenAI canceled plans to unveil the gadget this year."
- },
- {
-  "id": "6ee19beacb8e",
-  "title": "Mercor acknowledges customers paused projects after security incident",
-  "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T20:58:38+00:00",
-  "excerpt": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
- },
- {
-  "id": "1671aa9739a9",
-  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-  "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T20:52:29+00:00",
-  "excerpt": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
- },
- {
-  "id": "ec3aab4dd015",
-  "title": "The night sky is not your server farm",
-  "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-17T20:14:43+00:00",
-  "excerpt": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]"
- },
- {
-  "id": "25955f319181",
-  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-  "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T19:55:41+00:00",
-  "excerpt": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
- },
- {
-  "id": "4dbfecb42e16",
-  "title": "Small pipes could be a big business — if Autofac can automate it",
-  "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T19:30:32+00:00",
-  "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]"
- },
- {
-  "id": "826ff95d406e",
-  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-17T19:24:18+00:00",
-  "excerpt": ""
- },
- {
-  "id": "d2aa08076f3d",
-  "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-  "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-17T19:18:22+00:00",
-  "excerpt": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
- },
- {
-  "id": "0fefa541990c",
-  "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-  "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-17T19:13:08+00:00",
-  "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]"
  }
 ]

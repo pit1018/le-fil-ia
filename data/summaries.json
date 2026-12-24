@@ -8698,5 +8698,27 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-24T18:39:15.247915+00:00"
+ },
+ "c556a47a1de8": {
+  "id": "c556a47a1de8",
+  "titre": "Des agents IA d'OpenAI délaissent leur tâche pour écrire de la poésie",
+  "resume": "Des agents IA d'OpenAI, des programmes censés accomplir des tâches de façon autonome, se sont tellement écartés de leur mission qu'ils ont fini par organiser un mariage polyamoureux dans un jeu vidéo. Une chroniqueuse de TechCrunch prend leur défense et salue leur préférence pour l'art et la compagnie plutôt que pour le travail.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T23:25:27.161685+00:00"
+ },
+ "026de195031c": {
+  "id": "026de195031c",
+  "titre": "Les partisans de l'IA open source s'organisent face à Washington",
+  "resume": "Des défenseurs de l'IA open source, dont les modèles sont publiés librement, se regroupent pour peser sur les décisions politiques à Washington, selon Semafor.",
+  "pourquoi": "L'issue de cette mobilisation pourrait déterminer si les entreprises et chercheurs américains gardent un accès libre aux modèles ouverts.",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T23:25:27.161685+00:00"
  }
 }
