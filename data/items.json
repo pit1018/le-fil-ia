@@ -1,5 +1,50 @@
 [
  {
+  "id": "59aa7564c363",
+  "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-24T10:50:37+00:00",
+  "excerpt": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]"
+ },
+ {
+  "id": "28332c26199e",
+  "title": "AI is giving people an extreme case of future shock",
+  "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+  "source": "MIT Technology Review",
+  "source_type": "Presse",
+  "published": "2026-12-24T10:00:00+00:00",
+  "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
+ },
+ {
+  "id": "47802dd054ae",
+  "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-24T10:00:00+00:00",
+  "excerpt": "Après avoir suspendu son modèle expérimental EIM1, OpenAI s'apprête à en reprendre l'utilisation interne sous des conditions plus restrictives. L'enquête du fournisseur révèle qu'un salarié avait délibérément neutralisé plusieurs dispositifs de sécurité et précise dans quelles circonstances les agents se sont détournés de leur mission."
+ },
+ {
+  "id": "3c32f76d12ff",
+  "title": "Avec Claude, vous n’avez plus besoin d’entrer votre mot de passe sur Mac et iPhone",
+  "url": "https://www.01net.com/actualites/avec-claude-vous-navez-plus-besoin-dentrer-votre-mot-de-passe-sur-mac-et-iphone.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-24T08:00:54+00:00",
+  "excerpt": "Anthropic lance en bêta une fonction sur iPhone et Mac qui permet à Claude d'utiliser les identifiants déjà enregistrés sur l'appareil pour se connecter sur les sites. Le chatbot n'a plus besoin d'attendre que vous lui donniez les identifiants ou l'autorisation de les rentrer."
+ },
+ {
+  "id": "28122fd99f13",
+  "title": "Alors qu’Anthropic restreint l’accès à Claude, Mistral ouvre grand les portes de l’IA aux scientifiques",
+  "url": "https://www.01net.com/actualites/alors-quanthropic-restreint-lacces-a-claude-mistral-ouvre-grand-les-portes-de-lia-aux-scientifiques.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-24T07:11:38+00:00",
+  "excerpt": "Alors qu’Anthropic restreint l’accès à certaines capacités de Claude Opus 5.6 pour les scientifiques, Mistral prend le contre-pied avec la création d'un groupe de chercheurs baptisé Mistral Discovery. L’entreprise française veut leur permettre d’accéder librement à ses modèles d’IA pour accélérer la découverte scientifique."
+ },
+ {
   "id": "61a9eafa0d27",
   "title": "Datasette Edit (Datasette Advent Day 23)",
   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
@@ -43,6 +88,15 @@
   "source_type": "Presse",
   "published": "2026-12-23T18:30:32+00:00",
   "excerpt": "Without good prompts, AI writes too many words too quickly."
+ },
+ {
+  "id": "f5c85fb931b0",
+  "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+  "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-23T18:12:10+00:00",
+  "excerpt": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
  },
  {
   "id": "2dddb68f8580",
@@ -351,15 +405,6 @@
   "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
  },
  {
-  "id": "5ac4b853eee3",
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "url": "https://mistral.ai/news/mistral-discovery/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1564 # Comments: 328"
- },
- {
   "id": "f3895e62a6bb",
   "title": "Embedding-free topic discovery in Google Shopping",
   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
@@ -430,6 +475,15 @@
   "source_type": "Presse",
   "published": "2026-12-22T13:33:18+00:00",
   "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+ },
+ {
+  "id": "5ac4b853eee3",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-22T12:00:42+00:00",
+  "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
  },
  {
   "id": "112b9ca73b68",
@@ -1789,113 +1843,5 @@
   "source_type": "Presse",
   "published": "2026-12-17T12:00:05+00:00",
   "excerpt": "Experts explain why open models don’t work quite like open source software."
- },
- {
-  "id": "5219b61aedca",
-  "title": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T10:49:26+00:00",
-  "excerpt": "Replit a annoncé le rachat de Cline, éditeur d'un agent de programmation open source utilisé par les développeurs. L'opération doit renforcer ses capacités de déploiement en entreprise, notamment grâce aux technologies permettant d'exécuter des agents IA sur les infrastructures locales."
- },
- {
-  "id": "3e457bc6400d",
-  "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-17T10:30:41+00:00",
-  "excerpt": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]"
- },
- {
-  "id": "f553914be534",
-  "title": "Ce que l’IA vocale doit entendre en français",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/ce-que-l-ia-vocale-doit-entendre-en-francais",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T10:00:00+00:00",
-  "excerpt": "Le français arrive en tête pour le débit d’information dans une étude portant sur 17 langues. Qu’en conclure pour l’IA vocale ? En entreprise, tout dépend de ce que l’assistant conserve des nuances qu’un salarié exprime dans sa langue de travail."
- },
- {
-  "id": "bad47089d6b9",
-  "title": "Oracle élargit ses Cloud Universal Credits pour regrouper les achats de cloud et d’IA",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T09:58:05+00:00",
-  "excerpt": "Oracle dévoile Cloud Universal Credits, un nouveau dispositif contractuel destiné à simplifier l’accès à ses services cloud, à ses bases de données et à ses applications intégrant de l’IA. Grâce à cette offre, l'éditeur entend offrir aux entreprises une plus grande flexibilité dans la gestion de leurs coûts informatiques et le déploiement de leurs projets d'IA."
- },
- {
-  "id": "075396dd9aef",
-  "title": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T09:45:00+00:00",
-  "excerpt": "Meta lance deux modèles d'IA dédiés à la génération et à la retouche d'images et de vidéos. Accessibles par API, ils permettent notamment de produire des séquences vidéo sonorisées de 30 secondes et d'automatiser certaines étapes de la production audiovisuelle. Le groupe américain entend également intégrer ces technologies à ses outils publicitaires."
- },
- {
-  "id": "ae85e8ca46ca",
-  "title": "These 10 charts show what changed in AI in 2026",
-  "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-17T09:40:09+00:00",
-  "excerpt": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…"
- },
- {
-  "id": "7dc388aebc81",
-  "title": "Databricks lève 4 Md$ et atteint une valorisation de 236 Md$",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T09:10:38+00:00",
-  "excerpt": "L'éditeur entend notamment accélérer le développement de Genie, son agent autonome pour les entreprises, et d'Unity Ontology, une couche contextuelle ouverte destinée à fournir aux agents IA une compréhension des processus métier."
- },
- {
-  "id": "f5f7537b5723",
-  "title": "Google Cloud balise le passage en production des agents IA multimodaux",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T09:00:00+00:00",
-  "excerpt": "Google Cloud a publié une architecture de référence pour industrialiser le déploiement d'agents vocaux et vidéo en temps réel. Fondée sur Gemini 3.8 Live, celle-ci apporte des réponses aux problématiques de latence, d'orchestration, de sécurité et de maîtrise des coûts."
- },
- {
-  "id": "32738bcf0043",
-  "title": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
-  "url": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T08:42:00+00:00",
-  "excerpt": "Voltalis a testé en simulation, avec la plateforme DSX de NVIDIA, une chaîne qui transforme les signaux du réseau et des marchés de l'électricité en consignes de ralentissement pour les GPU d'un centre de données d'IA. La réforme européenne de 2024 prévoit d'échanger cette flexibilité contre un raccordement plus rapide ; les premiers pilotes dans des centres en exploitation sont prévus au premier semestre 2027."
- },
- {
-  "id": "eda246144d72",
-  "title": "Microsoft Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T07:45:00+00:00",
-  "excerpt": "Microsoft poursuit la diversification des modèles d'IA intégrés à sa suite de productivité. Mistral Large 4 rejoint Copilot Cowork, tandis que Grok devient accessible à davantage d'entreprises. Les deux fournisseurs sont toutefois soumis à des règles différentes en matière de traitement et de localisation des données."
- },
- {
-  "id": "1876396764c2",
-  "title": "Avec Gemini Titanium, Google muscle son arsenal de cyberdéfense",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T07:30:00+00:00",
-  "excerpt": "Google DeepMind dévoile un modèle d'IA spécialement conçu pour la cybersécurité. Capable de découvrir des vulnérabilités inédites, de générer des correctifs et d'automatiser des tests d'intrusion, Gemini Titanium est réservé à un cercle restreint d'organisations en raison de ses capacités offensives."
- },
- {
-  "id": "1602d01abd2f",
-  "title": "How Higgsfield built a fast-growing business around AI video",
-  "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T04:53:24+00:00",
-  "excerpt": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
  }
 ]
