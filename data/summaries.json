@@ -8588,5 +8588,115 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-24T11:22:05.821083+00:00"
+ },
+ "dd87d41dc2fa": {
+  "id": "dd87d41dc2fa",
+  "titre": "Rabbit relance son boîtier R1 avec le nouveau logiciel OS3",
+  "resume": "Rabbit installe OS3 sur le R1, l'un des premiers gadgets dédiés à l'IA, mal accueilli à sa sortie. L'entreprise présente OS3 comme un système d'exploitation « agentique », capable d'enchaîner des tâches pour l'utilisateur. Il était déjà disponible sur macOS, Windows et Linux depuis septembre.",
+  "pourquoi": "Les propriétaires d'un R1 obtiennent un appareil aux fonctions élargies sans racheter de matériel.",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T18:39:15.247915+00:00"
+ },
+ "221d5fba85d4": {
+  "id": "221d5fba85d4",
+  "titre": "TechCrunch revient sur une année de dérives de l'industrie tech",
+  "resume": "TechCrunch juge les excentricités du secteur tech de moins en moins drôles, à mesure que l'IA s'installe dans la vie quotidienne.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T18:39:15.247915+00:00"
+ },
+ "ff1d0d2ea57e": {
+  "id": "ff1d0d2ea57e",
+  "titre": "L'application de tâches Things se connecte à ChatGPT et Claude",
+  "resume": "Les utilisateurs de Things peuvent demander à ChatGPT ou Claude de créer des tâches, d'organiser des projets et de gérer leur planning dans l'application.",
+  "pourquoi": "Les utilisateurs de Things peuvent gérer leurs listes en langage naturel depuis leur assistant habituel.",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T18:39:15.247915+00:00"
+ },
+ "3b0c19e24540": {
+  "id": "3b0c19e24540",
+  "titre": "Marvel envisage d'utiliser l'IA pour ses prochains films Avengers",
+  "resume": "Kevin Feige, président de Marvel Studios, juge l'arrivée de l'IA dans le cinéma « inévitable ». Son studio l'envisage pour gagner en efficacité et produire des films avec des budgets plus limités.",
+  "pourquoi": "Les métiers techniques du cinéma hollywoodien pourraient voir une partie de leur travail confiée à l'IA.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T18:39:15.247915+00:00"
+ },
+ "ef080b5efb91": {
+  "id": "ef080b5efb91",
+  "titre": "Des salariés de Meta savaient que son IA pouvait priver les éditeurs de trafic",
+  "resume": "Une pièce déclassifiée du procès pour droit d'auteur intenté par le magazine Entrepreneur cite des employés de Meta conscients que leurs modèles menaçaient les sites dont ils tiraient leurs données d'entraînement. L'un d'eux reconnaît : « nous profitons de leur contenu sans en partager les bénéfices ».",
+  "pourquoi": "Ces citations renforcent la position des éditeurs de presse qui poursuivent Meta pour l'entraînement de ses modèles.",
+  "categorie": "Régulation",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T18:39:15.247915+00:00"
+ },
+ "d8c15178ab12": {
+  "id": "d8c15178ab12",
+  "titre": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
+  "resume": "Huit mois après l'annonce, le canadien Cohere et l'allemand Aleph Alpha réunissent leurs activités sous la marque Cohere. Cohere renforce sa recherche en Allemagne et déploiera ses modèles sur le cloud de Schwarz Digits, à destination des administrations et entreprises européennes.",
+  "pourquoi": "Les organisations européennes qui veulent une IA hébergée en Europe disposent d'une offre supplémentaire face aux acteurs américains.",
+  "categorie": "Business",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T18:39:15.247915+00:00"
+ },
+ "d259095bd86a": {
+  "id": "d259095bd86a",
+  "titre": "Jensen Huang annonce que Nvidia développera des modèles d'IA de pointe",
+  "resume": "Selon Jensen Huang, son patron, Nvidia deviendra une entreprise de modèles d'IA « de frontière », c'est-à-dire parmi les plus avancés.",
+  "pourquoi": "Nvidia, fournisseur des puces d'OpenAI ou Google, entrerait en concurrence directe avec ses propres clients.",
+  "categorie": "Business",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T18:39:15.247915+00:00"
+ },
+ "3ac06279d1ef": {
+  "id": "3ac06279d1ef",
+  "titre": "E2B compare deux techniques d'isolement pour les agents IA",
+  "resume": "E2B compare Firecracker et gVisor, deux outils qui exécutent le code des agents IA dans un environnement isolé, ou « bac à sable », pour protéger le système hôte.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T18:39:15.247915+00:00"
+ },
+ "f56d2de5913d": {
+  "id": "f56d2de5913d",
+  "titre": "Un essai prédit une vague de panique collective face à l'IA",
+  "resume": "Le blog Fortress of Doors annonce une « grande panique » à venir autour de l'IA ; le texte a suscité de nombreux commentaires sur Hacker News.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T18:39:15.247915+00:00"
+ },
+ "ec3aab4dd015": {
+  "id": "ec3aab4dd015",
+  "titre": "SpaceX prévoit d'installer des centres de données en orbite",
+  "resume": "SpaceX veut placer des centres de données en orbite pour répondre à la demande de puissance de calcul sans les installer près des habitants. The Verge critique ce projet, qui occuperait le ciel nocturne.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-24T18:39:15.247915+00:00"
  }
 }

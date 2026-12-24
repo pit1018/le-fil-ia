@@ -1,5 +1,68 @@
 [
  {
+  "id": "dd87d41dc2fa",
+  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-24T16:13:17+00:00",
+  "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
+ },
+ {
+  "id": "221d5fba85d4",
+  "title": "Why tech made us feel insane this year",
+  "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-24T16:01:28+00:00",
+  "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+ },
+ {
+  "id": "ff1d0d2ea57e",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-24T15:00:00+00:00",
+  "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+ },
+ {
+  "id": "3b0c19e24540",
+  "title": "« Les films coûtent très cher » : Marvel envisage d’utiliser l’IA pour les prochains Avengers",
+  "url": "https://www.01net.com/actualites/les-films-coutent-tres-cher-marvel-envisage-dutiliser-lia-pour-les-prochains-avengers.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-24T14:01:10+00:00",
+  "excerpt": "Dans une interview, le président de Marvel Studios Kevin Feige a abordé la question de l'arrivée de l'IA dans le cinéma. Pour lui, c'est « inévitable » et son studio l'envisage pour gagner en efficacité et donc réaliser de nouveaux films avec des budgets plus limités."
+ },
+ {
+  "id": "ef080b5efb91",
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-24T13:08:03+00:00",
+  "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]"
+ },
+ {
+  "id": "d8c15178ab12",
+  "title": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-24T12:30:00+00:00",
+  "excerpt": "Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de recherche en Allemagne et prévoit de déployer ses modèles sur le cloud de Schwarz Digits pour répondre aux besoins des administrations et des entreprises européennes en matière d'IA souveraine."
+ },
+ {
+  "id": "d259095bd86a",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-24T11:33:09+00:00",
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 858 # Comments: 510"
+ },
+ {
   "id": "59aa7564c363",
   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
@@ -72,6 +135,15 @@
   "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
  },
  {
+  "id": "3ac06279d1ef",
+  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-23T19:56:25+00:00",
+  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 205 # Comments: 95"
+ },
+ {
   "id": "cd2da7871ea3",
   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -105,7 +177,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 362 # Comments: 174"
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 481 # Comments: 231"
  },
  {
   "id": "1ba380494426",
@@ -198,6 +270,15 @@
   "excerpt": "General Science"
  },
  {
+  "id": "f56d2de5913d",
+  "title": "The great AI freakout is coming",
+  "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-23T13:24:42+00:00",
+  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 207 # Comments: 339"
+ },
+ {
   "id": "59cb8add553f",
   "title": "Des agents IA écrivent à des philosophes pour s’interroger sur leur propre conscience",
   "url": "https://www.01net.com/actualites/agents-ia-ecrivent-philosophes-pour-sinterroger-sur-leur-propre-conscience.html",
@@ -258,7 +339,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T00:28:03+00:00",
-  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 815 # Comments: 106"
+  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 831 # Comments: 114"
  },
  {
   "id": "47c8b3394061",
@@ -330,7 +411,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T21:02:33+00:00",
-  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 246 # Comments: 163"
+  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 165"
  },
  {
   "id": "a48bb2113488",
@@ -357,7 +438,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T19:28:08+00:00",
-  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 497 # Comments: 259"
+  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 504 # Comments: 261"
  },
  {
   "id": "aeb6ccc70b9b",
@@ -403,6 +484,15 @@
   "source_type": "Presse",
   "published": "2026-12-22T16:41:50+00:00",
   "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+ },
+ {
+  "id": "5ac4b853eee3",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-22T15:58:09+00:00",
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1582 # Comments: 333"
  },
  {
   "id": "f3895e62a6bb",
@@ -477,15 +567,6 @@
   "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
  },
  {
-  "id": "5ac4b853eee3",
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "url": "https://mistral.ai/news/mistral-discovery/",
-  "source": "Mistral AI",
-  "source_type": "Labo",
-  "published": "2026-12-22T12:00:42+00:00",
-  "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
- },
- {
   "id": "112b9ca73b68",
   "title": "Muse franchit un cap : votre assistant IA va pouvoir travailler avec ceux de vos proches",
   "url": "https://www.01net.com/actualites/muse-franchit-un-cap-votre-assistant-ia-va-pouvoir-travailler-avec-ceux-de-vos-proches.html",
@@ -555,7 +636,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T09:36:14+00:00",
-  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1315 # Comments: 578"
+  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1324 # Comments: 585"
  },
  {
   "id": "56f9a7ada6ee",
@@ -987,7 +1068,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T01:30:52+00:00",
-  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 569 # Comments: 136"
+  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 569 # Comments: 137"
  },
  {
   "id": "53b50c02e22b",
@@ -1005,7 +1086,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-21T00:41:17+00:00",
-  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 606 # Comments: 221"
+  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 606 # Comments: 223"
  },
  {
   "id": "996a2b0ffaad",
@@ -1620,6 +1701,15 @@
   "excerpt": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
  },
  {
+  "id": "ec3aab4dd015",
+  "title": "The night sky is not your server farm",
+  "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-17T20:14:43+00:00",
+  "excerpt": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]"
+ },
+ {
   "id": "25955f319181",
   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
@@ -1663,185 +1753,5 @@
   "source_type": "Presse",
   "published": "2026-12-17T19:13:08+00:00",
   "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]"
- },
- {
-  "id": "bd3f7bc849b7",
-  "title": "You can use Claude to dictate text in other apps and websites now",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-17T18:38:15+00:00",
-  "excerpt": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]"
- },
- {
-  "id": "76c0668f7fa6",
-  "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T18:29:37+00:00",
-  "excerpt": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
- },
- {
-  "id": "c202a2d7eca8",
-  "title": "Lovable now lets you vibe-code native iOS and Android apps",
-  "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T18:09:35+00:00",
-  "excerpt": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
- },
- {
-  "id": "c8730a398a65",
-  "title": "Meta’s Muse wants to be the voice of your app",
-  "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T18:00:31+00:00",
-  "excerpt": "The same model powering Muse's voice interactions is now available to developers."
- },
- {
-  "id": "c2548b031d4f",
-  "title": "Claude will now let you trigger tasks and write emails by voice",
-  "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T18:00:08+00:00",
-  "excerpt": "Claude can also now live translate a conversation with another person."
- },
- {
-  "id": "f4110be563fa",
-  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-17T17:52:43+00:00",
-  "excerpt": ""
- },
- {
-  "id": "20d7738e2d90",
-  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T17:42:57+00:00",
-  "excerpt": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
- },
- {
-  "id": "baf7193e75c1",
-  "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-  "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-  "source": "NVIDIA",
-  "source_type": "Labo",
-  "published": "2026-12-17T17:00:35+00:00",
-  "excerpt": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
- },
- {
-  "id": "7379159793ef",
-  "title": "Global post-election report",
-  "url": "https://openai.com/index/global-post-election-report",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-17T17:00:00+00:00",
-  "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
- },
- {
-  "id": "68b223ca4c39",
-  "title": "Introducing EmbeddingGemma for Biomedicine",
-  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-17T17:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "839530fbda48",
-  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-17T17:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "fbd471c91c49",
-  "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-  "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T17:00:00+00:00",
-  "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
- },
- {
-  "id": "7079d2d84f04",
-  "title": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T15:43:58+00:00",
-  "excerpt": "L'éditeur canadien Cohere dévoile North Code, une plateforme de développement logiciel reposant sur des agents IA. Destinée aux grandes entreprises, elle mise sur la maîtrise des données, le choix des modèles et la gouvernance des usages pour faciliter le déploiement du codage assisté par IA dans les environnements sensibles."
- },
- {
-  "id": "5537250a4071",
-  "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-  "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T15:21:16+00:00",
-  "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
- },
- {
-  "id": "837108cf9ff0",
-  "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-  "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-17T14:30:22+00:00",
-  "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
- },
- {
-  "id": "c75fb8c72253",
-  "title": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T14:29:58+00:00",
-  "excerpt": "Perplexity présente Hydra 1 Flash, un modèle à poids ouverts de 321 milliards de paramètres destiné aux tâches de recherche sur le web. L'éditeur veut faciliter le développement d'agents capables de répartir les recherches, de croiser les informations et de produire des réponses à partir de plusieurs sources."
- },
- {
-  "id": "9536f9f14d79",
-  "title": "What artists taught us about creative tools in 2026",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-17T14:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "8a66299cf143",
-  "title": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-17T13:51:55+00:00",
-  "excerpt": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir et de contrôler différents équipements depuis une interface commune, avec des mécanismes de sécurité propres à chaque appareil."
- },
- {
-  "id": "ec20de4376ee",
-  "title": "Mistral 5. Nano and Flash",
-  "url": "https://mistral.ai/news/mistral-5/",
-  "source": "Mistral AI",
-  "source_type": "Labo",
-  "published": "2026-12-17T12:00:06+00:00",
-  "excerpt": ""
- },
- {
-  "id": "82b4cc9627bf",
-  "title": "Open models had a moment this year: Here's what you need to know about them.",
-  "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-17T12:00:05+00:00",
-  "excerpt": "Experts explain why open models don’t work quite like open source software."
  }
 ]
