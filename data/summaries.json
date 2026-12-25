@@ -8753,5 +8753,16 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-25T19:43:53.259257+00:00"
+ },
+ "a8120882957d": {
+  "id": "a8120882957d",
+  "titre": "Des chercheurs en IA démissionnent, inquiets du rythme du développement",
+  "resume": "Des chercheurs en IA quittent leur poste parce qu'ils jugent que le développement des modèles va plus vite que les travaux sur leur sécurité. TechCrunch appelle ce phénomène « pace-quitting » (démission liée au rythme) et le situe en 2026. Ces départs renforcent les appels à réguler la course vers la superintelligence, c'est-à-dire une IA qui dépasserait l'humain dans la plupart des domaines.",
+  "pourquoi": "Une régulation plus stricte pourrait ralentir ou encadrer les projets des laboratoires qui visent la superintelligence à partir de 2027.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-25T23:52:33.109342+00:00"
  }
 }

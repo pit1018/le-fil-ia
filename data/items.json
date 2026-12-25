@@ -1,5 +1,14 @@
 [
  {
+  "id": "a8120882957d",
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-25T23:25:29+00:00",
+  "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+ },
+ {
   "id": "d383c390fcb4",
   "title": "Pelican brass band Christmas carols",
   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
@@ -96,7 +105,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1262 # Comments: 748"
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1269 # Comments: 748"
  },
  {
   "id": "59aa7564c363",
@@ -186,7 +195,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1875 # Comments: 659"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1891 # Comments: 676"
  },
  {
   "id": "cd2da7871ea3",
@@ -321,7 +330,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T13:24:42+00:00",
-  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 212 # Comments: 344"
+  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 213 # Comments: 345"
  },
  {
   "id": "59cb8add553f",
@@ -384,7 +393,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T00:28:03+00:00",
-  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 839 # Comments: 114"
+  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 839 # Comments: 116"
  },
  {
   "id": "47c8b3394061",
@@ -483,7 +492,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T19:28:08+00:00",
-  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 505 # Comments: 263"
+  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 506 # Comments: 264"
  },
  {
   "id": "aeb6ccc70b9b",
@@ -537,7 +546,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1590 # Comments: 335"
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1591 # Comments: 335"
  },
  {
   "id": "f3895e62a6bb",
@@ -681,7 +690,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T09:36:14+00:00",
-  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1326 # Comments: 586"
+  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1327 # Comments: 586"
  },
  {
   "id": "56f9a7ada6ee",
@@ -1285,68 +1294,5 @@
   "source_type": "Communauté",
   "published": "2026-12-19T01:45:19+00:00",
   "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 827 # Comments: 830"
- },
- {
-  "id": "2cdcfbd5f187",
-  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-  "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-18T23:43:27+00:00",
-  "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
- },
- {
-  "id": "2fe628f83eba",
-  "title": "ChatGPT’s Skydive voice control is now on Windows",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-18T23:04:08+00:00",
-  "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]"
- },
- {
-  "id": "d2f963af8d6b",
-  "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-  "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-18T22:37:33+00:00",
-  "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]"
- },
- {
-  "id": "0c9d9d2aa4c8",
-  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-  "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-18T22:19:44+00:00",
-  "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
- },
- {
-  "id": "7adb1b2fe86a",
-  "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-  "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-  "source": "Google Research",
-  "source_type": "Labo",
-  "published": "2026-12-18T22:05:00+00:00",
-  "excerpt": "Machine Intelligence"
- },
- {
-  "id": "153fb1ae792c",
-  "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-  "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-18T21:59:31+00:00",
-  "excerpt": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
- },
- {
-  "id": "d62a01499d2c",
-  "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-  "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-18T20:48:26+00:00",
-  "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
  }
 ]
