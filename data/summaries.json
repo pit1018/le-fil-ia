@@ -8742,5 +8742,16 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-25T13:31:52.938350+00:00"
+ },
+ "d383c390fcb4": {
+  "id": "d383c390fcb4",
+  "titre": "Simon Willison fait animer une fanfare de pélicans de Noël par Claude",
+  "resume": "Le développeur Simon Willison a demandé à Claude (Opus 5.6), le modèle d'Anthropic, de créer une scène animée pour Noël : une fanfare de pélicans joue des chants de Noël devant un public de phoques.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-25T19:43:53.259257+00:00"
  }
 }
