@@ -1,5 +1,23 @@
 [
  {
+  "id": "c1091c55604d",
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-25T13:19:01+00:00",
+  "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
+ },
+ {
+  "id": "c8c84f9757f2",
+  "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+  "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-25T11:31:54+00:00",
+  "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette"
+ },
+ {
   "id": "c556a47a1de8",
   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -69,7 +87,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1148 # Comments: 701"
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1235 # Comments: 736"
  },
  {
   "id": "59aa7564c363",
@@ -150,7 +168,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:56:25+00:00",
-  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 213 # Comments: 106"
+  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 216 # Comments: 107"
  },
  {
   "id": "026de195031c",
@@ -159,7 +177,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1292 # Comments: 447"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1707 # Comments: 610"
  },
  {
   "id": "cd2da7871ea3",
@@ -195,7 +213,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 487 # Comments: 241"
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 489 # Comments: 241"
  },
  {
   "id": "1ba380494426",
@@ -294,7 +312,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T13:24:42+00:00",
-  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 209 # Comments: 341"
+  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 211 # Comments: 344"
  },
  {
   "id": "59cb8add553f",
@@ -357,7 +375,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T00:28:03+00:00",
-  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 837 # Comments: 114"
+  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 838 # Comments: 114"
  },
  {
   "id": "47c8b3394061",
@@ -429,7 +447,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T21:02:33+00:00",
-  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 166"
+  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 167"
  },
  {
   "id": "a48bb2113488",
@@ -510,7 +528,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1583 # Comments: 335"
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1589 # Comments: 335"
  },
  {
   "id": "f3895e62a6bb",
@@ -1420,140 +1438,5 @@
   "source_type": "Labo",
   "published": "2026-12-18T16:00:00+00:00",
   "excerpt": ""
- },
- {
-  "id": "2d01740fb775",
-  "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-18T13:00:03+00:00",
-  "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]"
- },
- {
-  "id": "0b7bfc73e34f",
-  "title": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-18T13:00:00+00:00",
-  "excerpt": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès des grands comptes, le groupe envisage de s'appuyer sur des spécialistes du conseil et de l'intégration de systèmes, dont Accenture, Deloitte et IBM."
- },
- {
-  "id": "84ba892d4c0c",
-  "title": "Claude se met à l’oral : dictée, traduction en 50 langues et tâches lancées à la voix",
-  "url": "https://www.01net.com/actualites/claude-se-met-a-loral-dictee-traduction-en-50-langues-et-taches-lancees-a-la-voix.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-18T12:00:17+00:00",
-  "excerpt": "Anthropic a lancé ce 17 décembre « Quick write », une fonction en bêta de l'application Claude pour ordinateur. Elle permet de dicter du texte dans presque n'importe quelle application ou site web, sur Mac, Windows et Linux."
- },
- {
-  "id": "7937d54a3be5",
-  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-  "url": "https://openai.com/index/human-oversight-of-ai-research",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-18T11:30:00+00:00",
-  "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
- },
- {
-  "id": "de368da0f7e5",
-  "title": "Claude a formulé des dizaines de milliers d’hypothèses biologiques : Anthropic paie jusqu’à 100 millions de dollars pour les vérifier",
-  "url": "https://www.01net.com/actualites/claude-formule-dizaines-milliers-hypotheses-biologiques-anthropic-paie-jusqua-100-millions-dollars-pour-les-verifier.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-18T10:50:30+00:00",
-  "excerpt": "En deux mois, des agents IA de Claude ont fait remonter des dizaines de milliers d’hypothèses biologiques. Anthropic met aujourd'hui jusqu'à 100 millions de dollars sur la table pour payer des chercheurs chargés de vérifier ces idées en laboratoire."
- },
- {
-  "id": "279eb04081b7",
-  "title": "Anthropic étend les capacités vocales de Claude",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-18T09:13:52+00:00",
-  "excerpt": "Au menu, dictée directement dans les applications, traduction orale en 50 langues et exécution de tâches complexes à la voix. Mais les offres Team et Enterprise restent pour l'instant à l'écart de certaines nouveautés."
- },
- {
-  "id": "d7ed07e784d4",
-  "title": "Lies, damned lies, and AI benchmarks",
-  "url": "https://hamel.dev/blog/posts/benchmarks/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-18T08:44:07+00:00",
-  "excerpt": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 551 # Comments: 195"
- },
- {
-  "id": "b9e85e767f2d",
-  "title": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-18T08:30:00+00:00",
-  "excerpt": "Lors d'une conférence de presse à laquelle a assisté Le Monde Informatique, Salesforce a détaillé ses travaux sur l'automatisation de la R&D en intelligence artificielle, la sécurisation des conversations entre agents avec A2X Guard et l'assistance vocale et vidéo en temps réel, expérimentée avec SharkNinja."
- },
- {
-  "id": "27eb20a1df94",
-  "title": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-  "url": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
-  "source": "ActuIA",
-  "source_type": "Presse FR",
-  "published": "2026-12-18T08:26:00+00:00",
-  "excerpt": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui atteint sa limite. Le coût d'un agent dépend aussi de ce qu'il décide en travaillant, et les entreprises qui le mesurent par transaction ou par processus déclarent plus souvent des retours à la hauteur de leurs attentes, 75 % contre 45 %."
- },
- {
-  "id": "9431d2feeaf1",
-  "title": "Le premier appareil ChatGPT aurait pris du retard, voici les dernières fuites",
-  "url": "https://www.01net.com/actualites/le-premier-appareil-chatgpt-aurait-pris-du-retard-voici-les-dernieres-fuites.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-18T08:25:02+00:00",
-  "excerpt": "Le premier appareil conçu par OpenAI et Jony Ive ne sera pas présenté avant mars ou avril 2027, selon The Information. Le projet aurait pris du retard en raison de difficultés d'approvisionnement."
- },
- {
-  "id": "ac89ba1fdb34",
-  "title": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-18T08:12:09+00:00",
-  "excerpt": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids ouverts. Le premier fonctionne sur un seul GPU, le second divise par deux le coût d'une tâche de programmation par rapport à Mistral Large 4. Le fournisseur français se rapproche ainsi des meilleurs modèles chinois et cible les entreprises soucieuses de maîtriser leurs coûts d'inférence, notamment pour la cyberdéfense."
- },
- {
-  "id": "d9b1f9b0879d",
-  "title": "Quoting Hang Xu",
-  "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-18T08:03:51+00:00",
-  "excerpt": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai"
- },
- {
-  "id": "d7e1ba763c15",
-  "title": "How we built Intelligent UI in ChatGPT",
-  "url": "https://openai.com/index/how-we-built-intelligent-ui",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-18T08:00:00+00:00",
-  "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
- },
- {
-  "id": "3aeade938fba",
-  "title": "Introducing GPT-Live-1.2 with full-duplex video",
-  "url": "https://openai.com/index/introducing-gpt-live-1-2",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-18T08:00:00+00:00",
-  "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
- },
- {
-  "id": "f85ea63c6775",
-  "title": "llm-openai-via-codex 0.1a1",
-  "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-18T07:10:13+00:00",
-  "excerpt": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm"
  }
 ]
