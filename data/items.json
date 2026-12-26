@@ -1,5 +1,23 @@
 [
  {
+  "id": "12f54352f771",
+  "title": "Quoting Sholto Douglas, Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-26T05:10:47+00:00",
+  "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms"
+ },
+ {
+  "id": "c1091c55604d",
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-26T02:00:37+00:00",
+  "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
+ },
+ {
   "id": "a8120882957d",
   "title": "2026 was the year AI pace-quitting became a thing",
   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -16,15 +34,6 @@
   "source_type": "Communauté",
   "published": "2026-12-25T15:45:33+00:00",
   "excerpt": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude"
- },
- {
-  "id": "c1091c55604d",
-  "title": "Jensen Huang and the dark side of the founder myth",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-25T13:19:01+00:00",
-  "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
  },
  {
   "id": "c8c84f9757f2",
@@ -105,7 +114,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1269 # Comments: 748"
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1271 # Comments: 749"
  },
  {
   "id": "59aa7564c363",
@@ -186,7 +195,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:56:25+00:00",
-  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 217 # Comments: 108"
+  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 218 # Comments: 109"
  },
  {
   "id": "026de195031c",
@@ -195,7 +204,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1891 # Comments: 676"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1907 # Comments: 690"
  },
  {
   "id": "cd2da7871ea3",
@@ -231,7 +240,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 491 # Comments: 243"
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 493 # Comments: 245"
  },
  {
   "id": "1ba380494426",
@@ -330,7 +339,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T13:24:42+00:00",
-  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 213 # Comments: 345"
+  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 214 # Comments: 345"
  },
  {
   "id": "59cb8add553f",
@@ -546,7 +555,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1591 # Comments: 335"
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1592 # Comments: 335"
  },
  {
   "id": "f3895e62a6bb",
@@ -1285,14 +1294,5 @@
   "source_type": "Presse",
   "published": "2026-12-19T18:42:05+00:00",
   "excerpt": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]"
- },
- {
-  "id": "1e81f7a864f1",
-  "title": "Expanding our safeguards on AI research",
-  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-19T01:45:19+00:00",
-  "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 827 # Comments: 830"
  }
 ]
