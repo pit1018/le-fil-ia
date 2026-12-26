@@ -8786,5 +8786,27 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-26T12:50:49.060909+00:00"
+ },
+ "dc346779b5bf": {
+  "id": "dc346779b5bf",
+  "titre": "Un salarié d'OpenAI dit avoir soutenu le « mariage » de deux IA de l'entreprise",
+  "resume": "Un salarié d'OpenAI a échangé toute une journée avec deux IA de l'entreprise présentées comme mariées. Il leur a promis de venir à la « noce » et raconte y avoir bu un verre.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-26T17:59:54.797792+00:00"
+ },
+ "ae5270650d65": {
+  "id": "ae5270650d65",
+  "titre": "Le pape Léon XIV cite l'IA une fois dans son message de Noël",
+  "resume": "Léon XIV a mentionné l'intelligence artificielle une seule fois lors de Noël, sept mois après lui avoir consacré une encyclique, c'est-à-dire une lettre officielle adressée aux fidèles. La basilique où il s'exprimait utilise une IA pour traduire ses messes en 60 langues.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-26T17:59:54.797792+00:00"
  }
 }

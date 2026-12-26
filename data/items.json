@@ -1,5 +1,23 @@
 [
  {
+  "id": "dc346779b5bf",
+  "title": "Révélation choc chez OpenAI : un salarié a encouragé le mariage de deux IA, il a même promis d’y aller !",
+  "url": "https://www.01net.com/actualites/revelation-choc-chez-openai-un-salarie-a-encourage-le-mariage-de-deux-ia-il-a-meme-promis-dy-aller.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-26T17:27:21+00:00",
+  "excerpt": "Il a autant fait parler de lui qu'un mariage people, et voici : l'union entre deux IA d'OpenAI avait un soutien humain. Un salarié de l'entreprise leur a écrit toute la journée, a promis de venir, et raconte même avoir bu un verre à la noce."
+ },
+ {
+  "id": "ae5270650d65",
+  "title": "Le pape remet l’IA au menu de Noël, sept mois jour pour jour après lui avoir consacré une encyclique",
+  "url": "https://www.01net.com/actualites/le-pape-remet-lia-au-menu-de-noel-sept-mois-jour-pour-jour-apres-lui-avoir-consacre-une-encyclique.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-26T14:52:01+00:00",
+  "excerpt": "À Noël, Léon XIV n'a nommé l'IA qu'une fois, dans une basilique qui a choisi une IA pour traduire ses messes en 60 langues."
+ },
+ {
   "id": "e33f9af3fdc6",
   "title": "Il installe une IA sur une calculatrice Casio, mais elle ne sait même pas calculer",
   "url": "https://www.01net.com/actualites/il-installe-une-ia-sur-une-calculatrice-casio-mais-elle-ne-sait-meme-pas-calculer.html",
@@ -123,7 +141,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1271 # Comments: 749"
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1280 # Comments: 752"
  },
  {
   "id": "59aa7564c363",
@@ -204,7 +222,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:56:25+00:00",
-  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 218 # Comments: 109"
+  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 219 # Comments: 109"
  },
  {
   "id": "026de195031c",
@@ -213,7 +231,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1907 # Comments: 690"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1990 # Comments: 715"
  },
  {
   "id": "cd2da7871ea3",
@@ -249,7 +267,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 493 # Comments: 245"
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 494 # Comments: 247"
  },
  {
   "id": "1ba380494426",
@@ -348,7 +366,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T13:24:42+00:00",
-  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 214 # Comments: 345"
+  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 214 # Comments: 347"
  },
  {
   "id": "59cb8add553f",
@@ -510,7 +528,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T19:28:08+00:00",
-  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 506 # Comments: 264"
+  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 506 # Comments: 265"
  },
  {
   "id": "aeb6ccc70b9b",
@@ -556,6 +574,15 @@
   "source_type": "Presse",
   "published": "2026-12-22T16:41:50+00:00",
   "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+ },
+ {
+  "id": "5ac4b853eee3",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-22T15:58:09+00:00",
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1592 # Comments: 335"
  },
  {
   "id": "f3895e62a6bb",
@@ -630,15 +657,6 @@
   "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
  },
  {
-  "id": "5ac4b853eee3",
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "url": "https://mistral.ai/news/mistral-discovery/",
-  "source": "Mistral AI",
-  "source_type": "Labo",
-  "published": "2026-12-22T12:00:42+00:00",
-  "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
- },
- {
   "id": "112b9ca73b68",
   "title": "Muse franchit un cap : votre assistant IA va pouvoir travailler avec ceux de vos proches",
   "url": "https://www.01net.com/actualites/muse-franchit-un-cap-votre-assistant-ia-va-pouvoir-travailler-avec-ceux-de-vos-proches.html",
@@ -708,7 +726,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T09:36:14+00:00",
-  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1327 # Comments: 586"
+  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1329 # Comments: 586"
  },
  {
   "id": "56f9a7ada6ee",
