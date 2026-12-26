@@ -8775,5 +8775,16 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-26T05:39:43.211982+00:00"
+ },
+ "e33f9af3fdc6": {
+  "id": "e33f9af3fdc6",
+  "titre": "Un développeur fait tenir un modèle de langage dans une calculatrice Casio",
+  "resume": "Un développeur a logé un modèle de langage complet, dictionnaire compris, dans 98 Ko, la mémoire d'une calculatrice de lycée. Le programme converse en anglais et lance des piques, mais refuse de faire la moindre multiplication.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-26T12:50:49.060909+00:00"
  }
 }

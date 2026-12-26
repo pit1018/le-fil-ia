@@ -1,5 +1,14 @@
 [
  {
+  "id": "e33f9af3fdc6",
+  "title": "Il installe une IA sur une calculatrice Casio, mais elle ne sait même pas calculer",
+  "url": "https://www.01net.com/actualites/il-installe-une-ia-sur-une-calculatrice-casio-mais-elle-ne-sait-meme-pas-calculer.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-26T11:33:26+00:00",
+  "excerpt": "Un développeur a logé un modèle de langage complet, dictionnaire compris, dans 98 Ko : la mémoire d'une calculatrice de lycée. La bête converse en anglais, distribue des piques et refuse obstinément la moindre multiplication."
+ },
+ {
   "id": "12f54352f771",
   "title": "Quoting Sholto Douglas, Anthropic",
   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
@@ -549,15 +558,6 @@
   "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
  },
  {
-  "id": "5ac4b853eee3",
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "url": "https://mistral.ai/news/mistral-discovery/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1592 # Comments: 335"
- },
- {
   "id": "f3895e62a6bb",
   "title": "Embedding-free topic discovery in Google Shopping",
   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
@@ -628,6 +628,15 @@
   "source_type": "Presse",
   "published": "2026-12-22T13:33:18+00:00",
   "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+ },
+ {
+  "id": "5ac4b853eee3",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-22T12:00:42+00:00",
+  "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
  },
  {
   "id": "112b9ca73b68",
