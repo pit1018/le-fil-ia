@@ -8896,5 +8896,38 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-27T16:00:50.329798+00:00"
+ },
+ "8e170930ce66": {
+  "id": "8e170930ce66",
+  "titre": "Google ajoute des garde-fous pour empêcher Gemini d'affaiblir la cryptographie",
+  "resume": "Google annonce des restrictions sur son modèle Gemini pour l'empêcher d'aider à affaiblir des systèmes de chiffrement. Limiter les capacités d'un modèle au nom de la sécurité reste un choix délicat pour les entreprises tech.",
+  "pourquoi": "Les utilisateurs de Gemini, notamment chercheurs et développeurs en sécurité, pourraient voir certaines demandes liées au chiffrement refusées.",
+  "categorie": "Modèles",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-27T20:34:02.624282+00:00"
+ },
+ "27efa4f483e1": {
+  "id": "27efa4f483e1",
+  "titre": "Une cyberattaque présumée assistée par IA frappe les paiements en Chine",
+  "resume": "L'Asie-Pacifique termine 2026 en alerte cyber : une attaque soupçonnée d'avoir utilisé l'IA a visé le secteur chinois des paiements. Une série de fuites de données expose aussi les informations personnelles de millions de personnes dans la région.",
+  "pourquoi": "Les banques et prestataires de paiement doivent se préparer à des attaques outillées par l'IA.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-27T20:34:02.624282+00:00"
+ },
+ "2439b5d51133": {
+  "id": "2439b5d51133",
+  "titre": "Les puces IA de Nvidia mobilisent 6 à 9 % de la capacité mondiale EUV",
+  "resume": "Selon Epoch AI, les puces IA de Nvidia consomment 6 à 9 % de la capacité mondiale de lithographie EUV, la technique de gravure des puces les plus avancées, contre 1 % en 2023.",
+  "pourquoi": "La demande en puces IA capte une part croissante d'une capacité de production limitée, au détriment possible d'autres fabricants de puces.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-27T20:34:02.624282+00:00"
  }
 }
