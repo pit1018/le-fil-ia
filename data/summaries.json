@@ -8841,5 +8841,60 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-26T21:40:43.187968+00:00"
+ },
+ "f30b80f12652": {
+  "id": "f30b80f12652",
+  "titre": "Mistral AI signale une intrusion dans des sandboxes de Vibe",
+  "resume": "Un tiers non identifié a accédé à un nombre limité de sandboxes (environnements isolés d'exécution de code) de Vibe créées les 3 et 4 novembre 2026, selon un courriel de Mistral AI daté du 24 décembre. L'entreprise ne sait pas ce qui a été copié et recommande de changer les mots de passe et clés qui ont pu s'y trouver. Dans Vibe Code Web, chaque sandbox détient un jeton d'accès aux dépôts GitHub choisis par l'utilisateur.",
+  "pourquoi": "Les utilisateurs concernés doivent révoquer leurs jetons GitHub et changer leurs secrets, car leurs dépôts de code ont pu être exposés.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-27T16:00:50.329798+00:00"
+ },
+ "7ae5d5093d75": {
+  "id": "7ae5d5093d75",
+  "titre": "Google DeepMind ajoute des protections contre la cryptanalyse à Gemini",
+  "resume": "Google DeepMind annonce des garde-fous dédiés à la cryptanalysis, l'art de casser des systèmes de chiffrement, pour son modèle Gemini.",
+  "pourquoi": "",
+  "categorie": "Modèles",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-27T16:00:50.329798+00:00"
+ },
+ "1f42131e05e1": {
+  "id": "1f42131e05e1",
+  "titre": "Simon Willison tolère moins la dette technique depuis qu'il code avec des agents",
+  "resume": "Le développeur Simon Willison constate que les agents de code ont réduit sa tolérance à la dette technique, ces raccourcis qu'on corrige plus tard. Restructurer une méthode, mettre à jour tests et documentation devient une simple consigne donnée à l'agent, dont il relit le résultat quelques minutes après.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-27T16:00:50.329798+00:00"
+ },
+ "d796101a6526": {
+  "id": "d796101a6526",
+  "titre": "Le Japon élit « gyurareru », perdre son emploi à cause de l'IA, mot de l'année",
+  "resume": "Le mot de l'année au Japon est « gyurareru », un terme qui désigne le fait de perdre son emploi au profit de l'IA.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-27T16:00:50.329798+00:00"
+ },
+ "cba9a4f4f7ff": {
+  "id": "cba9a4f4f7ff",
+  "titre": "Des développeurs indépendants se demandent comment créer une entreprise à l'ère de l'IA",
+  "resume": "Une discussion sur Hacker News, qui a réuni plus de 300 commentaires, interroge la place des développeurs indépendants face à la multiplication de produits conçus par l'IA.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-27T16:00:50.329798+00:00"
  }
 }

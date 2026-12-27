@@ -1,5 +1,41 @@
 [
  {
+  "id": "f30b80f12652",
+  "title": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+  "url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2026-12-27T15:54:17+00:00",
+  "excerpt": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recommande de remplacer les mots de passe et les clés qui ont pu s'y trouver. Dans Vibe Code Web, chaque sandbox détient aussi un jeton d'accès aux dépôts GitHub choisis par l'utilisateur."
+ },
+ {
+  "id": "7ae5d5093d75",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "source": "Google DeepMind",
+  "source_type": "Labo",
+  "published": "2026-12-27T14:50:31+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "1f42131e05e1",
+  "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+  "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-27T10:05:56+00:00",
+  "excerpt": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents"
+ },
+ {
+  "id": "d796101a6526",
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "url": "https://www.nippon.com/en/articles/-/58275",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-27T09:16:39+00:00",
+  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 294 # Comments: 183"
+ },
+ {
   "id": "1088c21ad796",
   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -27,13 +63,22 @@
   "excerpt": "Il a autant fait parler de lui qu'un mariage people, et voici : l'union entre deux IA d'OpenAI avait un soutien humain. Un salarié de l'entreprise leur a écrit toute la journée, a promis de venir, et raconte même avoir bu un verre à la noce."
  },
  {
+  "id": "cba9a4f4f7ff",
+  "title": "Ask HN: How are you hoping to build a business in the AI era?",
+  "url": "https://news.ycombinator.com/item?id=51063812",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-26T17:23:59+00:00",
+  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 200 # Comments: 312"
+ },
+ {
   "id": "a9af9ae6594c",
   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T16:19:19+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 991 # Comments: 397"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1117 # Comments: 440"
  },
  {
   "id": "ae5270650d65",
@@ -168,7 +213,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1281 # Comments: 756"
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1282 # Comments: 757"
  },
  {
   "id": "59aa7564c363",
@@ -258,7 +303,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2001 # Comments: 735"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2003 # Comments: 736"
  },
  {
   "id": "cd2da7871ea3",
@@ -393,7 +438,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T13:24:42+00:00",
-  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 216 # Comments: 347"
+  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 217 # Comments: 347"
  },
  {
   "id": "59cb8add553f",
@@ -456,7 +501,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T00:28:03+00:00",
-  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 840 # Comments: 116"
+  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 841 # Comments: 116"
  },
  {
   "id": "47c8b3394061",
@@ -609,7 +654,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1593 # Comments: 335"
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1594 # Comments: 337"
  },
  {
   "id": "f3895e62a6bb",
@@ -1276,14 +1321,5 @@
   "source_type": "Presse",
   "published": "2026-12-20T16:10:00+00:00",
   "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
- },
- {
-  "id": "a1b716f5756d",
-  "title": "Pour piéger les IA pirates, des chercheurs se servent de Tetris",
-  "url": "https://www.01net.com/actualites/pour-pieger-les-ia-pirates-des-chercheurs-se-servent-de-tetris.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-20T10:02:40+00:00",
-  "excerpt": "Sept IA de pointe lâchées sur un réseau piégé, six jeux vidéo posés en travers de leur route : l'expérience a fait chuter leur efficacité d'un cinquième. Et les pirates bien réels, eux, frappent déjà en Europe."
  }
 ]
