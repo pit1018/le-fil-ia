@@ -33,7 +33,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T16:19:19+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 563 # Comments: 231"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 756 # Comments: 322"
  },
  {
   "id": "ae5270650d65",
@@ -249,7 +249,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:56:25+00:00",
-  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 219 # Comments: 109"
+  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 220 # Comments: 109"
  },
  {
   "id": "026de195031c",
@@ -258,7 +258,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1995 # Comments: 722"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1997 # Comments: 725"
  },
  {
   "id": "cd2da7871ea3",
@@ -753,7 +753,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T09:36:14+00:00",
-  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1329 # Comments: 586"
+  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1331 # Comments: 586"
  },
  {
   "id": "56f9a7ada6ee",
@@ -1294,23 +1294,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-20T08:00:24+00:00",
   "excerpt": "Dessoudées de vieux téléphones, testées puis remises en service, des puces mémoire d'occasion gagnent les smartphones neufs. Plus de 50 millions d'appareils en embarqueraient en 2027. Face à des prix qui s'envolent, la rustine prend des airs de stratégie."
- },
- {
-  "id": "0aef20c228a3",
-  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-  "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-19T23:56:01+00:00",
-  "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data"
- },
- {
-  "id": "bbc5bb7a87e2",
-  "title": "Quoting Maciej Cegłowski",
-  "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-19T21:53:24+00:00",
-  "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms"
  }
 ]
