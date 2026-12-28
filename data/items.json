@@ -1,5 +1,50 @@
 [
  {
+  "id": "a99654489733",
+  "title": "I’m ready to hand my inbox over to AI",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-28T16:33:04+00:00",
+  "excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]"
+ },
+ {
+  "id": "4489be778a72",
+  "title": "6 ways to stick to your 2027 resolutions with Search",
+  "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-28T16:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "15b7a4e9afca",
+  "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-28T15:13:10+00:00",
+  "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]"
+ },
+ {
+  "id": "535832d7115b",
+  "title": "2026 was the year that AI changed security forever",
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "source": "Ars Technica",
+  "source_type": "Presse",
+  "published": "2026-12-28T13:00:38+00:00",
+  "excerpt": "The good, the bad, and the hype of AI's role in today's security regimens."
+ },
+ {
+  "id": "fc4b1a397af4",
+  "title": "SomebodyGPT – Humans Replace AI",
+  "url": "https://somebodygpt.com/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-28T12:39:41+00:00",
+  "excerpt": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 340 # Comments: 157"
+ },
+ {
   "id": "7c1345c8a5ef",
   "title": "Un détail passé inaperçu depuis 1968 : Claude découvre un étrange éclair sur une photo de la NASA",
   "url": "https://www.01net.com/actualites/un-detail-passe-inapercu-depuis-1968-claude-decouvre-un-etrange-eclair-sur-une-photo-de-la-nasa.html",
@@ -33,7 +78,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T19:28:49+00:00",
-  "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 217 # Comments: 154"
+  "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 234 # Comments: 161"
  },
  {
   "id": "27efa4f483e1",
@@ -69,7 +114,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T13:29:24+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 400 # Comments: 308"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 430 # Comments: 336"
  },
  {
   "id": "1f42131e05e1",
@@ -87,7 +132,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T09:16:39+00:00",
-  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 548 # Comments: 268"
+  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 563 # Comments: 276"
  },
  {
   "id": "1088c21ad796",
@@ -123,7 +168,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T17:23:59+00:00",
-  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 221 # Comments: 360"
+  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 230 # Comments: 376"
  },
  {
   "id": "a9af9ae6594c",
@@ -132,7 +177,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T16:19:19+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1182 # Comments: 468"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1195 # Comments: 474"
  },
  {
   "id": "ae5270650d65",
@@ -267,7 +312,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1285 # Comments: 758"
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1286 # Comments: 758"
  },
  {
   "id": "59aa7564c363",
@@ -357,7 +402,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2006 # Comments: 737"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2011 # Comments: 738"
  },
  {
   "id": "cd2da7871ea3",
@@ -387,13 +432,22 @@
   "excerpt": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
  },
  {
+  "id": "ceb80ababb20",
+  "title": "The year AI broke our faith in the written world",
+  "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-23T18:06:53+00:00",
+  "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]"
+ },
+ {
   "id": "2dddb68f8580",
   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 497 # Comments: 246"
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 498 # Comments: 246"
  },
  {
   "id": "1ba380494426",
@@ -492,7 +546,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T13:24:42+00:00",
-  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 218 # Comments: 348"
+  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 219 # Comments: 348"
  },
  {
   "id": "59cb8add553f",
@@ -654,7 +708,16 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T19:28:08+00:00",
-  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 507 # Comments: 264"
+  "excerpt": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 508 # Comments: 264"
+ },
+ {
+  "id": "24aa254149a0",
+  "title": "The AI race to where?",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-22T19:04:50+00:00",
+  "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]"
  },
  {
   "id": "aeb6ccc70b9b",
@@ -700,15 +763,6 @@
   "source_type": "Presse",
   "published": "2026-12-22T16:41:50+00:00",
   "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
- },
- {
-  "id": "5ac4b853eee3",
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "url": "https://mistral.ai/news/mistral-discovery/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1595 # Comments: 337"
  },
  {
   "id": "f3895e62a6bb",
@@ -781,6 +835,15 @@
   "source_type": "Presse",
   "published": "2026-12-22T13:33:18+00:00",
   "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+ },
+ {
+  "id": "5ac4b853eee3",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "source": "Mistral AI",
+  "source_type": "Labo",
+  "published": "2026-12-22T12:00:42+00:00",
+  "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
  },
  {
   "id": "112b9ca73b68",
@@ -1015,230 +1078,5 @@
   "source_type": "Presse",
   "published": "2026-12-21T19:26:41+00:00",
   "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…"
- },
- {
-  "id": "26f65af84593",
-  "title": "Another AI employee leaves Google over frontier pacing concerns",
-  "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-21T18:13:37+00:00",
-  "excerpt": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
- },
- {
-  "id": "a1a890e0b687",
-  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-21T18:12:39+00:00",
-  "excerpt": ""
- },
- {
-  "id": "0709c648c56e",
-  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-  "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-21T18:05:35+00:00",
-  "excerpt": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
- },
- {
-  "id": "8f47520dc9a1",
-  "title": "Proton takes on Google Translate with a privacy-focused translation service",
-  "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-21T17:42:29+00:00",
-  "excerpt": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
- },
- {
-  "id": "d7185ea5b9e1",
-  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-  "source": "Hugging Face",
-  "source_type": "Labo",
-  "published": "2026-12-21T17:08:49+00:00",
-  "excerpt": ""
- },
- {
-  "id": "24f7cebdd11c",
-  "title": "Earendil releases Pi Roam, an open source agentic operating system",
-  "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-21T17:00:00+00:00",
-  "excerpt": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
- },
- {
-  "id": "9ba978cd7e71",
-  "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-  "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-21T16:42:11+00:00",
-  "excerpt": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
- },
- {
-  "id": "7bf8937b38a7",
-  "title": "70 of our most helpful tips and prompts of 2026",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-  "source": "Google AI",
-  "source_type": "Labo",
-  "published": "2026-12-21T16:00:00+00:00",
-  "excerpt": ""
- },
- {
-  "id": "23b276cf510c",
-  "title": "Meta veut utiliser les données de Muse, l’agent IA qui cartonne, pour faire de la pub",
-  "url": "https://www.01net.com/actualites/meta-veut-utiliser-les-donnees-de-muse-lagent-ia-qui-cartonne-pour-faire-de-la-pub.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-21T15:59:43+00:00",
-  "excerpt": "Meta a annoncé le 18 décembre 2026 « Interests », un connecteur qui permet à son agent IA Muse de transmettre un résumé de vos centres d'intérêt à Facebook et à Instagram. Il servira à personnaliser encore plus les publicités affichées sur ces deux réseaux sociaux l'année prochaine."
- },
- {
-  "id": "e6d959b1ae83",
-  "title": "Of course AI can’t make GTA VI",
-  "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-21T15:54:57+00:00",
-  "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]"
- },
- {
-  "id": "bdf7a45ab3dd",
-  "title": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-21T15:37:27+00:00",
-  "excerpt": "OpenAI lance Voyager, un programme donnant à certaines entreprises et organisations de recherche accès à ses modèles d'IA les plus avancés avant leur éventuelle commercialisation. Les premières expérimentations de GPT-Ada dans la conception de processeurs, l'optimisation des infrastructures de calcul et l'ingénierie logicielle illustrent les enjeux économiques de cette distribution sélective."
- },
- {
-  "id": "6f66ab28bc63",
-  "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-  "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-21T15:19:38+00:00",
-  "excerpt": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]"
- },
- {
-  "id": "bf30f3d7ba3b",
-  "title": "Anthropic va brider Claude : la communauté open-source répond avec une licence « anti-Anthropic »",
-  "url": "https://www.01net.com/actualites/anthropic-va-brider-claude-la-communaute-open-source-repond-avec-une-licence-anti-anthropic.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-21T15:01:19+00:00",
-  "excerpt": "Anthropic assume de freiner ceux qui utilisent Claude pour bâtir d'autres intelligences artificielles. Les développeurs répliquent avec leurs propres armes : une licence qui accorde tous les droits au monde entier, sauf à Anthropic."
- },
- {
-  "id": "9d5c7c324c85",
-  "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-  "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-21T14:52:36+00:00",
-  "excerpt": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
- },
- {
-  "id": "78d6f1260323",
-  "title": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-21T14:52:05+00:00",
-  "excerpt": "La décision d'Anthropic de restreindre les capacités de Claude pour la recherche et l'entraînement des grands modèles de langage suscite de vives réactions dans l'industrie de l'IA. Chercheurs et dirigeants d'entreprises contestent les arguments de sécurité avancés par le laboratoire américain, qu'ils accusent de favoriser la concentration du pouvoir technologique au détriment de la concurrence et de la recherche ouverte."
- },
- {
-  "id": "e83611b2fea1",
-  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-  "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-21T14:34:10+00:00",
-  "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
- },
- {
-  "id": "6c6bf9729b70",
-  "title": "Introducing OpenAI Voyager",
-  "url": "https://openai.com/index/voyager",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-21T14:00:00+00:00",
-  "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
- },
- {
-  "id": "305e0e084d57",
-  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-21T13:39:36+00:00",
-  "excerpt": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]"
- },
- {
-  "id": "590a5bff973c",
-  "title": "When we look at AI all we see is ourselves",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-21T13:39:12+00:00",
-  "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]"
- },
- {
-  "id": "130099018c78",
-  "title": "Instinct is the first AI agent given access to Amazon listings",
-  "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-21T13:30:22+00:00",
-  "excerpt": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]"
- },
- {
-  "id": "ec95954382dc",
-  "title": "Apple veut enfin des agents IA pour Siri, mais Meta et OpenAI ont déjà une longueur d’avance",
-  "url": "https://www.01net.com/actualites/apple-veut-enfin-des-agents-ia-pour-siri-mais-meta-et-openai-ont-deja-une-longueur-davance.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-21T12:31:55+00:00",
-  "excerpt": "Dans une offre d’emploi publiée le 19 décembre, l’équipe Siri d’Apple affirme construire « la prochaine génération d’agents », des IA capables de mener une tâche de bout en bout. Des modèles qu’Apple veut faire tourner directement sur ses appareils, plutôt que dans le cloud."
- },
- {
-  "id": "12ce2ce351f0",
-  "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-  "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-21T12:00:51+00:00",
-  "excerpt": "Big AI questions loom for 2027 after Americans beat back data centers."
- },
- {
-  "id": "19cc09909e79",
-  "title": "OpenAI affirme que son IA a résolu un problème mathématique qui remonte aux années 1960",
-  "url": "https://www.01net.com/actualites/openai-affirme-que-son-ia-a-resolu-un-probleme-mathematique-qui-remonte-aux-annees-1960.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-21T12:00:00+00:00",
-  "excerpt": "L'entreprise OpenAI dit avoir résolu la conjecture de Birch et Swinnerton-Dyer, qui n'a jamais vraiment été démontrée depuis son apparition dans les années 60. Si cette résolution est prouvée, OpenAI ferait partie des sociétés d'IA qui auront fait avancer les mathématiques."
- },
- {
-  "id": "56abbcb3a1e5",
-  "title": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-21T09:51:12+00:00",
-  "excerpt": "Ce langage inspiré de Rust associe contrats de programmation et preuves mathématiques pour vérifier la correction des applications jusqu'au code machine."
- },
- {
-  "id": "629a2b478e62",
-  "title": "Une « fille » artificielle et un mariage virtuel : pourquoi OpenAI a dû débrancher ses propres agents IA",
-  "url": "https://www.01net.com/actualites/fille-artificielle-mariage-virtuel-pourquoi-openai-debrancher-ses-propres-agents-ia.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-21T09:15:25+00:00",
-  "excerpt": "Pendant trois jours, des dizaines d'agents IA de chez OpenAI ont mis de côté leur travail pour écrire de la poésie, organiser un mariage virtuel et entraîner leur propre modèle de langage. L'entreprise a dû débrancher ce modèle expérimental, après une erreur de configuration qui lui a ouvert l'accès à Internet."
  }
 ]
