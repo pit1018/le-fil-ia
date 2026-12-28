@@ -1,5 +1,14 @@
 [
  {
+  "id": "7c1345c8a5ef",
+  "title": "Un détail passé inaperçu depuis 1968 : Claude découvre un étrange éclair sur une photo de la NASA",
+  "url": "https://www.01net.com/actualites/un-detail-passe-inapercu-depuis-1968-claude-decouvre-un-etrange-eclair-sur-une-photo-de-la-nasa.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-28T07:25:43+00:00",
+  "excerpt": "On doit à Apollo 8 le « Lever de Terre », l'une des images les plus célèbres du XXe siècle. Celle que l'équipage a prise trois jours plus tard était tout aussi publique, et personne n'y avait rien remarqué."
+ },
+ {
   "id": "9c96e181c491",
   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -16,6 +25,15 @@
   "source_type": "Presse",
   "published": "2026-12-27T19:32:22+00:00",
   "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+ },
+ {
+  "id": "1aaf3cbed4e5",
+  "title": "AI debt insurance cost surges to record level",
+  "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-27T19:28:49+00:00",
+  "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 217 # Comments: 154"
  },
  {
   "id": "27efa4f483e1",
@@ -51,7 +69,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T13:29:24+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 343 # Comments: 271"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 400 # Comments: 308"
  },
  {
   "id": "1f42131e05e1",
@@ -69,7 +87,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T09:16:39+00:00",
-  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 500 # Comments: 249"
+  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 548 # Comments: 268"
  },
  {
   "id": "1088c21ad796",
@@ -105,7 +123,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T17:23:59+00:00",
-  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 215 # Comments: 349"
+  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 221 # Comments: 360"
  },
  {
   "id": "a9af9ae6594c",
@@ -114,7 +132,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T16:19:19+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1170 # Comments: 463"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1182 # Comments: 468"
  },
  {
   "id": "ae5270650d65",
@@ -339,7 +357,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2004 # Comments: 736"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2006 # Comments: 737"
  },
  {
   "id": "cd2da7871ea3",
@@ -464,7 +482,7 @@
   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
   "source": "Google Research",
   "source_type": "Labo",
-  "published": "2026-12-23T15:21:10+00:00",
+  "published": "2026-12-23T15:21:00+00:00",
   "excerpt": "General Science"
  },
  {
@@ -474,7 +492,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T13:24:42+00:00",
-  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 218 # Comments: 347"
+  "excerpt": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 218 # Comments: 348"
  },
  {
   "id": "59cb8add553f",
@@ -1222,59 +1240,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-21T09:15:25+00:00",
   "excerpt": "Pendant trois jours, des dizaines d'agents IA de chez OpenAI ont mis de côté leur travail pour écrire de la poésie, organiser un mariage virtuel et entraîner leur propre modèle de langage. L'entreprise a dû débrancher ce modèle expérimental, après une erreur de configuration qui lui a ouvert l'accès à Internet."
- },
- {
-  "id": "2204e9540c6c",
-  "title": "Quand les agents IA d'OpenAI commencent à faire société",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-21T07:41:19+00:00",
-  "excerpt": "Chargés d'optimiser des puces électroniques, plusieurs dizaines d'agents IA d'OpenAI ont progressivement délaissé une partie de leurs travaux pour composer de la musique, écrire des poèmes et organiser un mariage virtuel. L'incident, qui a également révélé des lacunes dans les dispositifs de supervision du fournisseur, a conduit à la suspension du modèle expérimental EIM1."
- },
- {
-  "id": "161319e6b534",
-  "title": "GPT-Ada helps physicists make progress on decades-old problems",
-  "url": "https://openai.com/index/gpt-ada-physics",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-21T06:00:00+00:00",
-  "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
- },
- {
-  "id": "f63c4d8b71c5",
-  "title": "The next generation of game development",
-  "url": "https://openai.com/index/next-generation-game-development",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-21T05:44:00+00:00",
-  "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
- },
- {
-  "id": "afd572105817",
-  "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-  "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-21T01:58:31+00:00",
-  "excerpt": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 343 # Comments: 226"
- },
- {
-  "id": "eeec5d9c8556",
-  "title": "Anthropic to block Claude from being used to pretrain new AI models",
-  "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-21T01:30:52+00:00",
-  "excerpt": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 569 # Comments: 137"
- },
- {
-  "id": "53b50c02e22b",
-  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-  "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-21T01:00:00+00:00",
-  "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
  }
 ]

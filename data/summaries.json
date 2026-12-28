@@ -8940,5 +8940,27 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-28T00:55:13.211086+00:00"
+ },
+ "7c1345c8a5ef": {
+  "id": "7c1345c8a5ef",
+  "titre": "Claude repère un éclair inaperçu sur une photo d'Apollo 8 datant de 1968",
+  "resume": "Le modèle Claude, d'Anthropic, a détecté un éclair sur une photo prise par l'équipage d'Apollo 8 trois jours après le célèbre « Lever de Terre ». L'image était publique depuis 1968 et personne n'y avait remarqué ce détail.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-28T07:58:15.808068+00:00"
+ },
+ "1aaf3cbed4e5": {
+  "id": "1aaf3cbed4e5",
+  "titre": "Le coût de l'assurance contre les défauts sur la dette liée à l'IA atteint un record",
+  "resume": "Le prix des protections contre le risque de défaut sur les dettes émises pour financer l'IA atteint son plus haut niveau, selon le Financial Times. Ces assurances, appelées CDS, indemnisent le détenteur si l'emprunteur ne rembourse pas.",
+  "pourquoi": "Les investisseurs jugent plus probable que des entreprises endettées pour financer l'IA ne remboursent pas leurs emprunts.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-28T07:58:15.808068+00:00"
  }
 }
