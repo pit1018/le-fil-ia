@@ -1,5 +1,14 @@
 [
  {
+  "id": "9c96e181c491",
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-27T22:15:00+00:00",
+  "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+ },
+ {
   "id": "8e170930ce66",
   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -42,7 +51,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T13:29:24+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 272 # Comments: 188"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 343 # Comments: 271"
  },
  {
   "id": "1f42131e05e1",
@@ -60,7 +69,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T09:16:39+00:00",
-  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 440 # Comments: 230"
+  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 500 # Comments: 249"
  },
  {
   "id": "1088c21ad796",
@@ -96,7 +105,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T17:23:59+00:00",
-  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 211 # Comments: 342"
+  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 215 # Comments: 349"
  },
  {
   "id": "a9af9ae6594c",
@@ -105,7 +114,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T16:19:19+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1154 # Comments: 452"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1170 # Comments: 463"
  },
  {
   "id": "ae5270650d65",
@@ -240,7 +249,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1284 # Comments: 757"
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1285 # Comments: 758"
  },
  {
   "id": "59aa7564c363",
@@ -330,7 +339,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2003 # Comments: 736"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2004 # Comments: 736"
  },
  {
   "id": "cd2da7871ea3",
@@ -366,7 +375,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 496 # Comments: 246"
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 497 # Comments: 246"
  },
  {
   "id": "1ba380494426",
@@ -681,7 +690,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T15:58:09+00:00",
-  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1594 # Comments: 337"
+  "excerpt": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1595 # Comments: 337"
  },
  {
   "id": "f3895e62a6bb",
@@ -1267,59 +1276,5 @@
   "source_type": "Presse",
   "published": "2026-12-21T01:00:00+00:00",
   "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
- },
- {
-  "id": "eac6358bcb59",
-  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-  "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-21T00:41:17+00:00",
-  "excerpt": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 606 # Comments: 223"
- },
- {
-  "id": "996a2b0ffaad",
-  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-21T00:00:00+00:00",
-  "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
- },
- {
-  "id": "1c9692f31592",
-  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-21T00:00:00+00:00",
-  "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
- },
- {
-  "id": "62ac0a4ffafc",
-  "title": "The year AI got better, and the backlash got worse",
-  "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-20T23:34:02+00:00",
-  "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
- },
- {
-  "id": "a7de0e012d46",
-  "title": "‘Dune’ director says ‘there’s no AI in the film’",
-  "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-20T21:48:42+00:00",
-  "excerpt": "\"If it replaces human creativity, then there's a problem.\""
- },
- {
-  "id": "b58f6db9e047",
-  "title": "US Senate passes new chip export controls",
-  "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-20T21:05:06+00:00",
-  "excerpt": "The House could take up the bill on Monday."
  }
 ]

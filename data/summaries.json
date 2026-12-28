@@ -8929,5 +8929,16 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-27T20:34:02.624282+00:00"
+ },
+ "9c96e181c491": {
+  "id": "9c96e181c491",
+  "titre": "Trump met en garde les républicains contre un projet de loi sur l'export de puces",
+  "resume": "Un message envoyé au nom de Donald Trump aux élus républicains du Congrès affirme que de nouveaux contrôles sur les exportations de puces électroniques rendraient une attaque contre Taïwan « inévitable ». Selon ce message, ces restrictions « pourraient finir, littéralement, en Troisième Guerre mondiale ».",
+  "pourquoi": "L'opposition de la Maison-Blanche réduit les chances d'adoption de ce texte, qui viserait les puces utilisées pour entraîner les modèles d'IA.",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-28T00:55:13.211086+00:00"
  }
 }
