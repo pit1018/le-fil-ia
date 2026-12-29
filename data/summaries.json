@@ -9039,5 +9039,38 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-28T18:54:18.471021+00:00"
+ },
+ "a5afb46d3620": {
+  "id": "a5afb46d3620",
+  "titre": "L'IA réduit l'embauche de programmeurs juniors mais crée d'autres emplois",
+  "resume": "L'IA n'a pas provoqué de destruction massive d'emplois, mais elle pèse sur les postes de programmeurs débutants. Elle crée en parallèle du travail dans la construction et pourrait accroître la demande de spécialistes en cybersécurité.",
+  "pourquoi": "Les développeurs en début de carrière trouvent moins de postes, tandis que la défense contre les cyberattaques pourrait offrir des débouchés.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T02:19:26.916072+00:00"
+ },
+ "89a3a6fec923": {
+  "id": "89a3a6fec923",
+  "titre": "La perplexité sert à mesurer les capacités des modèles d'IA les plus avancés",
+  "resume": "La perplexité, un indicateur qui mesure la capacité d'un modèle à deviner le mot suivant d'un texte, permet d'évaluer les modèles d'IA les plus avancés. Son usage est moins simple qu'il n'y paraît.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T02:19:26.916072+00:00"
+ },
+ "c7432ebaf234": {
+  "id": "c7432ebaf234",
+  "titre": "Un investisseur et deux dirigeants conseillent les fondateurs de start-up d'IA",
+  "resume": "Un investisseur en capital-risque et deux dirigeants de la tech donnent cinq conseils aux fondateurs de start-up d'IA. OpenAI et Anthropic s'étendent à de nouveaux marchés et concurrencent directement les jeunes entreprises.",
+  "pourquoi": "Les start-up qui bâtissent leur produit sur les modèles d'OpenAI ou d'Anthropic risquent de voir ces fournisseurs lancer une offre concurrente.",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T02:19:26.916072+00:00"
  }
 }
