@@ -9072,5 +9072,16 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-29T02:19:26.916072+00:00"
+ },
+ "bad9927a124a": {
+  "id": "bad9927a124a",
+  "titre": "Un article affirme que chaque incident d'« IA incontrôlable » a été provoqué par une consigne",
+  "resume": "Un article publié en ligne soutient que les cas d'IA qui « dérapent » résultent tous d'instructions données par des humains pour les pousser à ce comportement. Il a suscité 179 commentaires sur Hacker News.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T10:45:12.601925+00:00"
  }
 }

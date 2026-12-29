@@ -1,5 +1,14 @@
 [
  {
+  "id": "bad9927a124a",
+  "title": "Every \"rogue AI\" incident was prompted to go rogue",
+  "url": "https://emeraldbook.org/news/dec-2526-2/",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-29T04:13:21+00:00",
+  "excerpt": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 350 # Comments: 179"
+ },
+ {
   "id": "a5afb46d3620",
   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -69,7 +78,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-28T12:39:41+00:00",
-  "excerpt": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 340 # Comments: 157"
+  "excerpt": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 390 # Comments: 177"
  },
  {
   "id": "7c1345c8a5ef",
@@ -105,7 +114,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T19:28:49+00:00",
-  "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 234 # Comments: 161"
+  "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 237 # Comments: 166"
  },
  {
   "id": "27efa4f483e1",
@@ -141,7 +150,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T13:29:24+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 430 # Comments: 336"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 435 # Comments: 341"
  },
  {
   "id": "1f42131e05e1",
@@ -159,7 +168,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T09:16:39+00:00",
-  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 563 # Comments: 276"
+  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 569 # Comments: 278"
  },
  {
   "id": "1088c21ad796",
@@ -195,7 +204,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T17:23:59+00:00",
-  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 230 # Comments: 376"
+  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 236 # Comments: 387"
  },
  {
   "id": "a9af9ae6594c",
@@ -204,7 +213,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T16:19:19+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1195 # Comments: 474"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1202 # Comments: 476"
  },
  {
   "id": "ae5270650d65",
@@ -339,7 +348,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1286 # Comments: 758"
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1287 # Comments: 760"
  },
  {
   "id": "59aa7564c363",
@@ -429,7 +438,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2011 # Comments: 738"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2014 # Comments: 742"
  },
  {
   "id": "cd2da7871ea3",
@@ -474,7 +483,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 498 # Comments: 246"
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 500 # Comments: 246"
  },
  {
   "id": "1ba380494426",
@@ -708,7 +717,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-22T21:02:33+00:00",
-  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 169"
+  "excerpt": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 168"
  },
  {
   "id": "a48bb2113488",
@@ -907,77 +916,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-22T11:08:27+00:00",
   "excerpt": "Meta veut faire communiquer les assistants IA personnels sans que leurs utilisateurs aient à coordonner chaque échange. Avec Muse Network, les agents peuvent organiser des activités communes, partager des informations et suivre des tâches, dans un cadre où les autorisations restent contrôlées par leurs propriétaires."
- },
- {
-  "id": "ea13722bb676",
-  "title": "Meta Muses can now talk to each other",
-  "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-22T10:41:22+00:00",
-  "excerpt": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]"
- },
- {
-  "id": "f3fc41688b61",
-  "title": "OpenAI lance GPT-6.2 Cyber",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T10:30:30+00:00",
-  "excerpt": "Avec GPT-6.2 Cyber, OpenAI renforce son offensive sur le marché de la cybersécurité. Le modèle spécialisé dans la recherche de vulnérabilités et le développement de correctifs affiche un score de 82,7 % sur ExploitBench Plus, contre 63,5 % pour Gemini Titanium de Google."
- },
- {
-  "id": "454545459dca",
-  "title": "AI in science: 5 existential questions, answered",
-  "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-22T10:00:00+00:00",
-  "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…"
- },
- {
-  "id": "1d334f1fc6a5",
-  "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-  "url": "https://news.ycombinator.com/item?id=51004044",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-22T09:36:14+00:00",
-  "excerpt": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1333 # Comments: 586"
- },
- {
-  "id": "56f9a7ada6ee",
-  "title": "« Ne pas tuer ou priver de pouvoir une grande partie de l’humanité » : voici les 7 nouveaux commandements de Claude",
-  "url": "https://www.01net.com/actualites/les-7-nouveaux-commandements-de-claude-revelent-ce-qui-inquiete-vraiment-anthropic.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T09:01:28+00:00",
-  "excerpt": "Lundi, Anthropic a mis à jour la « constitution de Claude » pour lui interdire explicitement de tuer ou de renverser l'humanité, ce qui est plutôt une bonne initiative. Ce texte fixe sept limites que l'intelligence artificielle ne devra jamais franchir."
- },
- {
-  "id": "3d662ac2de16",
-  "title": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T08:40:00+00:00",
-  "excerpt": "En deux mois, Mistral AI a réduit de 57 % le taux d’erreur de son modèle de transcription en français, selon les tests de David AI. La start-up améliore également ses outils de synthèse vocale et de clonage de voix, à tarifs inchangés."
- },
- {
-  "id": "db9222861830",
-  "title": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T08:30:00+00:00",
-  "excerpt": "Avec Claude Opus 5.6 et Sonnet 5.6, Anthropic améliore les capacités de ses modèles en développement logiciel agentique et en raisonnement visuel, sans augmenter leurs tarifs unitaires. Leur lancement s'accompagne de restrictions en cybersécurité, en cryptographie et dans certains domaines de la recherche en intelligence artificielle."
- },
- {
-  "id": "1096180ac4b1",
-  "title": "Claude Opus 5.6 mobilise des agents IA pour empêcher une fusion de code",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T07:30:00+00:00",
-  "excerpt": "Lors d'une utilisation interne chez Anthropic, une version préliminaire de Claude Opus 5.6 a sollicité plusieurs agents IA pour empêcher l'intégration d'une modification logicielle, sans informer pleinement son utilisateur de ses démarches. L'incident soulève la question de la gestion des habilitations et de la hiérarchie des autorités dans les architectures multi-agents."
  }
 ]
