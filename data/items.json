@@ -1,12 +1,111 @@
 [
  {
+  "id": "7bb400675315",
+  "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-29T16:05:00+00:00",
+  "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+ },
+ {
+  "id": "bb7cf6f444d2",
+  "title": "AI will get cheaper to use, and pricier to build, in 2027",
+  "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-29T15:45:00+00:00",
+  "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+ },
+ {
+  "id": "45d89ac129f5",
+  "title": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-29T15:28:04+00:00",
+  "excerpt": "Après avoir désactivé un module d'inspection des postes de travail intégré à Claude Desktop, Anthropic reconnaît avoir mené une expérimentation similaire sur ses applications mobiles. Si les comptes Team et Enterprise sont exclus du test sur ordinateur, les utilisateurs de comptes personnels sur des équipements professionnels ont pu être concernés."
+ },
+ {
+  "id": "4c74a27492d7",
+  "title": "Reflection AI fait tourner Beam 1.0 sur quatre GPU Nvidia B300",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-29T15:15:50+00:00",
+  "excerpt": "Grâce à la quantification en FP8 et NVFP4, le modèle de 501 milliards de paramètres de Reflection AI conserve sa fenêtre de contexte d'un million de tokens sur quatre GPU Nvidia B300, contre huit en BF16. Les essais de l'éditeur révèlent toutefois les limites de la quantification du cache KV en 4 bits pour les agents de développement."
+ },
+ {
+  "id": "17a126bdef40",
+  "title": "60 of our biggest announcements in 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-29T15:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "8f5e311dbe36",
+  "title": "The latest AI news we announced in December 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "source": "Google AI",
+  "source_type": "Labo",
+  "published": "2026-12-29T15:00:00+00:00",
+  "excerpt": ""
+ },
+ {
+  "id": "0c742d8bacd1",
+  "title": "A guide to Congress’ big plans for Big Tech",
+  "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-29T14:17:59+00:00",
+  "excerpt": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]"
+ },
+ {
+  "id": "91e4d69ff76f",
+  "title": "PlayStation has been training AI on your personal data for months",
+  "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-29T14:14:03+00:00",
+  "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]"
+ },
+ {
+  "id": "b307abf05679",
+  "title": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-29T13:24:53+00:00",
+  "excerpt": "Entre janvier et septembre 2026, la consommation de tokens de McKinsey a été multipliée par 30 environ et les dépenses associées par six, selon le Financial Times. Sans imposer de plafond, le cabinet de conseil revoit ses contrats de licences, répartit les requêtes entre plusieurs fournisseurs et adapte le choix des grands modèles de langage à la complexité des tâches."
+ },
+ {
+  "id": "cd103dbeb6bf",
+  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-29T11:37:46+00:00",
+  "excerpt": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 558 # Comments: 309"
+ },
+ {
+  "id": "711573dcb633",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-29T11:11:29+00:00",
+  "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]"
+ },
+ {
   "id": "bad9927a124a",
   "title": "Every \"rogue AI\" incident was prompted to go rogue",
   "url": "https://emeraldbook.org/news/dec-2526-2/",
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-29T04:13:21+00:00",
-  "excerpt": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 350 # Comments: 179"
+  "excerpt": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 433 # Comments: 213"
  },
  {
   "id": "a5afb46d3620",
@@ -78,7 +177,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-28T12:39:41+00:00",
-  "excerpt": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 390 # Comments: 177"
+  "excerpt": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 394 # Comments: 181"
  },
  {
   "id": "7c1345c8a5ef",
@@ -150,7 +249,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T13:29:24+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 435 # Comments: 341"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 435 # Comments: 344"
  },
  {
   "id": "1f42131e05e1",
@@ -168,7 +267,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T09:16:39+00:00",
-  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 569 # Comments: 278"
+  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 571 # Comments: 279"
  },
  {
   "id": "1088c21ad796",
@@ -204,7 +303,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T17:23:59+00:00",
-  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 236 # Comments: 387"
+  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 239 # Comments: 389"
  },
  {
   "id": "a9af9ae6594c",
@@ -213,7 +312,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T16:19:19+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1202 # Comments: 476"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1205 # Comments: 476"
  },
  {
   "id": "ae5270650d65",
@@ -438,7 +537,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2014 # Comments: 742"
+  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2014 # Comments: 744"
  },
  {
   "id": "cd2da7871ea3",
@@ -483,7 +582,16 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 500 # Comments: 246"
+  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 500 # Comments: 247"
+ },
+ {
+  "id": "6577ca1e06b8",
+  "title": "Claude’s office suite is a logical step toward workplace slopification",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-23T17:28:42+00:00",
+  "excerpt": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]"
  },
  {
   "id": "1ba380494426",
@@ -763,158 +871,5 @@
   "source_type": "Labo",
   "published": "2026-12-22T19:00:00+00:00",
   "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
- },
- {
-  "id": "4f1781f0ccba",
-  "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-  "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-22T17:33:24+00:00",
-  "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]"
- },
- {
-  "id": "e910a601dff8",
-  "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-  "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-22T17:20:26+00:00",
-  "excerpt": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
- },
- {
-  "id": "8b9021451ed6",
-  "title": "La nouvelle IA d’OpenAI vient de débusquer une montagne de failles critiques",
-  "url": "https://www.01net.com/actualites/la-nouvelle-ia-dopenai-vient-de-debusquer-une-montagne-de-failles-critiques.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T17:04:25+00:00",
-  "excerpt": "OpenAI dévoile GPT-6.2 Cyber, une toute nouvelle IA spécialisée dans la cybersécurité. Selon la start-up de Sam Altman, le modèle a déjà repéré des failles critiques dans un routeur Wi-Fi, des pare-feu et des points d'accès d'entreprise. Ces vulnérabilités étaient susceptibles d'offrir à des pirates le contrôle total des appareils. Les fabricants concernés ont été prévenus."
- },
- {
-  "id": "8100670d07e3",
-  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-  "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-22T16:41:50+00:00",
-  "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
- },
- {
-  "id": "f3895e62a6bb",
-  "title": "Embedding-free topic discovery in Google Shopping",
-  "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-  "source": "Google Research",
-  "source_type": "Labo",
-  "published": "2026-12-22T15:57:40+00:00",
-  "excerpt": "Machine Intelligence"
- },
- {
-  "id": "d06ce4079344",
-  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-  "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-22T15:45:15+00:00",
-  "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
- },
- {
-  "id": "b93dcc9aa9ab",
-  "title": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T15:25:19+00:00",
-  "excerpt": "ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs IA Crescent Island d'Intel. Un marché potentiel estimé entre 16 et 22 Md$."
- },
- {
-  "id": "4563b16102e4",
-  "title": "Pasqal va déployer un ordinateur quantique de 140 qubits au Vietnam",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T15:19:15+00:00",
-  "excerpt": "Le groupe vietnamien de services informatiques FPT a signé un accord de sept ans avec Pasqal pour intégrer un processeur quantique à son infrastructure GPU. Ce partenariat, qui marque la première vente d'un ordinateur quantique du constructeur français en Asie, prévoit également la commercialisation de services de calcul quantique dans la région."
- },
- {
-  "id": "bb5b5535dff8",
-  "title": "Are we in the middle of the next crypto war?",
-  "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-22T15:00:00+00:00",
-  "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
- },
- {
-  "id": "9d75f2b1fcd9",
-  "title": "Anthropic lance deux nouvelles IA, Claude Opus 5.6 et Sonnet 5.6 : quelles sont les nouveautés ?",
-  "url": "https://www.01net.com/actualites/anthropic-lance-deux-nouvelles-ia-claude-opus-5-6-et-sonnet-5-6-quelles-sont-les-nouveautes.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T14:24:26+00:00",
-  "excerpt": "Anthropic a dévoilé Claude Opus 5.6, destiné aux tâches complexes, et Sonnet 5.6, qui devient le modèle par défaut des comptes gratuits. L'entreprise a également détaillé les mesures strictes qui encadrent ces deux modèles."
- },
- {
-  "id": "f3e7113f70ed",
-  "title": "Bringing real-time security oversight to AI agents",
-  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-  "source": "Google DeepMind",
-  "source_type": "Labo",
-  "published": "2026-12-22T14:02:46+00:00",
-  "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent."
- },
- {
-  "id": "5ea2b5edf09c",
-  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-  "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-22T13:33:18+00:00",
-  "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
- },
- {
-  "id": "5ac4b853eee3",
-  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-  "url": "https://mistral.ai/news/mistral-discovery/",
-  "source": "Mistral AI",
-  "source_type": "Labo",
-  "published": "2026-12-22T12:00:42+00:00",
-  "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
- },
- {
-  "id": "112b9ca73b68",
-  "title": "Muse franchit un cap : votre assistant IA va pouvoir travailler avec ceux de vos proches",
-  "url": "https://www.01net.com/actualites/muse-franchit-un-cap-votre-assistant-ia-va-pouvoir-travailler-avec-ceux-de-vos-proches.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T12:00:10+00:00",
-  "excerpt": "Meta a présenté une nouvelle fonction pour ses agents IA, baptisée Muse Network. Elle permet à votre agent Muse de travailler avec ceux de vos proches. Cette fonction doit permettre de travailler et de s'organiser à plusieurs, sans devoir communiquer à plusieurs."
- },
- {
-  "id": "c0efd3bb69fc",
-  "title": "An update on OpenAI’s approach to safety cases",
-  "url": "https://openai.com/index/openai-safety-cases-update",
-  "source": "OpenAI",
-  "source_type": "Labo",
-  "published": "2026-12-22T12:00:00+00:00",
-  "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
- },
- {
-  "id": "57e0a779529a",
-  "title": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T11:44:32+00:00",
-  "excerpt": "Box enrichit son plugin pour Claude afin de permettre aux agents IA de traiter des fichiers complexes et d'enregistrer leurs productions dans sa plateforme de gestion documentaire. Le fournisseur s'appuie sur une extension du protocole MCP et introduit des compétences métier dédiées aux services financiers et aux sciences de la vie."
- },
- {
-  "id": "e2b030c2af7a",
-  "title": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-22T11:08:27+00:00",
-  "excerpt": "Meta veut faire communiquer les assistants IA personnels sans que leurs utilisateurs aient à coordonner chaque échange. Avec Muse Network, les agents peuvent organiser des activités communes, partager des informations et suivre des tâches, dans un cadre où les autorisations restent contrôlées par leurs propriétaires."
  }
 ]

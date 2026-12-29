@@ -9083,5 +9083,137 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-29T10:45:12.601925+00:00"
+ },
+ "7bb400675315": {
+  "id": "7bb400675315",
+  "titre": "Nvidia a investi dans plus de 100 start-up d'IA depuis 2023",
+  "resume": "Nvidia a pris des participations dans plus de 100 start-up d'IA ces dernières années, des laboratoires de modèles aux entreprises de robotique.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:43:59.599720+00:00"
+ },
+ "bb7cf6f444d2": {
+  "id": "bb7cf6f444d2",
+  "titre": "Des investisseurs prévoient une IA moins chère à utiliser en 2027",
+  "resume": "Des investisseurs et fondateurs anticipent pour 2027 une baisse du coût d'usage de l'IA, une concentration des infrastructures et une pression sur les prix des grands laboratoires.",
+  "pourquoi": "Les entreprises clientes pourraient payer moins cher l'accès aux modèles les plus avancés.",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:43:59.599720+00:00"
+ },
+ "45d89ac129f5": {
+  "id": "45d89ac129f5",
+  "titre": "Anthropic reconnaît une collecte de données expérimentale dans Claude mobile",
+  "resume": "Anthropic admet avoir testé sur ses applications iOS et Android un dispositif proche du module d'inspection des postes de travail qu'il a désactivé dans Claude Desktop. Sur ordinateur, les comptes Team et Enterprise étaient exclus, mais des comptes personnels utilisés sur des appareils professionnels ont pu être concernés.",
+  "pourquoi": "Les entreprises dont les salariés utilisent Claude avec un compte personnel ont intérêt à vérifier quelles données ont pu être collectées.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:43:59.599720+00:00"
+ },
+ "4c74a27492d7": {
+  "id": "4c74a27492d7",
+  "titre": "Reflection AI fait tourner son modèle Beam 1.0 sur quatre puces Nvidia",
+  "resume": "Reflection AI fait fonctionner Beam 1.0, un modèle de 501 milliards de paramètres, sur quatre GPU Nvidia B300 au lieu de huit, grâce à la quantification (réduction de la précision des nombres pour alléger le modèle). Il garde sa fenêtre de contexte d'un million de tokens, mais compresser la mémoire de travail à 4 bits dégrade les résultats des agents de programmation.",
+  "pourquoi": "",
+  "categorie": "Modèles",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:43:59.599720+00:00"
+ },
+ "17a126bdef40": {
+  "id": "17a126bdef40",
+  "titre": "Google récapitule ses 60 principales annonces de 2026",
+  "resume": "Google publie la liste de ses 60 principales annonces de l'année 2026.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:43:59.599720+00:00"
+ },
+ "8f5e311dbe36": {
+  "id": "8f5e311dbe36",
+  "titre": "Google résume ses annonces IA de décembre 2026",
+  "resume": "Google publie un récapitulatif de ses annonces sur l'IA du mois de décembre 2026.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:43:59.599720+00:00"
+ },
+ "0c742d8bacd1": {
+  "id": "0c742d8bacd1",
+  "titre": "Les démocrates américains préparent des lois sur la tech et l'IA",
+  "resume": "Après une campagne des élections de mi-mandat 2026 centrée sur la responsabilité des géants de la tech et l'IA, les démocrates pourront agir au Congrès à partir du 3 janvier. Les craintes liées aux centres de données d'IA, accusés de faire monter les prix de l'énergie, ont pesé dans la campagne.",
+  "pourquoi": "Les géants de la tech pourraient faire face à de nouvelles règles aux États-Unis dès 2027.",
+  "categorie": "Régulation",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:43:59.599720+00:00"
+ },
+ "91e4d69ff76f": {
+  "id": "91e4d69ff76f",
+  "titre": "Sony entraîne son IA sur les données des joueurs PlayStation",
+  "resume": "Sony a peut-être utilisé depuis plusieurs mois les données personnelles des comptes PlayStation pour entraîner ses systèmes d'IA. Les utilisateurs n'ont été informés de cette nouvelle politique de confidentialité que fin décembre.",
+  "pourquoi": "Les joueurs PlayStation voient leurs données servir à l'IA de Sony sans accord préalable.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:43:59.599720+00:00"
+ },
+ "b307abf05679": {
+  "id": "b307abf05679",
+  "titre": "McKinsey réorganise ses achats d'IA face à l'envolée de ses coûts",
+  "resume": "Entre janvier et septembre 2026, la consommation de tokens de McKinsey a été multipliée par environ 30 et ses dépenses par six, selon le Financial Times. Sans plafonner l'usage, le cabinet renégocie ses licences, répartit les requêtes entre plusieurs fournisseurs et réserve les modèles les plus puissants aux tâches complexes.",
+  "pourquoi": "Les entreprises qui déploient l'IA à grande échelle peuvent reprendre ces méthodes pour limiter leur facture.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:43:59.599720+00:00"
+ },
+ "cd103dbeb6bf": {
+  "id": "cd103dbeb6bf",
+  "titre": "La politique de Sony sur l'IA PlayStation ne permet pas de refuser",
+  "resume": "La nouvelle politique de confidentialité de PlayStation autorise Sony à entraîner son IA sur les données personnelles des joueurs, sans possibilité de s'y opposer.",
+  "pourquoi": "Les joueurs qui refusent cet usage n'ont d'autre choix que de cesser d'utiliser leur compte.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:43:59.599720+00:00"
+ },
+ "711573dcb633": {
+  "id": "711573dcb633",
+  "titre": "Anthropic retire de Claude Desktop un module qui inspectait les appareils",
+  "resume": "Anthropic a supprimé de l'application Claude Desktop un module non déclaré, baptisé « Umber Finch », qui collectait en silence des informations sur les appareils de certains utilisateurs. Le développeur chinois WildVariable l'a découvert : le module effectuait 153 requêtes système sur son PC. Le retrait intervient après des critiques qui qualifiaient l'outil de « logiciel espion ».",
+  "pourquoi": "Les entreprises qui installent Claude Desktop sur leurs postes ont une raison de vérifier ce que l'application collecte.",
+  "categorie": "Outils",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:44:04.074007+00:00"
+ },
+ "6577ca1e06b8": {
+  "id": "6577ca1e06b8",
+  "titre": "Claude propose une suite bureautique pour créer des documents partageables",
+  "resume": "Claude dispose désormais d'une suite bureautique, comparable à Google Docs, qui permet de rédiger des documents partageables à côté du chatbot. Un journaliste de The Verge qui l'a testée craint qu'elle multiplie au travail les contenus générés par l'IA de faible qualité.",
+  "pourquoi": "Les salariés qui utilisent déjà Claude peuvent produire et partager leurs documents sans passer par un autre logiciel.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-29T18:44:04.074007+00:00"
  }
 }
