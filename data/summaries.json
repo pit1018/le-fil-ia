@@ -9215,5 +9215,60 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-29T18:44:04.074007+00:00"
+ },
+ "fe00794231f4": {
+  "id": "fe00794231f4",
+  "titre": "Le patron de l'IA de Meta tient en privé un discours moins optimiste",
+  "resume": "En privé, Alexandr Wang, responsable de l'IA chez Meta, a décrit l'IA de façon moins positive que la communication officielle du groupe.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T00:24:48.387855+00:00"
+ },
+ "64ebc72ed8fe": {
+  "id": "64ebc72ed8fe",
+  "titre": "TechCrunch publie ses enquêtes préférées de 2026",
+  "resume": "TechCrunch revient sur ses révélations de l'année en cybersécurité, IA, véhicules autonomes, capital-risque et technologies climatiques.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T00:24:48.387855+00:00"
+ },
+ "f8c877cc7fa4": {
+  "id": "f8c877cc7fa4",
+  "titre": "Alexandr Wang (Meta) traite les humains d'idiots lors d'un événement privé",
+  "resume": "Selon le New York Times, qui s'est procuré un enregistrement, Alexandr Wang, 29 ans, chef de l'IA chez Meta, a déclaré devant des fondateurs de start-up que l'IA dépasserait « évidemment » les capacités humaines. Il a qualifié les humains de « retards » et a décrit une société future où les humains ne travaillent plus.",
+  "pourquoi": "Ces propos privés tranchent avec le discours public de Meta sur l'IA et exposent son dirigeant à des critiques.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T00:24:48.387855+00:00"
+ },
+ "1f1acd691f07": {
+  "id": "1f1acd691f07",
+  "titre": "Simon Willison dresse le bilan de son calendrier de l'Avent vidéo sur Datasette",
+  "resume": "Du 1er au 25 décembre, Simon Willison a publié une courte vidéo par jour sur les nouveautés 2026 de Datasette, un outil d'exploration de données ; Alex Garcia en a réalisé 3 sur 25. Il raconte notamment avoir utilisé des agents de code, des IA qui écrivent et exécutent du code, pour monter les vidéos.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T00:24:48.387855+00:00"
+ },
+ "9228559bb965": {
+  "id": "9228559bb965",
+  "titre": "XPeng prévoit que ses robots humanoïdes rapporteront plus que ses voitures",
+  "resume": "He Xiaopeng, fondateur et PDG du constructeur chinois XPeng, prévoit que son activité de robots humanoïdes dégagera plus de bénéfices que l'automobile d'ici trois à quatre ans.",
+  "pourquoi": "Un constructeur automobile parie sur les robots humanoïdes comme principale source de profit à moyen terme.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T00:24:48.387855+00:00"
  }
 }
