@@ -9380,5 +9380,16 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-30T15:58:47.652076+00:00"
+ },
+ "e8489d1ec8db": {
+  "id": "e8489d1ec8db",
+  "titre": "SpaceX aurait utilisé l'IA d'Anthropic pour entraîner Grok",
+  "resume": "SpaceX aurait utilisé un modèle d'Anthropic pour entraîner Grok, le chatbot développé par xAI, selon des articles du New York Times et de Reuters.",
+  "pourquoi": "Les conditions d'utilisation des laboratoires d'IA interdisent généralement de se servir de leurs modèles pour entraîner un concurrent, ce qui expose SpaceX à un conflit avec Anthropic.",
+  "categorie": "Business",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T21:59:33.056309+00:00"
  }
 }

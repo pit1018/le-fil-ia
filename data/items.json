@@ -1,5 +1,23 @@
 [
  {
+  "id": "e8489d1ec8db",
+  "title": "SpaceX used Anthropic AI to train Grok",
+  "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2026-12-30T18:09:34+00:00",
+  "excerpt": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 353 # Comments: 269"
+ },
+ {
+  "id": "6577ca1e06b8",
+  "title": "Claude’s office suite is a logical step toward workplace slopification",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-30T16:07:27+00:00",
+  "excerpt": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]"
+ },
+ {
   "id": "1839281ef9a2",
   "title": "« Les humains sont si stupides » : les propos chocs du patron de l’IA de Meta sur un monde sans travailleurs",
   "url": "https://www.01net.com/actualites/les-humains-sont-si-stupides-les-propos-chocs-du-patron-de-lia-de-meta-sur-un-monde-sans-travailleurs.html",
@@ -204,7 +222,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-29T11:37:46+00:00",
-  "excerpt": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 714 # Comments: 418"
+  "excerpt": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 719 # Comments: 423"
  },
  {
   "id": "711573dcb633",
@@ -222,7 +240,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-29T04:13:21+00:00",
-  "excerpt": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 469 # Comments: 238"
+  "excerpt": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 472 # Comments: 240"
  },
  {
   "id": "a5afb46d3620",
@@ -303,7 +321,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-28T12:39:41+00:00",
-  "excerpt": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 401 # Comments: 182"
+  "excerpt": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 401 # Comments: 184"
  },
  {
   "id": "7c1345c8a5ef",
@@ -375,7 +393,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T13:29:24+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 437 # Comments: 345"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 438 # Comments: 345"
  },
  {
   "id": "1f42131e05e1",
@@ -429,7 +447,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T17:23:59+00:00",
-  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 241 # Comments: 396"
+  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 241 # Comments: 397"
  },
  {
   "id": "a9af9ae6594c",
@@ -438,7 +456,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T16:19:19+00:00",
-  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1207 # Comments: 476"
+  "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1208 # Comments: 476"
  },
  {
   "id": "ae5270650d65",
@@ -573,7 +591,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1287 # Comments: 760"
+  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1288 # Comments: 760"
  },
  {
   "id": "59aa7564c363",
@@ -646,149 +664,5 @@
   "source_type": "Presse",
   "published": "2026-12-23T22:19:38+00:00",
   "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
- },
- {
-  "id": "3ac06279d1ef",
-  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-  "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-23T19:56:25+00:00",
-  "excerpt": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 221 # Comments: 110"
- },
- {
-  "id": "026de195031c",
-  "title": "Open-source AI backers are organizing for a Washington fight",
-  "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-23T19:17:45+00:00",
-  "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2015 # Comments: 746"
- },
- {
-  "id": "8914a7e81871",
-  "title": "The year AI hacked it all",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-23T19:09:02+00:00",
-  "excerpt": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]"
- },
- {
-  "id": "cd2da7871ea3",
-  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-23T18:51:10+00:00",
-  "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
- },
- {
-  "id": "a22e85875d45",
-  "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-  "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-23T18:30:32+00:00",
-  "excerpt": "Without good prompts, AI writes too many words too quickly."
- },
- {
-  "id": "f5c85fb931b0",
-  "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-  "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-23T18:12:10+00:00",
-  "excerpt": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
- },
- {
-  "id": "ceb80ababb20",
-  "title": "The year AI broke our faith in the written world",
-  "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-23T18:06:53+00:00",
-  "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]"
- },
- {
-  "id": "2dddb68f8580",
-  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-23T17:46:50+00:00",
-  "excerpt": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 500 # Comments: 247"
- },
- {
-  "id": "6577ca1e06b8",
-  "title": "Claude’s office suite is a logical step toward workplace slopification",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-23T17:28:42+00:00",
-  "excerpt": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]"
- },
- {
-  "id": "1ba380494426",
-  "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-  "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-23T17:22:03+00:00",
-  "excerpt": "Feared China crackdown on rare earths could slow chip production globally."
- },
- {
-  "id": "c400439ee7c4",
-  "title": "See the data behind our investigation of deaths at the border",
-  "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-23T17:00:00+00:00",
-  "excerpt": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…"
- },
- {
-  "id": "394918179be1",
-  "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-  "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-23T17:00:00+00:00",
-  "excerpt": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…"
- },
- {
-  "id": "c5dd11cfe308",
-  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-  "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-23T16:43:29+00:00",
-  "excerpt": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
- },
- {
-  "id": "6c0ddd2485f4",
-  "title": "This $99 phone has a vibe-codable OS",
-  "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-23T16:42:13+00:00",
-  "excerpt": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]"
- },
- {
-  "id": "57dfb3160acb",
-  "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-23T16:24:01+00:00",
-  "excerpt": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]"
- },
- {
-  "id": "eb57984e46fa",
-  "title": "US AI regulations, from principles to (a lack of) actions",
-  "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-  "source": "Ars Technica",
-  "source_type": "Presse",
-  "published": "2026-12-23T16:01:07+00:00",
-  "excerpt": "Dr. Alondra Nelson talks about how the US might handle AI regulation."
  }
 ]
