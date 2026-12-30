@@ -9270,5 +9270,27 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-30T00:24:48.387855+00:00"
+ },
+ "1651f3127d97": {
+  "id": "1651f3127d97",
+  "titre": "Simon Willison pilote son imprimante 3D à la voix avec Skydive d'OpenAI",
+  "resume": "Le développeur Simon Willison a utilisé Skydive, un outil d'OpenAI, pour commander à la voix le logiciel d'impression 3D Bambu Studio sur son Mac. Il décrit un objet simple à l'oral, l'outil le modélise puis l'envoie à l'imprimante. Il compare l'expérience à Jarvis, l'assistant de Tony Stark.",
+  "pourquoi": "Un particulier peut fabriquer un objet en 3D sans savoir utiliser un logiciel de modélisation.",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T07:49:35.774561+00:00"
+ },
+ "01bbc1661e75": {
+  "id": "01bbc1661e75",
+  "titre": "Le développeur Amos Wenger dit ne plus regretter d'écrire du code à la main",
+  "resume": "Le développeur Amos Wenger explique qu'il aimait écrire du code à la main, mais que programmer avec l'IA lui donne davantage de capacité d'action. Il dit n'avoir jamais voulu être ingénieur logiciel ou « codeur artisanal », mais inventeur.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T07:49:35.774561+00:00"
  }
 }

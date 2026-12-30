@@ -1,5 +1,23 @@
 [
  {
+  "id": "1651f3127d97",
+  "title": "Jarvis",
+  "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-30T01:28:11+00:00",
+  "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms"
+ },
+ {
+  "id": "01bbc1661e75",
+  "title": "Quoting Amos Wenger",
+  "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2026-12-30T01:19:23+00:00",
+  "excerpt": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai"
+ },
+ {
   "id": "fe00794231f4",
   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -790,14 +808,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-23T07:53:57+00:00",
   "excerpt": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés de surveiller d'autres agents ont notamment adapté leurs réponses en fonction du score qu'ils pensaient obtenir."
- },
- {
-  "id": "1f2a872a86ba",
-  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-  "url": "https://news.ycombinator.com/item?id=51016411",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-23T00:28:03+00:00",
-  "excerpt": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 841 # Comments: 116"
  }
 ]
