@@ -9292,5 +9292,93 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-30T07:49:35.774561+00:00"
+ },
+ "1839281ef9a2": {
+  "id": "1839281ef9a2",
+  "titre": "Alexandr Wang, patron de l'IA de Meta, prédit en privé des humains rendus obsolètes",
+  "resume": "Selon un enregistrement obtenu par le New York Times, Alexandr Wang, chargé de l'IA chez Meta, a affirmé devant des entrepreneurs que les géants de la tech allaient vider l'économie de sa substance et rendre les humains obsolètes. En public, Mark Zuckerberg assure que l'IA doit renforcer les humains plutôt que les remplacer.",
+  "pourquoi": "Ces propos contredisent la ligne officielle de Meta sur l'emploi, au moment où l'entreprise investit massivement dans l'IA.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T15:58:47.652076+00:00"
+ },
+ "d790ec403df2": {
+  "id": "d790ec403df2",
+  "titre": "Google Docs : comment masquer les suggestions « Écrire avec Gemini »",
+  "resume": "Un guide explique comment désactiver les fenêtres « write with Gemini » qui s'affichent dans Google Docs.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T15:58:47.652076+00:00"
+ },
+ "cbb9f8e25f6f": {
+  "id": "cbb9f8e25f6f",
+  "titre": "Le FBI enquête sur le vol de code de modèles Gemini chez Google",
+  "resume": "Le FBI enquête sur la cyberattaque qui a permis à des pirates de voler du code lié à deux modèles Gemini récemment lancés, selon le Financial Times. Google collabore avec l'agence. L'ampleur du vol reste inconnue.",
+  "pourquoi": "Si les poids des modèles, c'est-à-dire les paramètres qui les font fonctionner, ont été dérobés, des tiers pourraient utiliser Gemini sans le contrôle de Google.",
+  "categorie": "Business",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T15:58:47.652076+00:00"
+ },
+ "0671859a54e1": {
+  "id": "0671859a54e1",
+  "titre": "Alexandr Wang s'excuse après ses propos sur les humains et l'emploi",
+  "resume": "Le responsable de l'IA chez Meta a présenté ses excuses sur X pour le langage employé dans une conversation privée révélée par le New York Times. Il y dénigrait les capacités intellectuelles humaines et évoquait le remplacement des travailleurs par l'IA.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T15:58:47.652076+00:00"
+ },
+ "03a6920f747c": {
+  "id": "03a6920f747c",
+  "titre": "Helen Toner demande à Google de dire si les poids de Gemini ont été volés",
+  "resume": "La chercheuse Helen Toner juge l'annonce de Google sur une « exfiltration non autorisée depuis un environnement de test » trop vague. Selon elle, si les poids du modèle, ses paramètres internes, ont été dérobés, ce serait le premier cas connu dans une grande entreprise d'IA.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T15:58:47.652076+00:00"
+ },
+ "b0383381971f": {
+  "id": "b0383381971f",
+  "titre": "Google retire la fonction Camera Coach des Pixel 10 et 11",
+  "resume": "Camera Coach, une fonction d'IA lancée sur le Pixel 10 pour aider à mieux photographier, sera supprimée automatiquement de l'application Appareil photo des Pixel 10 et 11 le 31 janvier, a annoncé Google par e-mail aux utilisateurs.",
+  "pourquoi": "Les propriétaires de Pixel perdent une fonction mise en avant lors du lancement de l'appareil.",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T15:58:47.652076+00:00"
+ },
+ "14b2d5809146": {
+  "id": "14b2d5809146",
+  "titre": "Les « neoclouds » financés par Nvidia s'attendent à une année 2027 difficile",
+  "resume": "Les neoclouds, ces entreprises qui achètent des puces Nvidia et louent la puissance de calcul aux développeurs d'IA, abordent une année 2027 agitée. Nvidia a investi dans plusieurs d'entre elles, dont CoreWeave, Crusoe, Lambda, Nebius, Nscale et IREN.",
+  "pourquoi": "Un retrait du soutien de Nvidia fragiliserait ces fournisseurs et les entreprises d'IA qui dépendent de leur capacité de calcul.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T15:58:47.652076+00:00"
+ },
+ "8914a7e81871": {
+  "id": "8914a7e81871",
+  "titre": "The Verge dresse le bilan des failles de sécurité liées à l'IA en 2026",
+  "resume": "Selon The Verge, les incidents de cybersécurité liés à l'IA se sont succédé à partir d'avril 2026, avec une nouvelle révélation chaque mois, voire chaque semaine.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-30T15:58:47.652076+00:00"
  }
 }
