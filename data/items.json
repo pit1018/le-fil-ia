@@ -1,5 +1,32 @@
 [
  {
+  "id": "787488f77b6e",
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "source": "TechCrunch",
+  "source_type": "Presse",
+  "published": "2026-12-31T18:30:00+00:00",
+  "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+ },
+ {
+  "id": "a65e9cd873d8",
+  "title": "IA vocale : 2027, l'année du passage à l'échelle dans les entreprises",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-31T14:45:00+00:00",
+  "excerpt": "En deux semaines, Google, Meta, OpenAI et Alibaba ont présenté de nouveaux modèles de conversation en temps réel. Plus de la moitié des multinationales interrogées par Avoxi et Metrigy utilisent déjà des agents vocaux, et 92 % en utilisent ou prévoient de le faire d'ici deux ans. Leur généralisation dépendra de leur fiabilité et de leur coût par demande résolue."
+ },
+ {
+  "id": "dd62b0ebd7b5",
+  "title": "Sur Android, Gemini pourrait poursuivre les conversations hors ligne avec Gemma 4",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/sur-android-gemini-pourrait-poursuivre-les-conversations-hors-ligne-avec-gemma-4",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-31T13:45:00+00:00",
+  "excerpt": "Une analyse du code de l'application Google sur Android révèle des travaux sur un mode hors ligne de Gemini reposant sur une version téléchargeable de Gemma 4. La possibilité de passer d'un modèle local à un modèle hébergé dans le cloud au cours d'une même conversation soulève des questions sur la gestion du contexte et la confidentialité des échanges."
+ },
+ {
   "id": "5be2efb78d93",
   "title": "SpaceX aurait utilisé Claude pour entraîner Grok",
   "url": "https://www.lemondeinformatique.fr/donnees-ia/spacex-aurait-utilise-claude-pour-entrainer-grok",
@@ -333,6 +360,15 @@
   "excerpt": ""
  },
  {
+  "id": "c6effd7a310e",
+  "title": "2026’s biggest power play",
+  "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "source": "The Verge",
+  "source_type": "Presse",
+  "published": "2026-12-28T15:41:27+00:00",
+  "excerpt": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]"
+ },
+ {
   "id": "15b7a4e9afca",
   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
@@ -565,77 +601,5 @@
   "source_type": "Presse",
   "published": "2026-12-24T22:32:42+00:00",
   "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
- },
- {
-  "id": "dd87d41dc2fa",
-  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-24T16:13:17+00:00",
-  "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
- },
- {
-  "id": "221d5fba85d4",
-  "title": "Why tech made us feel insane this year",
-  "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-24T16:01:28+00:00",
-  "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
- },
- {
-  "id": "ff1d0d2ea57e",
-  "title": "Popular to-do app Things now works with ChatGPT and Claude",
-  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-24T15:00:00+00:00",
-  "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
- },
- {
-  "id": "3b0c19e24540",
-  "title": "« Les films coûtent très cher » : Marvel envisage d’utiliser l’IA pour les prochains Avengers",
-  "url": "https://www.01net.com/actualites/les-films-coutent-tres-cher-marvel-envisage-dutiliser-lia-pour-les-prochains-avengers.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-24T14:01:10+00:00",
-  "excerpt": "Dans une interview, le président de Marvel Studios Kevin Feige a abordé la question de l'arrivée de l'IA dans le cinéma. Pour lui, c'est « inévitable » et son studio l'envisage pour gagner en efficacité et donc réaliser de nouveaux films avec des budgets plus limités."
- },
- {
-  "id": "ef080b5efb91",
-  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-24T13:08:03+00:00",
-  "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]"
- },
- {
-  "id": "d8c15178ab12",
-  "title": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-24T12:30:00+00:00",
-  "excerpt": "Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de recherche en Allemagne et prévoit de déployer ses modèles sur le cloud de Schwarz Digits pour répondre aux besoins des administrations et des entreprises européennes en matière d'IA souveraine."
- },
- {
-  "id": "d259095bd86a",
-  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-  "source": "Hacker News",
-  "source_type": "Communauté",
-  "published": "2026-12-24T11:33:09+00:00",
-  "excerpt": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1288 # Comments: 760"
- },
- {
-  "id": "59aa7564c363",
-  "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-24T10:50:37+00:00",
-  "excerpt": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]"
  }
 ]

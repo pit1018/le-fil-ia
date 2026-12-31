@@ -9435,5 +9435,49 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-31T10:35:12.328963+00:00"
+ },
+ "787488f77b6e": {
+  "id": "787488f77b6e",
+  "titre": "TechCrunch recense les projets et start-up d'IA qui ont échoué",
+  "resume": "TechCrunch tient une liste des projets d'IA arrêtés ou décevants, du Siri dopé à l'IA d'Apple, plusieurs fois repoussé, au lancement confus de la « super app » d'OpenAI.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-31T18:37:00.027370+00:00"
+ },
+ "a65e9cd873d8": {
+  "id": "a65e9cd873d8",
+  "titre": "Plus de la moitié des multinationales utilisent déjà des agents vocaux",
+  "resume": "Selon une enquête d'Avoxi et Metrigy, plus de la moitié des multinationales interrogées utilisent des agents vocaux, et 92 % les utilisent ou prévoient de le faire d'ici deux ans. En deux semaines, Google, Meta, OpenAI et Alibaba ont présenté de nouveaux modèles de conversation en temps réel.",
+  "pourquoi": "Les entreprises qui équipent leurs services clients jugeront ces agents sur leur fiabilité et leur coût par demande résolue.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-31T18:37:00.027370+00:00"
+ },
+ "dd62b0ebd7b5": {
+  "id": "dd62b0ebd7b5",
+  "titre": "Google prépare un mode hors ligne pour Gemini sur Android",
+  "resume": "Le code de l'application Google sur Android montre des travaux sur un mode hors ligne de Gemini, fondé sur une version téléchargeable du modèle Gemma 4. Une même conversation pourrait passer d'un modèle installé sur le téléphone à un modèle hébergé dans le cloud.",
+  "pourquoi": "Les utilisateurs Android pourraient utiliser l'assistant sans connexion, mais le passage entre téléphone et cloud pose la question de la confidentialité des échanges.",
+  "categorie": "Outils",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-31T18:37:00.027370+00:00"
+ },
+ "c6effd7a310e": {
+  "id": "c6effd7a310e",
+  "titre": "Le centre de données IA de Meta en Louisiane exige trois centrales à gaz",
+  "resume": "Le centre de données IA de Meta en Louisiane rurale, un projet de 27 milliards de dollars, devait consommer chaque année trois fois l'électricité de La Nouvelle-Orléans. Le fournisseur local Entergy prévoyait de construire trois centrales à gaz pour l'alimenter.",
+  "pourquoi": "Les habitants et le réseau électrique local supportent le coût énergétique des infrastructures d'IA.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-31T18:37:00.027370+00:00"
  }
 }
