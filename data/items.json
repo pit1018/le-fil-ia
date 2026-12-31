@@ -6,7 +6,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-30T18:09:34+00:00",
-  "excerpt": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 353 # Comments: 269"
+  "excerpt": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 455 # Comments: 390"
  },
  {
   "id": "6577ca1e06b8",
@@ -222,7 +222,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-29T11:37:46+00:00",
-  "excerpt": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 719 # Comments: 423"
+  "excerpt": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 721 # Comments: 423"
  },
  {
   "id": "711573dcb633",
@@ -240,7 +240,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-29T04:13:21+00:00",
-  "excerpt": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 472 # Comments: 240"
+  "excerpt": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 474 # Comments: 244"
  },
  {
   "id": "a5afb46d3620",
@@ -447,7 +447,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T17:23:59+00:00",
-  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 241 # Comments: 397"
+  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 241 # Comments: 399"
  },
  {
   "id": "a9af9ae6594c",
@@ -637,32 +637,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-24T07:11:38+00:00",
   "excerpt": "Alors qu’Anthropic restreint l’accès à certaines capacités de Claude Opus 5.6 pour les scientifiques, Mistral prend le contre-pied avec la création d'un groupe de chercheurs baptisé Mistral Discovery. L’entreprise française veut leur permettre d’accéder librement à ses modèles d’IA pour accélérer la découverte scientifique."
- },
- {
-  "id": "61a9eafa0d27",
-  "title": "Datasette Edit (Datasette Advent Day 23)",
-  "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-23T23:55:15+00:00",
-  "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent"
- },
- {
-  "id": "544dbd742c34",
-  "title": "No human in the loop",
-  "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-  "source": "The Verge",
-  "source_type": "Presse",
-  "published": "2026-12-23T23:13:56+00:00",
-  "excerpt": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]"
- },
- {
-  "id": "afb5de3acfc7",
-  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-  "source": "TechCrunch",
-  "source_type": "Presse",
-  "published": "2026-12-23T22:19:38+00:00",
-  "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
  }
 ]
