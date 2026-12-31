@@ -1,12 +1,48 @@
 [
  {
+  "id": "5be2efb78d93",
+  "title": "SpaceX aurait utilisé Claude pour entraîner Grok",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/spacex-aurait-utilise-claude-pour-entrainer-grok",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-31T10:22:49+00:00",
+  "excerpt": "Pendant plus d'un an, les équipes d'Elon Musk auraient exploité Claude pour améliorer Grok, quitte à contourner les restrictions d'Anthropic, révèle le New York Times. Selon une source du quotidien, le concepteur de Claude aurait depuis obtenu un droit d'audit chez son concurrent, auquel il pourrait verser jusqu'à 120,5 milliards de dollars pour la location de capacités de calcul."
+ },
+ {
+  "id": "ac474b9bfc89",
+  "title": "IA générative : les nouveaux modèles perdent rapidement du terrain face à leurs successeurs",
+  "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-generative-les-nouveaux-modeles-perdent-rapidement-du-terrain-face-a-leurs-successeurs",
+  "source": "Le Monde Informatique",
+  "source_type": "Presse FR",
+  "published": "2026-12-31T09:55:55+00:00",
+  "excerpt": "La durée de vie commerciale des modèles d'intelligence artificielle se raccourcit. Selon les données d'OpenRouter reprises dans son rapport State of AI 2026, 82 % des tokens consommés sur sa plateforme en octobre provenaient de modèles lancés depuis moins de trois mois."
+ },
+ {
+  "id": "9b6fc2c0dd34",
+  "title": "« Ne dites pas ce que je veux entendre » : ce juge britannique en a marre de l’IA, mais donne ses conseils pour bien l’utiliser",
+  "url": "https://www.01net.com/actualites/ne-dites-pas-ce-que-je-veux-entendre-ce-juge-britannique-en-a-marre-de-lia-mais-donne-ses-conseils-pour-bien-lutiliser.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-31T06:05:33+00:00",
+  "excerpt": "Le juge Barry Clarke, président des Employment Tribunals d'Angleterre et du pays de Galles, en a eu marre des demandes de procédures rédigées par l'intelligence artificielle par des justiciables. Il a publié ce 21 décembre un guide complet sur l'IA pour mieux lancer des procédures judiciaires."
+ },
+ {
+  "id": "044e75cc7be8",
+  "title": "« J’ai un bruit » : ChatGPT pourrait bientôt trouver la panne à votre place",
+  "url": "https://www.01net.com/actualites/jai-un-bruit-chatgpt-pourrait-bientot-trouver-la-panne-a-votre-place.html",
+  "source": "01net",
+  "source_type": "Presse FR",
+  "published": "2026-12-31T05:40:13+00:00",
+  "excerpt": "ChatGPT pourrait bientôt devenir un allié précieux des automobilistes. Grâce à son nouveau modèle GPT-6.3 Astra, l'intelligence artificielle est capable d'analyser directement des enregistrements audio et pourrait ainsi identifier certaines pannes mécaniques en écoutant simplement le moteur."
+ },
+ {
   "id": "e8489d1ec8db",
   "title": "SpaceX used Anthropic AI to train Grok",
   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-30T18:09:34+00:00",
-  "excerpt": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 455 # Comments: 390"
+  "excerpt": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 523 # Comments: 422"
  },
  {
   "id": "6577ca1e06b8",
@@ -222,7 +258,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-29T11:37:46+00:00",
-  "excerpt": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 721 # Comments: 423"
+  "excerpt": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 723 # Comments: 423"
  },
  {
   "id": "711573dcb633",
@@ -240,7 +276,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-29T04:13:21+00:00",
-  "excerpt": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 474 # Comments: 244"
+  "excerpt": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 474 # Comments: 246"
  },
  {
   "id": "a5afb46d3620",
@@ -357,7 +393,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T19:28:49+00:00",
-  "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 238 # Comments: 166"
+  "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 239 # Comments: 166"
  },
  {
   "id": "27efa4f483e1",
@@ -411,7 +447,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-27T09:16:39+00:00",
-  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 580 # Comments: 280"
+  "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 580 # Comments: 282"
  },
  {
   "id": "1088c21ad796",
@@ -447,7 +483,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-26T17:23:59+00:00",
-  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 241 # Comments: 399"
+  "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 241 # Comments: 400"
  },
  {
   "id": "a9af9ae6594c",
@@ -601,41 +637,5 @@
   "source_type": "Presse",
   "published": "2026-12-24T10:50:37+00:00",
   "excerpt": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]"
- },
- {
-  "id": "28332c26199e",
-  "title": "AI is giving people an extreme case of future shock",
-  "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-  "source": "MIT Technology Review",
-  "source_type": "Presse",
-  "published": "2026-12-24T10:00:00+00:00",
-  "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
- },
- {
-  "id": "47802dd054ae",
-  "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
-  "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
-  "source": "Le Monde Informatique",
-  "source_type": "Presse FR",
-  "published": "2026-12-24T10:00:00+00:00",
-  "excerpt": "Après avoir suspendu son modèle expérimental EIM1, OpenAI s'apprête à en reprendre l'utilisation interne sous des conditions plus restrictives. L'enquête du fournisseur révèle qu'un salarié avait délibérément neutralisé plusieurs dispositifs de sécurité et précise dans quelles circonstances les agents se sont détournés de leur mission."
- },
- {
-  "id": "3c32f76d12ff",
-  "title": "Avec Claude, vous n’avez plus besoin d’entrer votre mot de passe sur Mac et iPhone",
-  "url": "https://www.01net.com/actualites/avec-claude-vous-navez-plus-besoin-dentrer-votre-mot-de-passe-sur-mac-et-iphone.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-24T08:00:54+00:00",
-  "excerpt": "Anthropic lance en bêta une fonction sur iPhone et Mac qui permet à Claude d'utiliser les identifiants déjà enregistrés sur l'appareil pour se connecter sur les sites. Le chatbot n'a plus besoin d'attendre que vous lui donniez les identifiants ou l'autorisation de les rentrer."
- },
- {
-  "id": "28122fd99f13",
-  "title": "Alors qu’Anthropic restreint l’accès à Claude, Mistral ouvre grand les portes de l’IA aux scientifiques",
-  "url": "https://www.01net.com/actualites/alors-quanthropic-restreint-lacces-a-claude-mistral-ouvre-grand-les-portes-de-lia-aux-scientifiques.html",
-  "source": "01net",
-  "source_type": "Presse FR",
-  "published": "2026-12-24T07:11:38+00:00",
-  "excerpt": "Alors qu’Anthropic restreint l’accès à certaines capacités de Claude Opus 5.6 pour les scientifiques, Mistral prend le contre-pied avec la création d'un groupe de chercheurs baptisé Mistral Discovery. L’entreprise française veut leur permettre d’accéder librement à ses modèles d’IA pour accélérer la découverte scientifique."
  }
 ]

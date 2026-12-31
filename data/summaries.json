@@ -9391,5 +9391,49 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-30T21:59:33.056309+00:00"
+ },
+ "5be2efb78d93": {
+  "id": "5be2efb78d93",
+  "titre": "Les équipes d'Elon Musk auraient utilisé Claude pour entraîner Grok",
+  "resume": "Pendant plus d'un an, les équipes d'Elon Musk auraient exploité Claude, l'IA d'Anthropic, pour améliorer Grok, en contournant les restrictions de son concepteur, selon le New York Times. D'après une source du quotidien, Anthropic aurait depuis obtenu un droit d'audit chez son concurrent. Anthropic pourrait aussi lui verser jusqu'à 120,5 milliards de dollars pour louer des capacités de calcul.",
+  "pourquoi": "Si les faits sont confirmés, Anthropic dispose d'un droit de regard sur un concurrent dont il est aussi client pour la puissance de calcul.",
+  "categorie": "Business",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-31T10:35:12.328963+00:00"
+ },
+ "ac474b9bfc89": {
+  "id": "ac474b9bfc89",
+  "titre": "Les modèles d'IA récents sont vite délaissés au profit de leurs successeurs",
+  "resume": "En octobre, 82 % des tokens (unités de texte traitées par les modèles) consommés sur la plateforme OpenRouter provenaient de modèles lancés depuis moins de trois mois, selon son rapport State of AI 2026.",
+  "pourquoi": "Les éditeurs de modèles disposent de quelques mois seulement pour rentabiliser chaque nouvelle version.",
+  "categorie": "Business",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-31T10:35:12.328963+00:00"
+ },
+ "9b6fc2c0dd34": {
+  "id": "9b6fc2c0dd34",
+  "titre": "Un juge britannique publie un guide sur l'usage de l'IA en justice",
+  "resume": "Barry Clarke, président des Employment Tribunals (tribunaux du travail) d'Angleterre et du pays de Galles, a publié le 21 décembre un guide sur l'usage de l'IA pour engager une procédure. Il réagit à l'afflux de demandes rédigées par IA par des justiciables.",
+  "pourquoi": "Les justiciables britanniques qui rédigent leurs demandes avec une IA disposent désormais de règles d'usage fixées par le président de ces tribunaux.",
+  "categorie": "Régulation",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-31T10:35:12.328963+00:00"
+ },
+ "044e75cc7be8": {
+  "id": "044e75cc7be8",
+  "titre": "ChatGPT pourrait diagnostiquer des pannes de voiture à l'oreille",
+  "resume": "Avec son nouveau modèle GPT-6.3 Astra, ChatGPT peut analyser directement des enregistrements audio. Il pourrait ainsi identifier certaines pannes mécaniques en écoutant le bruit d'un moteur.",
+  "pourquoi": "Un automobiliste pourrait obtenir une première piste de diagnostic avant de passer au garage.",
+  "categorie": "Modèles",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2026-12-31T10:35:12.328963+00:00"
  }
 }
