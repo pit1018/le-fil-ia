@@ -9545,5 +9545,27 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2027-01-01T00:17:50.511063+00:00"
+ },
+ "b9e991443f39": {
+  "id": "b9e991443f39",
+  "titre": "L'IA physique connaît une année forte, avec des signes de ralentissement",
+  "resume": "L'IA physique, c'est-à-dire l'IA intégrée à des machines comme les robots, a progressé cette année, mais des signaux laissent craindre un ralentissement. Elle transforme le travail, l'usage militaire et les chaînes d'approvisionnement de la robotique.",
+  "pourquoi": "",
+  "categorie": "Business",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T16:35:36.871715+00:00"
+ },
+ "d80a30cbf72e": {
+  "id": "d80a30cbf72e",
+  "titre": "Des audits d'articles scientifiques par IA posent la question erreur ou fraude",
+  "resume": "Des outils d'IA servent à vérifier des articles scientifiques publiés et y repèrent des problèmes. Reste à distinguer les erreurs de bonne foi des fraudes.",
+  "pourquoi": "Les chercheurs dont les travaux sont signalés par ces outils peuvent voir leur réputation mise en cause, même pour une simple erreur.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T16:35:36.871715+00:00"
  }
 }
