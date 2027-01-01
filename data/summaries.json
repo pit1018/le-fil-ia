@@ -9567,5 +9567,82 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2027-01-01T16:35:36.871715+00:00"
+ },
+ "51d23a277cd2": {
+  "id": "51d23a277cd2",
+  "titre": "Plaud signale un piratage de ses enregistrements vocaux",
+  "resume": "Plaud, marque d'enregistreurs vocaux à IA, annonce une fuite de données : un pirate a eu accès à des données d'utilisateurs. Enregistrements, transcriptions et résumés générés par IA ont pu être consultés.",
+  "pourquoi": "Toute personne enregistrée avec un appareil Plaud, même sans en posséder un, peut voir ses propos exposés.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T22:39:42.079314+00:00"
+ },
+ "141e9de57286": {
+  "id": "141e9de57286",
+  "titre": "TechCrunch donne des conseils pour reprendre la main sur ses fils d'actualité",
+  "resume": "TechCrunch propose des méthodes pour ajuster ses fils sur les réseaux sociaux sans les quitter.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": false,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T22:39:42.079314+00:00"
+ },
+ "953292800cf8": {
+  "id": "953292800cf8",
+  "titre": "Anthropic a transmis par erreur des données de Claude à un tiers",
+  "resume": "Anthropic reconnaît avoir envoyé pendant plus de deux ans les titres de conversations Claude et des données de localisation à Sift, une plateforme de prévention de la fraude. L'entreprise affirme que Sift n'avait pas besoin de ces données et qu'elle n'aurait pas dû les envoyer.",
+  "pourquoi": "Les utilisateurs de Claude découvrent que des informations sur leurs conversations ont circulé hors d'Anthropic.",
+  "categorie": "Société",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T22:39:42.079314+00:00"
+ },
+ "b5f0c581d1df": {
+  "id": "b5f0c581d1df",
+  "titre": "Des chercheurs mettent au point une IA qui repère les risques cardiaques",
+  "resume": "Un outil d'IA détecte des signes précoces de maladies cardiovasculaires, plusieurs années avant l'apparition de complications graves.",
+  "pourquoi": "Les médecins pourraient traiter plus tôt les patients à risque.",
+  "categorie": "Recherche",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T22:39:42.079314+00:00"
+ },
+ "0d418c92aa20": {
+  "id": "0d418c92aa20",
+  "titre": "Un développeur décrit les difficultés de Show HN à l'ère de l'IA",
+  "resume": "Un billet sur la rubrique Show HN de Hacker News, où les développeurs présentent leurs projets, suscite une discussion sur l'effet de l'IA.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T22:39:42.079314+00:00"
+ },
+ "6f442c8be207": {
+  "id": "6f442c8be207",
+  "titre": "Un essai compare l'engouement de la Silicon Valley pour l'IA à une religion",
+  "resume": "Un article de 2024 publié par MIT Press Reader rapproche l'obsession de la Silicon Valley pour l'IA d'une croyance religieuse ; il est de nouveau très discuté sur Hacker News.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T22:39:42.079314+00:00"
+ },
+ "a4b09ac8ea2b": {
+  "id": "a4b09ac8ea2b",
+  "titre": "Des développeurs discutent de leur reconversion face à l'IA",
+  "resume": "Sur Hacker News, une question sur le métier vers lequel se tourner si l'IA remplace les développeurs a réuni plus de 700 commentaires.",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T22:39:42.079314+00:00"
  }
 }
