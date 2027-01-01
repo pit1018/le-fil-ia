@@ -9479,5 +9479,71 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2026-12-31T18:37:00.027370+00:00"
+ },
+ "3c8da843a2a4": {
+  "id": "3c8da843a2a4",
+  "titre": "SpaceX Super Intelligence lance Grok 5, classé juste derrière OpenAI et Anthropic",
+  "resume": "SpaceX Super Intelligence, anciennement SpaceXSI, a annoncé Grok 5 le dernier jour de 2026. Le cabinet d'évaluation Artificial Analysis lui attribue un score de 60, à égalité avec Gemini 4 Neon et juste derrière les meilleurs modèles d'OpenAI et d'Anthropic, soit 25 points de plus que Grok 4.7. Selon ses tests internes, il dépasse tous les modèles publics sur des tâches d'ingénierie de SpaceX et Tesla.",
+  "pourquoi": "Les entreprises qui comparent les modèles disposent d'une nouvelle option proche du meilleur niveau du marché.",
+  "categorie": "Modèles",
+  "importance": 4,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T00:17:50.511063+00:00"
+ },
+ "a1e8725328a2": {
+  "id": "a1e8725328a2",
+  "titre": "Des IA produisent des mathématiques que les experts jugent étranges",
+  "resume": "Des systèmes d'IA proposent des idées mathématiques nouvelles, que des spécialistes trouvent inhabituelles.",
+  "pourquoi": "",
+  "categorie": "Recherche",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T00:17:50.511063+00:00"
+ },
+ "25f6a5942fc5": {
+  "id": "25f6a5942fc5",
+  "titre": "Une « académie » sri-lankaise forme des centaines de personnes à diffuser de la haine par IA au Royaume-Uni",
+  "resume": "Une structure basée au Sri Lanka forme des centaines de personnes à produire des contenus racistes générés par IA destinés au public britannique, selon le Tamil Guardian.",
+  "pourquoi": "Les plateformes et les autorités britanniques font face à une production organisée de contenus haineux automatisés.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T00:17:50.511063+00:00"
+ },
+ "8732c0572849": {
+  "id": "8732c0572849",
+  "titre": "Nate Silver critique l'avenir de l'IA que personne n'a demandé",
+  "resume": "Le statisticien Nate Silver publie une tribune intitulée « Personne n'a demandé cet avenir de l'IA ».",
+  "pourquoi": "",
+  "categorie": "Société",
+  "importance": 1,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T00:17:50.511063+00:00"
+ },
+ "5ad9c8e16bd3": {
+  "id": "5ad9c8e16bd3",
+  "titre": "Hugging Face présente Banyan pour connecter les agents IA aux données ouvertes",
+  "resume": "Hugging Face publie Agentic Resource Discovery 1.0 et Banyan, destinés à permettre aux agents IA, des programmes qui exécutent des tâches de façon autonome, d'accéder aux données ouvertes.",
+  "pourquoi": "",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T00:17:50.511063+00:00"
+ },
+ "29fab4f810db": {
+  "id": "29fab4f810db",
+  "titre": "Un développeur crée Trapman, un piège sans fin pour les agents IA d'attaque",
+  "resume": "Trapman est un leurre informatique qui fait explorer aux agents IA d'attaque, comme ARTEX, un faux réseau généré à la volée : bases de données, serveurs de messagerie, portefeuilles crypto. L'objectif est de les occuper, de les ralentir et d'épuiser leur budget de calcul.",
+  "pourquoi": "Les équipes de sécurité peuvent retourner contre les agents d'attaque leur coût de fonctionnement.",
+  "categorie": "Outils",
+  "importance": 2,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-01T00:17:50.511063+00:00"
  }
 }
