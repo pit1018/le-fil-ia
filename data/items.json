@@ -1,5 +1,23 @@
 [
  {
+  "id": "d699b57b601b",
+  "title": "Claude a transmis pendant deux ans et demi des titres de conversations à un prestataire antifraude",
+  "url": "https://www.actuia.com/actualite/claude-a-transmis-pendant-deux-ans-et-demi-des-titres-de-conversations-a-un-prestataire-antifraude/",
+  "source": "ActuIA",
+  "source_type": "Presse FR",
+  "published": "2027-01-02T10:38:13+00:00",
+  "excerpt": "Anthropic a envoyé par erreur à Sift, de juin 2024 à décembre 2026, des titres de conversations, de projets et d'artefacts de Claude, tous forfaits compris. L'API n'a transmis aucun titre. Une entreprise cliente peut devoir évaluer l'incident au regard du RGPD et demander à Anthropic quels comptes et quels titres sont concernés."
+ },
+ {
+  "id": "f0a85c1f0d09",
+  "title": "No more trivial problems",
+  "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+  "source": "Simon Willison",
+  "source_type": "Communauté",
+  "published": "2027-01-02T09:01:52+00:00",
+  "excerpt": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents"
+ },
+ {
   "id": "e95e6495008e",
   "title": "2026 in LLMs: The year of tools in a loop",
   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
@@ -16,6 +34,15 @@
   "source_type": "Presse",
   "published": "2027-01-01T21:55:18+00:00",
   "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]"
+ },
+ {
+  "id": "16424d3f7c68",
+  "title": "Detecting speech without AI in just 18 KiB of C",
+  "url": "https://arxiv.org/abs/2612.49265",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2027-01-01T20:54:03+00:00",
+  "excerpt": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 240 # Comments: 46"
  },
  {
   "id": "141e9de57286",
@@ -51,7 +78,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2027-01-01T15:42:20+00:00",
-  "excerpt": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 234 # Comments: 156"
+  "excerpt": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 400 # Comments: 239"
  },
  {
   "id": "6f442c8be207",
@@ -60,7 +87,16 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2027-01-01T15:04:49+00:00",
-  "excerpt": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 421 # Comments: 365"
+  "excerpt": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 458 # Comments: 402"
+ },
+ {
+  "id": "0cd76b46ab14",
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "url": "https://news.ycombinator.com/item?id=51147014",
+  "source": "Hacker News",
+  "source_type": "Communauté",
+  "published": "2027-01-01T14:12:19+00:00",
+  "excerpt": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid v"
  },
  {
   "id": "a4b09ac8ea2b",
@@ -69,7 +105,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2027-01-01T13:04:49+00:00",
-  "excerpt": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 330 # Comments: 715"
+  "excerpt": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 564 # Comments: 1104"
  },
  {
   "id": "b9e991443f39",
@@ -105,7 +141,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-31T22:05:10+00:00",
-  "excerpt": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 211 # Comments: 175"
+  "excerpt": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 213 # Comments: 179"
  },
  {
   "id": "a1e8725328a2",
@@ -168,7 +204,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-31T09:16:33+00:00",
-  "excerpt": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 529 # Comments: 545"
+  "excerpt": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 535 # Comments: 550"
  },
  {
   "id": "9b6fc2c0dd34",
@@ -213,7 +249,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-30T18:09:34+00:00",
-  "excerpt": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 570 # Comments: 447"
+  "excerpt": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 571 # Comments: 447"
  },
  {
   "id": "6577ca1e06b8",
@@ -429,7 +465,7 @@
   "source": "Hacker News",
   "source_type": "Communauté",
   "published": "2026-12-29T11:37:46+00:00",
-  "excerpt": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 729 # Comments: 423"
+  "excerpt": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 729 # Comments: 424"
  },
  {
   "id": "29fab4f810db",
@@ -691,14 +727,5 @@
   "source_type": "Presse FR",
   "published": "2026-12-26T11:33:26+00:00",
   "excerpt": "Un développeur a logé un modèle de langage complet, dictionnaire compris, dans 98 Ko : la mémoire d'une calculatrice de lycée. La bête converse en anglais, distribue des piques et refuse obstinément la moindre multiplication."
- },
- {
-  "id": "12f54352f771",
-  "title": "Quoting Sholto Douglas, Anthropic",
-  "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-  "source": "Simon Willison",
-  "source_type": "Communauté",
-  "published": "2026-12-26T05:10:47+00:00",
-  "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms"
  }
 ]
