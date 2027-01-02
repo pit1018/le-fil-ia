@@ -9644,5 +9644,16 @@
   "pertinent": true,
   "model": "claude-opus-5-5",
   "at": "2027-01-01T22:39:42.079314+00:00"
+ },
+ "e95e6495008e": {
+  "id": "e95e6495008e",
+  "titre": "Simon Willison dresse son bilan de l'année 2026 des modèles de langage",
+  "resume": "Le développeur Simon Willison publie sa quatrième revue annuelle des grands modèles de langage (LLM, les IA qui génèrent du texte), qu'il résume comme « l'année des outils en boucle ». Il y relève que les laboratoires d'IA ont trouvé un modèle économique, qui a valu à Anthropic une introduction en Bourse à mille milliards de dollars, et que les agents, des IA qui enchaînent des actions de façon autonome, sont devenus des logiciels utiles. Il note aussi qu'il n'est plus surprenant qu'un développeur fasse écrire 95 % de son code par l'IA, et qu'apparaissent les premiers signes d'IA capables de s'améliorer elles-mêmes.",
+  "pourquoi": "Pour les entreprises qui produisent du logiciel, ce bilan décrit un métier de développeur où l'IA écrit désormais l'essentiel du code.",
+  "categorie": "Société",
+  "importance": 3,
+  "pertinent": true,
+  "model": "claude-opus-5-5",
+  "at": "2027-01-02T03:19:15.256346+00:00"
  }
 }
